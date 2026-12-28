@@ -53530,9 +53530,9 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1557533,2026-12-26,FT,39,Premier League,2026,Ipswich,Brentford,0.0,0.0,15:00,https://media.api-sports.io/football/teams/57.png,https://media.api-sports.io/football/teams/55.png,Regular Season - 17
 1557532,2026-12-26,FT,39,Premier League,2026,Hull City,Liverpool,1.0,1.0,17:30,https://media.api-sports.io/football/teams/64.png,https://media.api-sports.io/football/teams/40.png,Regular Season - 17
 1557535,2026-12-26,FT,39,Premier League,2026,Newcastle,Manchester City,1.0,2.0,20:00,https://media.api-sports.io/football/teams/34.png,https://media.api-sports.io/football/teams/50.png,Regular Season - 17
-1557528,2026-12-27,NS,39,Premier League,2026,Coventry,Chelsea,,,14:00,https://media.api-sports.io/football/teams/1346.png,https://media.api-sports.io/football/teams/49.png,Regular Season - 17
-1557534,2026-12-27,NS,39,Premier League,2026,Manchester United,Nottingham Forest,,,16:30,https://media.api-sports.io/football/teams/33.png,https://media.api-sports.io/football/teams/65.png,Regular Season - 17
-1557529,2026-12-27,NS,39,Premier League,2026,Crystal Palace,Arsenal,,,19:00,https://media.api-sports.io/football/teams/52.png,https://media.api-sports.io/football/teams/42.png,Regular Season - 17
+1557528,2026-12-27,FT,39,Premier League,2026,Coventry,Chelsea,1.0,3.0,14:00,https://media.api-sports.io/football/teams/1346.png,https://media.api-sports.io/football/teams/49.png,Regular Season - 17
+1557534,2026-12-27,FT,39,Premier League,2026,Manchester United,Nottingham Forest,2.0,0.0,16:30,https://media.api-sports.io/football/teams/33.png,https://media.api-sports.io/football/teams/65.png,Regular Season - 17
+1557529,2026-12-27,FT,39,Premier League,2026,Crystal Palace,Arsenal,1.0,1.0,19:00,https://media.api-sports.io/football/teams/52.png,https://media.api-sports.io/football/teams/42.png,Regular Season - 17
 1557546,2026-12-29,NS,39,Premier League,2026,Tottenham,Brighton,,,19:30,https://media.api-sports.io/football/teams/47.png,https://media.api-sports.io/football/teams/51.png,Regular Season - 18
 1557542,2026-12-29,NS,39,Premier League,2026,Hull City,Leeds,,,19:30,https://media.api-sports.io/football/teams/64.png,https://media.api-sports.io/football/teams/63.png,Regular Season - 18
 1557540,2026-12-29,NS,39,Premier League,2026,Everton,Manchester City,,,20:15,https://media.api-sports.io/football/teams/45.png,https://media.api-sports.io/football/teams/50.png,Regular Season - 18
@@ -53928,9 +53928,9 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1570517,2027-01-08,NS,140,La Liga,2026,Elche,Getafe,,,20:00,https://media.api-sports.io/football/teams/797.png,https://media.api-sports.io/football/teams/546.png,Regular Season - 19
 1570515,2027-01-09,NS,140,La Liga,2026,Atletico Madrid,Racing Santander,,,13:00,https://media.api-sports.io/football/teams/530.png,https://media.api-sports.io/football/teams/4665.png,Regular Season - 19
 1570516,2027-01-09,NS,140,La Liga,2026,Deportivo La Coruna,Rayo Vallecano,,,15:15,https://media.api-sports.io/football/teams/544.png,https://media.api-sports.io/football/teams/728.png,Regular Season - 19
-1570522,2027-01-09,NS,140,La Liga,2026,Valencia,Malaga,,,17:30,https://media.api-sports.io/football/teams/532.png,https://media.api-sports.io/football/teams/535.png,Regular Season - 19
 1570520,2027-01-09,NS,140,La Liga,2026,Real Madrid,Levante,,,20:00,https://media.api-sports.io/football/teams/541.png,https://media.api-sports.io/football/teams/539.png,Regular Season - 19
 1570513,2027-01-10,NS,140,La Liga,2026,Alaves,Real Sociedad,,,13:00,https://media.api-sports.io/football/teams/542.png,https://media.api-sports.io/football/teams/548.png,Regular Season - 19
+1570522,2027-01-10,NS,140,La Liga,2026,Valencia,Malaga,,,15:15,https://media.api-sports.io/football/teams/532.png,https://media.api-sports.io/football/teams/535.png,Regular Season - 19
 1570518,2027-01-10,NS,140,La Liga,2026,Espanyol,Real Betis,,,15:15,https://media.api-sports.io/football/teams/540.png,https://media.api-sports.io/football/teams/543.png,Regular Season - 19
 1570514,2027-01-10,NS,140,La Liga,2026,Athletic Club,Villarreal,,,17:30,https://media.api-sports.io/football/teams/531.png,https://media.api-sports.io/football/teams/533.png,Regular Season - 19
 1570519,2027-01-10,NS,140,La Liga,2026,Osasuna,Barcelona,,,20:00,https://media.api-sports.io/football/teams/727.png,https://media.api-sports.io/football/teams/529.png,Regular Season - 19
@@ -55555,7 +55555,7 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1575576,2026-12-21,FT,94,Primeira Liga,2026,Famalicao,FC Porto,3.0,4.0,20:45,https://media.api-sports.io/football/teams/242.png,https://media.api-sports.io/football/teams/212.png,Regular Season - 15
 1575574,2026-12-22,FT,94,Primeira Liga,2026,SC Braga,Academico Viseu,3.0,2.0,18:45,https://media.api-sports.io/football/teams/217.png,https://media.api-sports.io/football/teams/238.png,Regular Season - 15
 1575580,2026-12-22,FT,94,Primeira Liga,2026,Sporting CP,Estoril,3.0,1.0,20:45,https://media.api-sports.io/football/teams/228.png,https://media.api-sports.io/football/teams/230.png,Regular Season - 15
-1575588,2026-12-27,NS,94,Primeira Liga,2026,Santa Clara,Estrela,,,15:30,https://media.api-sports.io/football/teams/227.png,https://media.api-sports.io/football/teams/15130.png,Regular Season - 16
+1575588,2026-12-27,FT,94,Primeira Liga,2026,Santa Clara,Estrela,4.0,0.0,15:30,https://media.api-sports.io/football/teams/227.png,https://media.api-sports.io/football/teams/15130.png,Regular Season - 16
 1575586,2026-12-28,NS,94,Primeira Liga,2026,Maritimo,SC Braga,,,18:00,https://media.api-sports.io/football/teams/214.png,https://media.api-sports.io/football/teams/217.png,Regular Season - 16
 1575585,2026-12-28,NS,94,Primeira Liga,2026,GIL Vicente,Arouca,,,18:45,https://media.api-sports.io/football/teams/762.png,https://media.api-sports.io/football/teams/240.png,Regular Season - 16
 1575584,2026-12-28,NS,94,Primeira Liga,2026,FC Porto,Nacional,,,20:45,https://media.api-sports.io/football/teams/212.png,https://media.api-sports.io/football/teams/225.png,Regular Season - 16
@@ -56946,28 +56946,28 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1570071,2026-12-20,FT,141,Segunda División,2026,FC Andorra,Cadiz,1.0,0.0,17:30,https://media.api-sports.io/football/teams/8157.png,https://media.api-sports.io/football/teams/724.png,Regular Season - 19
 1570073,2026-12-20,FT,141,Segunda División,2026,Castellón,Granada CF,1.0,0.0,20:00,https://media.api-sports.io/football/teams/5254.png,https://media.api-sports.io/football/teams/715.png,Regular Season - 19
 1570074,2026-12-21,FT,141,Segunda División,2026,Celta de Vigo II,Eldense,1.0,3.0,19:30,https://media.api-sports.io/football/teams/9571.png,https://media.api-sports.io/football/teams/9692.png,Regular Season - 19
-1570086,2027-01-03,NS,141,Segunda División,2026,Las Palmas,Tenerife,,,16:00,https://media.api-sports.io/football/teams/534.png,https://media.api-sports.io/football/teams/719.png,Regular Season - 20
-1570087,2027-01-03,NS,141,Segunda División,2026,Leganes,Celta de Vigo II,,,16:00,https://media.api-sports.io/football/teams/537.png,https://media.api-sports.io/football/teams/9571.png,Regular Season - 20
-1570082,2027-01-03,NS,141,Segunda División,2026,Eibar,Real Sociedad II,,,16:00,https://media.api-sports.io/football/teams/545.png,https://media.api-sports.io/football/teams/9585.png,Regular Season - 20
-1570084,2027-01-03,NS,141,Segunda División,2026,Girona,Sabadell,,,16:00,https://media.api-sports.io/football/teams/547.png,https://media.api-sports.io/football/teams/9593.png,Regular Season - 20
-1570081,2027-01-03,NS,141,Segunda División,2026,Cordoba,FC Andorra,,,16:00,https://media.api-sports.io/football/teams/713.png,https://media.api-sports.io/football/teams/8157.png,Regular Season - 20
-1570085,2027-01-03,NS,141,Segunda División,2026,Granada CF,Almeria,,,16:00,https://media.api-sports.io/football/teams/715.png,https://media.api-sports.io/football/teams/723.png,Regular Season - 20
-1570089,2027-01-03,NS,141,Segunda División,2026,Oviedo,Castellón,,,16:00,https://media.api-sports.io/football/teams/718.png,https://media.api-sports.io/football/teams/5254.png,Regular Season - 20
-1570090,2027-01-03,NS,141,Segunda División,2026,Valladolid,Burgos,,,16:00,https://media.api-sports.io/football/teams/720.png,https://media.api-sports.io/football/teams/9580.png,Regular Season - 20
-1570080,2027-01-03,NS,141,Segunda División,2026,Cadiz,Albacete,,,16:00,https://media.api-sports.io/football/teams/724.png,https://media.api-sports.io/football/teams/722.png,Regular Season - 20
-1570088,2027-01-03,NS,141,Segunda División,2026,Mallorca,Sporting Gijon,,,16:00,https://media.api-sports.io/football/teams/798.png,https://media.api-sports.io/football/teams/731.png,Regular Season - 20
-1570083,2027-01-03,NS,141,Segunda División,2026,Eldense,AD Ceuta FC,,,16:00,https://media.api-sports.io/football/teams/9692.png,https://media.api-sports.io/football/teams/10139.png,Regular Season - 20
-1570097,2027-01-10,NS,141,Segunda División,2026,Leganes,Eibar,,,16:00,https://media.api-sports.io/football/teams/537.png,https://media.api-sports.io/football/teams/545.png,Regular Season - 21
-1570101,2027-01-10,NS,141,Segunda División,2026,Tenerife,Burgos,,,16:00,https://media.api-sports.io/football/teams/719.png,https://media.api-sports.io/football/teams/9580.png,Regular Season - 21
-1570091,2027-01-10,NS,141,Segunda División,2026,Albacete,FC Andorra,,,16:00,https://media.api-sports.io/football/teams/722.png,https://media.api-sports.io/football/teams/8157.png,Regular Season - 21
-1570092,2027-01-10,NS,141,Segunda División,2026,Almeria,Las Palmas,,,16:00,https://media.api-sports.io/football/teams/723.png,https://media.api-sports.io/football/teams/534.png,Regular Season - 21
-1570096,2027-01-10,NS,141,Segunda División,2026,Sporting Gijon,Cordoba,,,16:00,https://media.api-sports.io/football/teams/731.png,https://media.api-sports.io/football/teams/713.png,Regular Season - 21
-1570098,2027-01-10,NS,141,Segunda División,2026,Mallorca,Oviedo,,,16:00,https://media.api-sports.io/football/teams/798.png,https://media.api-sports.io/football/teams/718.png,Regular Season - 21
-1570093,2027-01-10,NS,141,Segunda División,2026,Castellón,Cadiz,,,16:00,https://media.api-sports.io/football/teams/5254.png,https://media.api-sports.io/football/teams/724.png,Regular Season - 21
-1570094,2027-01-10,NS,141,Segunda División,2026,Celta de Vigo II,Granada CF,,,16:00,https://media.api-sports.io/football/teams/9571.png,https://media.api-sports.io/football/teams/715.png,Regular Season - 21
-1570099,2027-01-10,NS,141,Segunda División,2026,Real Sociedad II,Eldense,,,16:00,https://media.api-sports.io/football/teams/9585.png,https://media.api-sports.io/football/teams/9692.png,Regular Season - 21
-1570100,2027-01-10,NS,141,Segunda División,2026,Sabadell,Valladolid,,,16:00,https://media.api-sports.io/football/teams/9593.png,https://media.api-sports.io/football/teams/720.png,Regular Season - 21
-1570095,2027-01-10,NS,141,Segunda División,2026,AD Ceuta FC,Girona,,,16:00,https://media.api-sports.io/football/teams/10139.png,https://media.api-sports.io/football/teams/547.png,Regular Season - 21
+1570082,2027-01-02,NS,141,Segunda División,2026,Eibar,Real Sociedad II,,,13:00,https://media.api-sports.io/football/teams/545.png,https://media.api-sports.io/football/teams/9585.png,Regular Season - 20
+1570084,2027-01-02,NS,141,Segunda División,2026,Girona,Sabadell,,,15:15,https://media.api-sports.io/football/teams/547.png,https://media.api-sports.io/football/teams/9593.png,Regular Season - 20
+1570090,2027-01-02,NS,141,Segunda División,2026,Valladolid,Burgos,,,17:30,https://media.api-sports.io/football/teams/720.png,https://media.api-sports.io/football/teams/9580.png,Regular Season - 20
+1570085,2027-01-02,NS,141,Segunda División,2026,Granada CF,Almeria,,,20:00,https://media.api-sports.io/football/teams/715.png,https://media.api-sports.io/football/teams/723.png,Regular Season - 20
+1570081,2027-01-03,NS,141,Segunda División,2026,Cordoba,FC Andorra,,,13:00,https://media.api-sports.io/football/teams/713.png,https://media.api-sports.io/football/teams/8157.png,Regular Season - 20
+1570080,2027-01-03,NS,141,Segunda División,2026,Cadiz,Albacete,,,15:15,https://media.api-sports.io/football/teams/724.png,https://media.api-sports.io/football/teams/722.png,Regular Season - 20
+1570086,2027-01-03,NS,141,Segunda División,2026,Las Palmas,Tenerife,,,17:30,https://media.api-sports.io/football/teams/534.png,https://media.api-sports.io/football/teams/719.png,Regular Season - 20
+1570089,2027-01-03,NS,141,Segunda División,2026,Oviedo,Castellón,,,17:30,https://media.api-sports.io/football/teams/718.png,https://media.api-sports.io/football/teams/5254.png,Regular Season - 20
+1570088,2027-01-03,NS,141,Segunda División,2026,Mallorca,Sporting Gijon,,,20:00,https://media.api-sports.io/football/teams/798.png,https://media.api-sports.io/football/teams/731.png,Regular Season - 20
+1570087,2027-01-04,NS,141,Segunda División,2026,Leganes,Celta de Vigo II,,,18:00,https://media.api-sports.io/football/teams/537.png,https://media.api-sports.io/football/teams/9571.png,Regular Season - 20
+1570083,2027-01-04,NS,141,Segunda División,2026,Eldense,AD Ceuta FC,,,20:00,https://media.api-sports.io/football/teams/9692.png,https://media.api-sports.io/football/teams/10139.png,Regular Season - 20
+1570100,2027-01-08,NS,141,Segunda División,2026,Sabadell,Valladolid,,,19:30,https://media.api-sports.io/football/teams/9593.png,https://media.api-sports.io/football/teams/720.png,Regular Season - 21
+1570094,2027-01-09,NS,141,Segunda División,2026,Celta de Vigo II,Granada CF,,,13:00,https://media.api-sports.io/football/teams/9571.png,https://media.api-sports.io/football/teams/715.png,Regular Season - 21
+1570091,2027-01-09,NS,141,Segunda División,2026,Albacete,FC Andorra,,,15:15,https://media.api-sports.io/football/teams/722.png,https://media.api-sports.io/football/teams/8157.png,Regular Season - 21
+1570092,2027-01-09,NS,141,Segunda División,2026,Almeria,Las Palmas,,,17:30,https://media.api-sports.io/football/teams/723.png,https://media.api-sports.io/football/teams/534.png,Regular Season - 21
+1570098,2027-01-09,NS,141,Segunda División,2026,Mallorca,Oviedo,,,17:30,https://media.api-sports.io/football/teams/798.png,https://media.api-sports.io/football/teams/718.png,Regular Season - 21
+1570095,2027-01-09,NS,141,Segunda División,2026,AD Ceuta FC,Girona,,,20:00,https://media.api-sports.io/football/teams/10139.png,https://media.api-sports.io/football/teams/547.png,Regular Season - 21
+1570101,2027-01-10,NS,141,Segunda División,2026,Tenerife,Burgos,,,13:00,https://media.api-sports.io/football/teams/719.png,https://media.api-sports.io/football/teams/9580.png,Regular Season - 21
+1570097,2027-01-10,NS,141,Segunda División,2026,Leganes,Eibar,,,15:15,https://media.api-sports.io/football/teams/537.png,https://media.api-sports.io/football/teams/545.png,Regular Season - 21
+1570096,2027-01-10,NS,141,Segunda División,2026,Sporting Gijon,Cordoba,,,17:30,https://media.api-sports.io/football/teams/731.png,https://media.api-sports.io/football/teams/713.png,Regular Season - 21
+1570093,2027-01-10,NS,141,Segunda División,2026,Castellón,Cadiz,,,20:00,https://media.api-sports.io/football/teams/5254.png,https://media.api-sports.io/football/teams/724.png,Regular Season - 21
+1570099,2027-01-11,NS,141,Segunda División,2026,Real Sociedad II,Eldense,,,19:30,https://media.api-sports.io/football/teams/9585.png,https://media.api-sports.io/football/teams/9692.png,Regular Season - 21
 1570110,2027-01-17,NS,141,Segunda División,2026,Las Palmas,Girona,,,16:00,https://media.api-sports.io/football/teams/534.png,https://media.api-sports.io/football/teams/547.png,Regular Season - 22
 1570107,2027-01-17,NS,141,Segunda División,2026,Eibar,Celta de Vigo II,,,16:00,https://media.api-sports.io/football/teams/545.png,https://media.api-sports.io/football/teams/9571.png,Regular Season - 22
 1570106,2027-01-17,NS,141,Segunda División,2026,Cordoba,Sabadell,,,16:00,https://media.api-sports.io/football/teams/713.png,https://media.api-sports.io/football/teams/9593.png,Regular Season - 22
@@ -57380,15 +57380,15 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1601666,2026-12-20,FT,136,Serie B,2026,Catanzaro,Arezzo,1.0,1.0,14:00,https://media.api-sports.io/football/teams/1687.png,https://media.api-sports.io/football/teams/876.png,Regular Season - 18
 1601671,2026-12-20,FT,136,Serie B,2026,Palermo,Virtus Entella,5.0,0.0,16:15,https://media.api-sports.io/football/teams/522.png,https://media.api-sports.io/football/teams/527.png,Regular Season - 18
 1601674,2026-12-26,FT,136,Serie B,2026,Avellino,Juve Stabia,6.0,0.0,16:15,https://media.api-sports.io/football/teams/528.png,https://media.api-sports.io/football/teams/863.png,Regular Season - 19
-1601680,2026-12-27,NS,136,Serie B,2026,Modena,Palermo,,,11:30,https://media.api-sports.io/football/teams/899.png,https://media.api-sports.io/football/teams/522.png,Regular Season - 19
-1601677,2026-12-27,NS,136,Serie B,2026,Cremonese,Ascoli,,,14:00,https://media.api-sports.io/football/teams/520.png,https://media.api-sports.io/football/teams/507.png,Regular Season - 19
-1601678,2026-12-27,NS,136,Serie B,2026,Virtus Entella,Benevento,,,14:00,https://media.api-sports.io/football/teams/527.png,https://media.api-sports.io/football/teams/506.png,Regular Season - 19
-1601673,2026-12-27,NS,136,Serie B,2026,Arezzo,Vicenza Virtus,,,14:00,https://media.api-sports.io/football/teams/876.png,https://media.api-sports.io/football/teams/1584.png,Regular Season - 19
-1601682,2026-12-27,NS,136,Serie B,2026,Sudtirol,Carrarese,,,14:00,https://media.api-sports.io/football/teams/1578.png,https://media.api-sports.io/football/teams/1581.png,Regular Season - 19
-1601675,2026-12-27,NS,136,Serie B,2026,Catanzaro,Empoli,,,14:00,https://media.api-sports.io/football/teams/1687.png,https://media.api-sports.io/football/teams/511.png,Regular Season - 19
-1601679,2026-12-27,NS,136,Serie B,2026,Mantova,Padova,,,14:00,https://media.api-sports.io/football/teams/1693.png,https://media.api-sports.io/football/teams/870.png,Regular Season - 19
-1601676,2026-12-27,NS,136,Serie B,2026,Cesena,Pisa,,,16:15,https://media.api-sports.io/football/teams/509.png,https://media.api-sports.io/football/teams/801.png,Regular Season - 19
-1601681,2026-12-27,NS,136,Serie B,2026,Sampdoria,Hellas Verona,,,18:30,https://media.api-sports.io/football/teams/498.png,https://media.api-sports.io/football/teams/504.png,Regular Season - 19
+1601680,2026-12-27,FT,136,Serie B,2026,Modena,Palermo,1.0,1.0,11:30,https://media.api-sports.io/football/teams/899.png,https://media.api-sports.io/football/teams/522.png,Regular Season - 19
+1601677,2026-12-27,FT,136,Serie B,2026,Cremonese,Ascoli,1.0,1.0,14:00,https://media.api-sports.io/football/teams/520.png,https://media.api-sports.io/football/teams/507.png,Regular Season - 19
+1601678,2026-12-27,FT,136,Serie B,2026,Virtus Entella,Benevento,1.0,0.0,14:00,https://media.api-sports.io/football/teams/527.png,https://media.api-sports.io/football/teams/506.png,Regular Season - 19
+1601673,2026-12-27,FT,136,Serie B,2026,Arezzo,Vicenza Virtus,1.0,1.0,14:00,https://media.api-sports.io/football/teams/876.png,https://media.api-sports.io/football/teams/1584.png,Regular Season - 19
+1601682,2026-12-27,FT,136,Serie B,2026,Sudtirol,Carrarese,0.0,3.0,14:00,https://media.api-sports.io/football/teams/1578.png,https://media.api-sports.io/football/teams/1581.png,Regular Season - 19
+1601675,2026-12-27,FT,136,Serie B,2026,Catanzaro,Empoli,0.0,0.0,14:00,https://media.api-sports.io/football/teams/1687.png,https://media.api-sports.io/football/teams/511.png,Regular Season - 19
+1601679,2026-12-27,FT,136,Serie B,2026,Mantova,Padova,1.0,0.0,14:00,https://media.api-sports.io/football/teams/1693.png,https://media.api-sports.io/football/teams/870.png,Regular Season - 19
+1601676,2026-12-27,FT,136,Serie B,2026,Cesena,Pisa,2.0,0.0,16:15,https://media.api-sports.io/football/teams/509.png,https://media.api-sports.io/football/teams/801.png,Regular Season - 19
+1601681,2026-12-27,FT,136,Serie B,2026,Sampdoria,Hellas Verona,2.0,3.0,18:30,https://media.api-sports.io/football/teams/498.png,https://media.api-sports.io/football/teams/504.png,Regular Season - 19
 1601685,2027-01-09,NS,136,Serie B,2026,Cesena,Modena,,,14:00,https://media.api-sports.io/football/teams/509.png,https://media.api-sports.io/football/teams/899.png,Regular Season - 20
 1601686,2027-01-09,NS,136,Serie B,2026,Juve Stabia,Sampdoria,,,14:00,https://media.api-sports.io/football/teams/863.png,https://media.api-sports.io/football/teams/498.png,Regular Season - 20
 1601689,2027-01-09,NS,136,Serie B,2026,Padova,Cremonese,,,14:00,https://media.api-sports.io/football/teams/870.png,https://media.api-sports.io/football/teams/520.png,Regular Season - 20
@@ -58704,11 +58704,11 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1576568,2026-12-22,FT,95,Segunda Liga,2026,FC Porto B,Sporting CP B,1.0,2.0,18:00,https://media.api-sports.io/football/teams/243.png,https://media.api-sports.io/football/teams/761.png,Regular Season - 15
 1576571,2026-12-23,FT,95,Segunda Liga,2026,Portimonense,Lusitânia Lourosa,1.0,0.0,18:00,https://media.api-sports.io/football/teams/216.png,https://media.api-sports.io/football/teams/6358.png,Regular Season - 15
 1576572,2026-12-23,FT,95,Segunda Liga,2026,Tondela,Benfica B,2.0,2.0,20:15,https://media.api-sports.io/football/teams/218.png,https://media.api-sports.io/football/teams/229.png,Regular Season - 15
+1576577,2026-12-27,FT,95,Segunda Liga,2026,Chaves,Torreense,0.0,2.0,11:00,https://media.api-sports.io/football/teams/223.png,https://media.api-sports.io/football/teams/4799.png,Regular Season - 16
+1576575,2026-12-27,FT,95,Segunda Liga,2026,AVS,FC Porto B,2.0,3.0,14:00,https://media.api-sports.io/football/teams/21595.png,https://media.api-sports.io/football/teams/243.png,Regular Season - 16
+1576579,2026-12-27,FT,95,Segunda Liga,2026,Felgueiras 1932,Academica,2.0,1.0,18:00,https://media.api-sports.io/football/teams/4744.png,https://media.api-sports.io/football/teams/239.png,Regular Season - 16
+1576582,2026-12-27,FT,95,Segunda Liga,2026,Farense,Portimonense,1.0,1.0,20:30,https://media.api-sports.io/football/teams/231.png,https://media.api-sports.io/football/teams/216.png,Regular Season - 16
 1576569,2026-12-22,PST,95,Segunda Liga,2026,União de Leiria,Felgueiras 1932,,,18:00,https://media.api-sports.io/football/teams/4662.png,https://media.api-sports.io/football/teams/4744.png,Regular Season - 15
-1576577,2026-12-27,NS,95,Segunda Liga,2026,Chaves,Torreense,,,11:00,https://media.api-sports.io/football/teams/223.png,https://media.api-sports.io/football/teams/4799.png,Regular Season - 16
-1576575,2026-12-27,NS,95,Segunda Liga,2026,AVS,FC Porto B,,,14:00,https://media.api-sports.io/football/teams/21595.png,https://media.api-sports.io/football/teams/243.png,Regular Season - 16
-1576579,2026-12-27,NS,95,Segunda Liga,2026,Felgueiras 1932,Academica,,,18:00,https://media.api-sports.io/football/teams/4744.png,https://media.api-sports.io/football/teams/239.png,Regular Season - 16
-1576582,2026-12-27,NS,95,Segunda Liga,2026,Farense,Portimonense,,,20:30,https://media.api-sports.io/football/teams/231.png,https://media.api-sports.io/football/teams/216.png,Regular Season - 16
 1576581,2026-12-29,NS,95,Segunda Liga,2026,Penafiel,Amarante,,,18:00,https://media.api-sports.io/football/teams/235.png,https://media.api-sports.io/football/teams/4725.png,Regular Season - 16
 1576578,2026-12-30,NS,95,Segunda Liga,2026,Feirense,Tondela,,,18:00,https://media.api-sports.io/football/teams/213.png,https://media.api-sports.io/football/teams/218.png,Regular Season - 16
 1576576,2026-12-30,NS,95,Segunda Liga,2026,Benfica B,Sporting CP B,,,18:00,https://media.api-sports.io/football/teams/229.png,https://media.api-sports.io/football/teams/761.png,Regular Season - 16
@@ -59017,10 +59017,10 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1558722,2026-12-26,FT,144,Jupiler Pro League,2026,OH Leuven,KVC Westerlo,0.0,0.0,17:15,https://media.api-sports.io/football/teams/260.png,https://media.api-sports.io/football/teams/261.png,Regular Season - 16
 1558724,2026-12-26,FT,144,Jupiler Pro League,2026,Standard Liege,Union St. Gilloise,0.0,3.0,19:45,https://media.api-sports.io/football/teams/733.png,https://media.api-sports.io/football/teams/1393.png,Regular Season - 16
 1558723,2026-12-26,FT,144,Jupiler Pro League,2026,RAAL La Louvière,SK Beveren,0.0,1.0,19:45,https://media.api-sports.io/football/teams/5902.png,https://media.api-sports.io/football/teams/738.png,Regular Season - 16
-1558716,2026-12-27,NS,144,Jupiler Pro League,2026,Anderlecht,St. Truiden,,,12:30,https://media.api-sports.io/football/teams/554.png,https://media.api-sports.io/football/teams/735.png,Regular Season - 16
-1558718,2026-12-27,NS,144,Jupiler Pro League,2026,Genk,Lommel United,,,15:00,https://media.api-sports.io/football/teams/742.png,https://media.api-sports.io/football/teams/259.png,Regular Season - 16
-1558719,2026-12-27,NS,144,Jupiler Pro League,2026,Gent,Antwerp,,,17:30,https://media.api-sports.io/football/teams/631.png,https://media.api-sports.io/football/teams/740.png,Regular Season - 16
-1558721,2026-12-27,NS,144,Jupiler Pro League,2026,KV Mechelen,Zulte Waregem,,,18:15,https://media.api-sports.io/football/teams/266.png,https://media.api-sports.io/football/teams/600.png,Regular Season - 16
+1558716,2026-12-27,FT,144,Jupiler Pro League,2026,Anderlecht,St. Truiden,2.0,2.0,12:30,https://media.api-sports.io/football/teams/554.png,https://media.api-sports.io/football/teams/735.png,Regular Season - 16
+1558718,2026-12-27,FT,144,Jupiler Pro League,2026,Genk,Lommel United,0.0,1.0,15:00,https://media.api-sports.io/football/teams/742.png,https://media.api-sports.io/football/teams/259.png,Regular Season - 16
+1558719,2026-12-27,FT,144,Jupiler Pro League,2026,Gent,Antwerp,3.0,0.0,17:30,https://media.api-sports.io/football/teams/631.png,https://media.api-sports.io/football/teams/740.png,Regular Season - 16
+1558721,2026-12-27,FT,144,Jupiler Pro League,2026,KV Mechelen,Zulte Waregem,2.0,1.0,18:15,https://media.api-sports.io/football/teams/266.png,https://media.api-sports.io/football/teams/600.png,Regular Season - 16
 1558726,2027-01-15,NS,144,Jupiler Pro League,2026,SK Beveren,Club Brugge KV,,,19:45,https://media.api-sports.io/football/teams/738.png,https://media.api-sports.io/football/teams/569.png,Regular Season - 17
 1558729,2027-01-16,NS,144,Jupiler Pro League,2026,Lommel United,Anderlecht,,,15:00,https://media.api-sports.io/football/teams/259.png,https://media.api-sports.io/football/teams/554.png,Regular Season - 17
 1558730,2027-01-16,NS,144,Jupiler Pro League,2026,Union St. Gilloise,RAAL La Louvière,,,17:15,https://media.api-sports.io/football/teams/1393.png,https://media.api-sports.io/football/teams/5902.png,Regular Season - 17
@@ -59605,7 +59605,7 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1556747,2026-12-26,FT,179,Premiership,2026,ST Johnstone,Aberdeen,2.0,3.0,15:00,https://media.api-sports.io/football/teams/258.png,https://media.api-sports.io/football/teams/252.png,Regular Season - 20
 1556744,2026-12-26,FT,179,Premiership,2026,Falkirk,Dundee Utd,0.0,1.0,15:00,https://media.api-sports.io/football/teams/1389.png,https://media.api-sports.io/football/teams/1386.png,Regular Season - 20
 1556746,2026-12-26,FT,179,Premiership,2026,Kilmarnock,Rangers,1.0,4.0,17:45,https://media.api-sports.io/football/teams/250.png,https://media.api-sports.io/football/teams/257.png,Regular Season - 20
-1556745,2026-12-27,NS,179,Premiership,2026,Heart Of Midlothian,Hibernian,,,12:00,https://media.api-sports.io/football/teams/254.png,https://media.api-sports.io/football/teams/249.png,Regular Season - 20
+1556745,2026-12-27,FT,179,Premiership,2026,Heart Of Midlothian,Hibernian,1.0,0.0,12:00,https://media.api-sports.io/football/teams/254.png,https://media.api-sports.io/football/teams/249.png,Regular Season - 20
 1556750,2026-12-30,NS,179,Premiership,2026,Hibernian,ST Mirren,,,19:45,https://media.api-sports.io/football/teams/249.png,https://media.api-sports.io/football/teams/251.png,Regular Season - 21
 1556751,2026-12-30,NS,179,Premiership,2026,Kilmarnock,Falkirk,,,19:45,https://media.api-sports.io/football/teams/250.png,https://media.api-sports.io/football/teams/1389.png,Regular Season - 21
 1556748,2026-12-30,NS,179,Premiership,2026,Aberdeen,Motherwell,,,19:45,https://media.api-sports.io/football/teams/252.png,https://media.api-sports.io/football/teams/256.png,Regular Season - 21
@@ -66841,10 +66841,10 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1510041,2026-01-20,FT,10,Friendlies,2026,Trinidad and Tobago U20,St. Vincent / Gren. U20,6.0,0.0,00:00,https://media.api-sports.io/football/teams/11012.png,https://media.api-sports.io/football/teams/11010.png,Friendly International
 1508956,2026-01-20,FT,10,Friendlies,2026,Solomon Islands U19,Australia U17,2.0,5.0,07:00,https://media.api-sports.io/football/teams/24059.png,https://media.api-sports.io/football/teams/12501.png,Friendly International
 1510042,2026-01-20,FT,10,Friendlies,2026,Turkey U17,North Macedonia U17,1.0,0.0,11:00,https://media.api-sports.io/football/teams/17982.png,https://media.api-sports.io/football/teams/17967.png,Friendly International
-1511776,2026-01-20,FT,10,Friendlies,2026,Spain U17,Italy U17,2.0,0.0,17:00,https://media.api-sports.io/football/teams/12520.png,https://media.api-sports.io/football/teams/12510.png,Friendly International
+1511730,2026-01-20,FT,10,Friendlies,2026,Spain U17,Italy U17,2.0,0.0,17:00,https://media.api-sports.io/football/teams/12520.png,https://media.api-sports.io/football/teams/12510.png,Friendly International
 1510046,2026-01-21,FT,10,Friendlies,2026,Qatar U17,Rangers U17,2.0,1.0,12:30,https://media.api-sports.io/football/teams/21443.png,https://media.api-sports.io/football/teams/27409.png,Friendly International
 1510043,2026-01-21,FT,10,Friendlies,2026,Grenada U20,St. Vincent / Gren. U20,0.0,2.0,22:00,https://media.api-sports.io/football/teams/10999.png,https://media.api-sports.io/football/teams/11010.png,Friendly International
-1511730,2026-01-22,FT,10,Friendlies,2026,Spain U17,Italy U17,3.0,0.0,11:00,https://media.api-sports.io/football/teams/12520.png,https://media.api-sports.io/football/teams/12510.png,Friendly International
+1511776,2026-01-22,FT,10,Friendlies,2026,Spain U17,Italy U17,3.0,0.0,11:00,https://media.api-sports.io/football/teams/12520.png,https://media.api-sports.io/football/teams/12510.png,Friendly International
 1510044,2026-01-22,FT,10,Friendlies,2026,Turkey U17,North Macedonia U17,2.0,1.0,11:00,https://media.api-sports.io/football/teams/17982.png,https://media.api-sports.io/football/teams/17967.png,Friendly International
 1501810,2026-01-23,FT,10,Friendlies,2026,Panama,Mexico,0.0,1.0,01:00,https://media.api-sports.io/football/teams/11.png,https://media.api-sports.io/football/teams/16.png,Friendly International
 1510045,2026-01-24,FT,10,Friendlies,2026,Trinidad and Tobago U20,Grenada U20,1.0,1.0,00:00,https://media.api-sports.io/football/teams/11012.png,https://media.api-sports.io/football/teams/10999.png,Friendly International
@@ -66877,25 +66877,25 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1501814,2026-02-15,FT,10,Friendlies,2026,Spain U17,Germany U17,3.0,2.0,16:00,https://media.api-sports.io/football/teams/12520.png,https://media.api-sports.io/football/teams/17954.png,Friendly International
 1525436,2026-02-16,FT,10,Friendlies,2026,Croatia U17,Ukraine U17,0.0,0.0,09:00,https://media.api-sports.io/football/teams/17945.png,https://media.api-sports.io/football/teams/17983.png,Friendly International
 1522483,2026-02-16,FT,10,Friendlies,2026,Singapore U20,Jordan U20,1.0,2.0,11:30,https://media.api-sports.io/football/teams/25108.png,https://media.api-sports.io/football/teams/19627.png,Friendly International
-1525443,2026-02-17,FT,10,Friendlies,2026,Bosnia-Herzegovina U19,Montenegro U18,0.0,0.0,12:00,https://media.api-sports.io/football/teams/10359.png,https://media.api-sports.io/football/teams/27263.png,Friendly International
+1525437,2026-02-17,FT,10,Friendlies,2026,Bosnia-Herzegovina U19,Montenegro U18,0.0,0.0,12:00,https://media.api-sports.io/football/teams/10359.png,https://media.api-sports.io/football/teams/27263.png,Friendly International
 1525438,2026-02-17,FT,10,Friendlies,2026,Cyprus U19,Israel U19,0.0,3.0,12:30,https://media.api-sports.io/football/teams/10360.png,https://media.api-sports.io/football/teams/10366.png,Friendly International
-1525488,2026-02-17,FT,10,Friendlies,2026,Italy U18,Ukraine U18,2.0,2.0,13:30,https://media.api-sports.io/football/teams/19071.png,https://media.api-sports.io/football/teams/22343.png,Friendly International
+1523960,2026-02-17,FT,10,Friendlies,2026,Italy U18,Ukraine U18,2.0,2.0,13:30,https://media.api-sports.io/football/teams/19071.png,https://media.api-sports.io/football/teams/22343.png,Friendly International
 1520592,2026-02-17,FT,10,Friendlies,2026,Czech Republic U19,Turkey U19,1.0,2.0,14:00,https://media.api-sports.io/football/teams/10330.png,https://media.api-sports.io/football/teams/10351.png,Friendly International
-1525444,2026-02-17,FT,10,Friendlies,2026,Spain U19,Norway U19,4.0,1.0,14:00,https://media.api-sports.io/football/teams/10349.png,https://media.api-sports.io/football/teams/10342.png,Friendly International
-1525489,2026-02-17,FT,10,Friendlies,2026,Luxembourg U17,Malta U17,2.0,0.0,14:30,https://media.api-sports.io/football/teams/17963.png,https://media.api-sports.io/football/teams/17964.png,Friendly International
+1525439,2026-02-17,FT,10,Friendlies,2026,Spain U19,Norway U19,4.0,1.0,14:00,https://media.api-sports.io/football/teams/10349.png,https://media.api-sports.io/football/teams/10342.png,Friendly International
+1525491,2026-02-17,FT,10,Friendlies,2026,Luxembourg U17,Malta U17,2.0,0.0,14:30,https://media.api-sports.io/football/teams/17963.png,https://media.api-sports.io/football/teams/17964.png,Friendly International
 1525440,2026-02-18,FT,10,Friendlies,2026,Scotland U17,Norway U17,0.0,2.0,10:00,https://media.api-sports.io/football/teams/17976.png,https://media.api-sports.io/football/teams/17969.png,Friendly International
 1518745,2026-02-18,FT,10,Friendlies,2026,Finland U17,Spain U17,0.0,7.0,11:00,https://media.api-sports.io/football/teams/17952.png,https://media.api-sports.io/football/teams/12520.png,Friendly International
 1501812,2026-02-18,FT,10,Friendlies,2026,Portugal U17,Germany U17,1.0,0.0,11:00,https://media.api-sports.io/football/teams/17971.png,https://media.api-sports.io/football/teams/17954.png,Friendly International
 1521153,2026-02-18,FT,10,Friendlies,2026,Poland U17,Estonia U17,2.0,0.0,13:00,https://media.api-sports.io/football/teams/17970.png,https://media.api-sports.io/football/teams/17950.png,Friendly International
-1525490,2026-02-18,FT,10,Friendlies,2026,Italy U17,France U17,2.0,0.0,14:00,https://media.api-sports.io/football/teams/12510.png,https://media.api-sports.io/football/teams/12507.png,Friendly International
+1525446,2026-02-18,FT,10,Friendlies,2026,Italy U17,France U17,2.0,0.0,14:00,https://media.api-sports.io/football/teams/12510.png,https://media.api-sports.io/football/teams/12507.png,Friendly International
 1525442,2026-02-18,FT,10,Friendlies,2026,Northern Ireland U17,Sweden U17,2.0,1.0,16:00,https://media.api-sports.io/football/teams/17968.png,https://media.api-sports.io/football/teams/17980.png,Friendly International
-1525439,2026-02-19,FT,10,Friendlies,2026,Spain U19,Norway U19,2.0,0.0,10:00,https://media.api-sports.io/football/teams/10349.png,https://media.api-sports.io/football/teams/10342.png,Friendly International
-1525437,2026-02-19,FT,10,Friendlies,2026,Bosnia-Herzegovina U19,Montenegro U18,1.0,1.0,10:00,https://media.api-sports.io/football/teams/10359.png,https://media.api-sports.io/football/teams/27263.png,Friendly International
-1525491,2026-02-19,FT,10,Friendlies,2026,Luxembourg U17,Malta U17,3.0,0.0,10:00,https://media.api-sports.io/football/teams/17963.png,https://media.api-sports.io/football/teams/17964.png,Friendly International
-1523960,2026-02-19,FT,10,Friendlies,2026,Italy U18,Ukraine U18,0.0,1.0,10:00,https://media.api-sports.io/football/teams/19071.png,https://media.api-sports.io/football/teams/22343.png,Friendly International
+1525444,2026-02-19,FT,10,Friendlies,2026,Spain U19,Norway U19,2.0,0.0,10:00,https://media.api-sports.io/football/teams/10349.png,https://media.api-sports.io/football/teams/10342.png,Friendly International
+1525443,2026-02-19,FT,10,Friendlies,2026,Bosnia-Herzegovina U19,Montenegro U18,1.0,1.0,10:00,https://media.api-sports.io/football/teams/10359.png,https://media.api-sports.io/football/teams/27263.png,Friendly International
+1525489,2026-02-19,FT,10,Friendlies,2026,Luxembourg U17,Malta U17,3.0,0.0,10:00,https://media.api-sports.io/football/teams/17963.png,https://media.api-sports.io/football/teams/17964.png,Friendly International
+1525488,2026-02-19,FT,10,Friendlies,2026,Italy U18,Ukraine U18,0.0,1.0,10:00,https://media.api-sports.io/football/teams/19071.png,https://media.api-sports.io/football/teams/22343.png,Friendly International
 1520593,2026-02-19,FT,10,Friendlies,2026,Croatia U19,Czech Republic U19,0.0,0.0,11:00,https://media.api-sports.io/football/teams/10329.png,https://media.api-sports.io/football/teams/10330.png,Friendly International
 1525445,2026-02-19,FT,10,Friendlies,2026,Cyprus U19,Israel U19,1.0,1.0,12:30,https://media.api-sports.io/football/teams/10360.png,https://media.api-sports.io/football/teams/10366.png,Friendly International
-1525446,2026-02-20,FT,10,Friendlies,2026,Italy U17,France U17,1.0,2.0,09:30,https://media.api-sports.io/football/teams/12510.png,https://media.api-sports.io/football/teams/12507.png,Friendly International
+1525490,2026-02-20,FT,10,Friendlies,2026,Italy U17,France U17,1.0,2.0,09:30,https://media.api-sports.io/football/teams/12510.png,https://media.api-sports.io/football/teams/12507.png,Friendly International
 1525448,2026-02-20,FT,10,Friendlies,2026,Dominican Republic U23,Las Vegas Lights,0.0,1.0,15:00,https://media.api-sports.io/football/teams/17871.png,https://media.api-sports.io/football/teams/3998.png,Friendly International
 1525447,2026-02-20,FT,10,Friendlies,2026,Estonia U17,Sweden U17,0.0,2.0,15:00,https://media.api-sports.io/football/teams/17950.png,https://media.api-sports.io/football/teams/17980.png,Friendly International
 1521154,2026-02-21,FT,10,Friendlies,2026,Poland U17,Scotland U17,4.0,2.0,10:00,https://media.api-sports.io/football/teams/17970.png,https://media.api-sports.io/football/teams/17976.png,Friendly International
@@ -66909,8 +66909,8 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1528267,2026-02-26,FT,10,Friendlies,2026,Georgia U17,North Macedonia U17,2.0,1.0,13:00,https://media.api-sports.io/football/teams/17953.png,https://media.api-sports.io/football/teams/17967.png,Friendly International
 1528268,2026-02-28,FT,10,Friendlies,2026,Bulgaria U19,North Macedonia U18,2.0,0.0,12:00,https://media.api-sports.io/football/teams/10328.png,https://media.api-sports.io/football/teams/21472.png,Friendly International
 1527853,2026-02-28,FT,10,Friendlies,2026,Egypt U19,Iraq U19,1.0,0.0,19:30,https://media.api-sports.io/football/teams/27551.png,https://media.api-sports.io/football/teams/27552.png,Friendly International
-1528802,2026-03-03,FT,10,Friendlies,2026,Uruguay U17,Argentina U17,1.0,2.0,20:00,https://media.api-sports.io/football/teams/21212.png,https://media.api-sports.io/football/teams/12500.png,Friendly International
-1536892,2026-03-05,FT,10,Friendlies,2026,Uruguay U17,Argentina U17,1.0,2.0,13:30,https://media.api-sports.io/football/teams/21212.png,https://media.api-sports.io/football/teams/12500.png,Friendly International
+1536892,2026-03-03,FT,10,Friendlies,2026,Uruguay U17,Argentina U17,1.0,2.0,20:00,https://media.api-sports.io/football/teams/21212.png,https://media.api-sports.io/football/teams/12500.png,Friendly International
+1528802,2026-03-05,FT,10,Friendlies,2026,Uruguay U17,Argentina U17,1.0,2.0,13:30,https://media.api-sports.io/football/teams/21212.png,https://media.api-sports.io/football/teams/12500.png,Friendly International
 1536893,2026-03-07,FT,10,Friendlies,2026,Uruguay U17,Ecuador U17,0.0,1.0,19:30,https://media.api-sports.io/football/teams/21212.png,https://media.api-sports.io/football/teams/12506.png,Friendly International
 1536894,2026-03-08,FT,10,Friendlies,2026,Singapore U19,Maldives U20,3.0,4.0,12:30,https://media.api-sports.io/football/teams/19154.png,https://media.api-sports.io/football/teams/25102.png,Friendly International
 1536895,2026-03-10,FT,10,Friendlies,2026,Uruguay U17,Ecuador U17,1.0,0.0,13:00,https://media.api-sports.io/football/teams/21212.png,https://media.api-sports.io/football/teams/12506.png,Friendly International
@@ -67054,8 +67054,8 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1512765,2026-03-31,FT,10,Friendlies,2026,Canada,Tunisia,0.0,0.0,23:30,https://media.api-sports.io/football/teams/5529.png,https://media.api-sports.io/football/teams/28.png,Friendly International
 1501817,2026-04-01,FT,10,Friendlies,2026,Brazil,Croatia,3.0,1.0,00:00,https://media.api-sports.io/football/teams/6.png,https://media.api-sports.io/football/teams/3.png,Friendly International
 1514471,2026-04-01,FT,10,Friendlies,2026,Mexico,Belgium,1.0,1.0,01:00,https://media.api-sports.io/football/teams/16.png,https://media.api-sports.io/football/teams/1.png,Friendly International
-1542229,2026-04-21,FT,10,Friendlies,2026,Spain U17,Ukraine U17,4.0,0.0,17:30,https://media.api-sports.io/football/teams/12520.png,https://media.api-sports.io/football/teams/17983.png,Friendly International
-1542228,2026-04-23,FT,10,Friendlies,2026,Spain U17,Ukraine U17,3.0,1.0,09:00,https://media.api-sports.io/football/teams/12520.png,https://media.api-sports.io/football/teams/17983.png,Friendly International
+1542228,2026-04-21,FT,10,Friendlies,2026,Spain U17,Ukraine U17,4.0,0.0,17:30,https://media.api-sports.io/football/teams/12520.png,https://media.api-sports.io/football/teams/17983.png,Friendly International
+1542229,2026-04-23,FT,10,Friendlies,2026,Spain U17,Ukraine U17,3.0,1.0,09:00,https://media.api-sports.io/football/teams/12520.png,https://media.api-sports.io/football/teams/17983.png,Friendly International
 1543815,2026-04-30,FT,10,Friendlies,2026,Serbia U18,North Macedonia U18,3.0,0.0,10:00,https://media.api-sports.io/football/teams/22437.png,https://media.api-sports.io/football/teams/21472.png,Friendly International
 1545252,2026-05-11,FT,10,Friendlies,2026,Qatar U23,Oman U23,2.0,1.0,14:30,https://media.api-sports.io/football/teams/10954.png,https://media.api-sports.io/football/teams/10950.png,Friendly International
 1545031,2026-05-12,FT,10,Friendlies,2026,Afghanistan U20,Turkmenistan U20,1.0,3.0,07:30,https://media.api-sports.io/football/teams/25089.png,https://media.api-sports.io/football/teams/25112.png,Friendly International
@@ -67078,7 +67078,7 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1528281,2026-05-23,FT,10,Friendlies,2026,Mexico,Ghana,2.0,0.0,02:00,https://media.api-sports.io/football/teams/16.png,https://media.api-sports.io/football/teams/1504.png,Friendly International
 1548412,2026-05-24,FT,10,Friendlies,2026,Singapore U19,United Arab Emirates U19,0.0,4.0,11:30,https://media.api-sports.io/football/teams/19154.png,https://media.api-sports.io/football/teams/22439.png,Friendly International
 1545261,2026-05-26,FT,10,Friendlies,2026,Morocco,Burundi,5.0,0.0,11:00,https://media.api-sports.io/football/teams/31.png,https://media.api-sports.io/football/teams/1528.png,Friendly International
-1546492,2026-05-26,FT,10,Friendlies,2026,North Macedonia U19,Slovenia U18,1.0,3.0,15:00,https://media.api-sports.io/football/teams/10341.png,https://media.api-sports.io/football/teams/21480.png,Friendly International
+1546488,2026-05-26,FT,10,Friendlies,2026,North Macedonia U19,Slovenia U18,1.0,3.0,15:00,https://media.api-sports.io/football/teams/10341.png,https://media.api-sports.io/football/teams/21480.png,Friendly International
 1546511,2026-05-26,FT,10,Friendlies,2026,Tunisia U18,Germany U18,2.0,1.0,15:00,https://media.api-sports.io/football/teams/27791.png,https://media.api-sports.io/football/teams/23258.png,Friendly International
 1540349,2026-05-26,FT,10,Friendlies,2026,Nigeria,Zimbabwe,2.0,0.0,18:30,https://media.api-sports.io/football/teams/19.png,https://media.api-sports.io/football/teams/1522.png,Friendly International
 1546489,2026-05-26,FT,10,Friendlies,2026,Colombia U20,Costa Rica U20,1.0,0.0,22:00,https://media.api-sports.io/football/teams/10285.png,https://media.api-sports.io/football/teams/10308.png,Friendly International
@@ -67086,7 +67086,7 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1548413,2026-05-27,FT,10,Friendlies,2026,Slovakia U19,Germany U19,2.0,3.0,13:00,https://media.api-sports.io/football/teams/10347.png,https://media.api-sports.io/football/teams/10336.png,Friendly International
 1546491,2026-05-27,FT,10,Friendlies,2026,Greece U21,Qatar U23,1.0,2.0,15:30,https://media.api-sports.io/football/teams/8198.png,https://media.api-sports.io/football/teams/10954.png,Friendly International
 1540350,2026-05-27,FT,10,Friendlies,2026,Jamaica,India,2.0,0.0,18:30,https://media.api-sports.io/football/teams/2385.png,https://media.api-sports.io/football/teams/1537.png,Friendly International
-1546488,2026-05-28,FT,10,Friendlies,2026,North Macedonia U19,Slovenia U18,0.0,4.0,09:00,https://media.api-sports.io/football/teams/10341.png,https://media.api-sports.io/football/teams/21480.png,Friendly International
+1546492,2026-05-28,FT,10,Friendlies,2026,North Macedonia U19,Slovenia U18,0.0,4.0,09:00,https://media.api-sports.io/football/teams/10341.png,https://media.api-sports.io/football/teams/21480.png,Friendly International
 1536924,2026-05-28,FT,10,Friendlies,2026,Greece U19,England U18,1.0,2.0,09:30,https://media.api-sports.io/football/teams/10364.png,https://media.api-sports.io/football/teams/21466.png,Friendly International
 1543816,2026-05-28,FT,10,Friendlies,2026,Egypt,Russia,1.0,0.0,18:00,https://media.api-sports.io/football/teams/32.png,https://media.api-sports.io/football/teams/4.png,Friendly International
 1528282,2026-05-28,FT,10,Friendlies,2026,Rep. Of Ireland,Qatar,1.0,0.0,18:45,https://media.api-sports.io/football/teams/776.png,https://media.api-sports.io/football/teams/1569.png,Friendly International
@@ -67292,7 +67292,7 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1544367,2026-06-09,FT,10,Friendlies,2026,Congo DR,Chile,1.0,2.0,16:00,https://media.api-sports.io/football/teams/1508.png,https://media.api-sports.io/football/teams/2383.png,Friendly International
 1545274,2026-06-09,FT,10,Friendlies,2026,Moldova U21,Georgia U21,3.0,2.0,16:00,https://media.api-sports.io/football/teams/8209.png,https://media.api-sports.io/football/teams/8195.png,Friendly International
 1544364,2026-06-09,FT,10,Friendlies,2026,Belarus,Burkina Faso,2.0,2.0,16:30,https://media.api-sports.io/football/teams/1100.png,https://media.api-sports.io/football/teams/1502.png,Friendly International
-1550857,2026-06-09,FT,10,Friendlies,2026,Costa Rica U23,Cuba U23,0.0,0.0,16:30,https://media.api-sports.io/football/teams/17868.png,https://media.api-sports.io/football/teams/17869.png,Friendly International
+1550855,2026-06-09,FT,10,Friendlies,2026,Costa Rica U23,Cuba U23,0.0,0.0,16:30,https://media.api-sports.io/football/teams/17868.png,https://media.api-sports.io/football/teams/17869.png,Friendly International
 1543832,2026-06-09,FT,10,Friendlies,2026,Russia,Trinidad and Tobago,3.0,0.0,17:00,https://media.api-sports.io/football/teams/4.png,https://media.api-sports.io/football/teams/5168.png,Friendly International
 1525493,2026-06-09,FT,10,Friendlies,2026,Hungary,Kazakhstan,3.0,1.0,17:00,https://media.api-sports.io/football/teams/769.png,https://media.api-sports.io/football/teams/1095.png,Friendly International
 1543831,2026-06-09,FT,10,Friendlies,2026,Angola,Central African Republic,3.0,0.0,17:00,https://media.api-sports.io/football/teams/1529.png,https://media.api-sports.io/football/teams/1527.png,Friendly International
@@ -67309,7 +67309,7 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1525494,2026-06-10,FT,10,Friendlies,2026,England,Costa Rica,3.0,0.0,20:00,https://media.api-sports.io/football/teams/10.png,https://media.api-sports.io/football/teams/29.png,Friendly International
 1550832,2026-06-10,FT,10,Friendlies,2026,Brazil U17,United States U17,1.0,0.0,23:00,https://media.api-sports.io/football/teams/12502.png,https://media.api-sports.io/football/teams/12522.png,Friendly International
 1548458,2026-06-11,FT,10,Friendlies,2026,Bolivia,Algeria,0.0,4.0,00:00,https://media.api-sports.io/football/teams/2381.png,https://media.api-sports.io/football/teams/1532.png,Friendly International
-1550855,2026-06-11,FT,10,Friendlies,2026,Costa Rica U23,Cuba U23,1.0,0.0,15:45,https://media.api-sports.io/football/teams/17868.png,https://media.api-sports.io/football/teams/17869.png,Friendly International
+1550857,2026-06-11,FT,10,Friendlies,2026,Costa Rica U23,Cuba U23,1.0,0.0,15:45,https://media.api-sports.io/football/teams/17868.png,https://media.api-sports.io/football/teams/17869.png,Friendly International
 1583645,2026-06-26,FT,10,Friendlies,2026,El Salvador U20,Guatemala U20,0.0,0.0,16:00,https://media.api-sports.io/football/teams/10998.png,https://media.api-sports.io/football/teams/11001.png,Friendly International
 1583628,2026-06-28,FT,10,Friendlies,2026,Finland U17,Estonia U17,0.0,0.0,10:00,https://media.api-sports.io/football/teams/17952.png,https://media.api-sports.io/football/teams/17950.png,Friendly International
 1583629,2026-06-28,FT,10,Friendlies,2026,Latvia U17,Lithuania U17,5.0,1.0,14:00,https://media.api-sports.io/football/teams/17960.png,https://media.api-sports.io/football/teams/17962.png,Friendly International
@@ -67388,13 +67388,13 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1644685,2026-09-18,FT,10,Friendlies,2026,Papua New Guinea,Vanuatu,2.0,1.0,02:00,https://media.api-sports.io/football/teams/8175.png,https://media.api-sports.io/football/teams/5170.png,Friendly International
 1644686,2026-09-18,FT,10,Friendlies,2026,Fiji,Solomon Islands,3.0,3.0,07:45,https://media.api-sports.io/football/teams/5160.png,https://media.api-sports.io/football/teams/5165.png,Friendly International
 1644687,2026-09-18,FT,10,Friendlies,2026,Kuwait,Yemen,1.0,2.0,16:30,https://media.api-sports.io/football/teams/1570.png,https://media.api-sports.io/football/teams/1550.png,Friendly International
-1644688,2026-09-20,FT,10,Friendlies,2026,Botswana U23,Eswatini U23,5.0,1.0,14:00,https://media.api-sports.io/football/teams/20541.png,https://media.api-sports.io/football/teams/20544.png,Friendly International
+1644689,2026-09-20,FT,10,Friendlies,2026,Botswana U23,Eswatini U23,5.0,1.0,14:00,https://media.api-sports.io/football/teams/20541.png,https://media.api-sports.io/football/teams/20544.png,Friendly International
 1640499,2026-09-21,FT,10,Friendlies,2026,New Caledonia,Solomon Islands,0.0,2.0,04:00,https://media.api-sports.io/football/teams/5163.png,https://media.api-sports.io/football/teams/5165.png,Friendly International
 1640500,2026-09-21,FT,10,Friendlies,2026,Fiji,Vanuatu,0.0,1.0,07:00,https://media.api-sports.io/football/teams/5160.png,https://media.api-sports.io/football/teams/5170.png,Friendly International
-1644689,2026-09-21,FT,10,Friendlies,2026,Botswana U23,Eswatini U23,1.0,2.0,07:00,https://media.api-sports.io/football/teams/20541.png,https://media.api-sports.io/football/teams/20544.png,Friendly International
+1644688,2026-09-21,FT,10,Friendlies,2026,Botswana U23,Eswatini U23,1.0,2.0,07:00,https://media.api-sports.io/football/teams/20541.png,https://media.api-sports.io/football/teams/20544.png,Friendly International
 1640822,2026-09-21,FT,10,Friendlies,2026,Dominica,Anguilla,1.0,0.0,15:00,https://media.api-sports.io/football/teams/5531.png,https://media.api-sports.io/football/teams/8150.png,Friendly International
 1640053,2026-09-23,FT,10,Friendlies,2026,Japan U18,Ukraine U18,2.0,1.0,13:00,https://media.api-sports.io/football/teams/22431.png,https://media.api-sports.io/football/teams/22343.png,Friendly International
-1640058,2026-09-23,FT,10,Friendlies,2026,Finland U17,France U17,3.0,1.0,14:00,https://media.api-sports.io/football/teams/17952.png,https://media.api-sports.io/football/teams/12507.png,Friendly International
+1640054,2026-09-23,FT,10,Friendlies,2026,Finland U17,France U17,3.0,1.0,14:00,https://media.api-sports.io/football/teams/17952.png,https://media.api-sports.io/football/teams/12507.png,Friendly International
 1640055,2026-09-23,FT,10,Friendlies,2026,Gibraltar,Sao Tome and Principe,0.0,0.0,16:00,https://media.api-sports.io/football/teams/1093.png,https://media.api-sports.io/football/teams/1494.png,Friendly International
 1610876,2026-09-23,FT,10,Friendlies,2026,Azerbaijan,Tajikistan,1.0,0.0,16:00,https://media.api-sports.io/football/teams/1096.png,https://media.api-sports.io/football/teams/1536.png,Friendly International
 1640823,2026-09-23,PEN,10,Friendlies,2026,France U21,Austria U18,1.0,1.0,17:00,https://media.api-sports.io/football/teams/8194.png,https://media.api-sports.io/football/teams/21460.png,Friendly International
@@ -67413,7 +67413,7 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1640503,2026-09-24,FT,10,Friendlies,2026,Romania U19,Hungary U19,1.0,2.0,14:00,https://media.api-sports.io/football/teams/10378.png,https://media.api-sports.io/football/teams/10365.png,Friendly International
 1644649,2026-09-24,FT,10,Friendlies,2026,ABFF U19,Russia U19,0.0,1.0,15:00,https://media.api-sports.io/football/teams/25809.png,https://media.api-sports.io/football/teams/10344.png,Friendly International
 1644650,2026-09-24,FT,10,Friendlies,2026,Togo U23,Benin U23,0.0,2.0,16:00,https://media.api-sports.io/football/teams/20561.png,https://media.api-sports.io/football/teams/20540.png,Friendly International
-1640054,2026-09-25,FT,10,Friendlies,2026,Finland U17,France U17,1.0,0.0,08:00,https://media.api-sports.io/football/teams/17952.png,https://media.api-sports.io/football/teams/12507.png,Friendly International
+1640058,2026-09-25,FT,10,Friendlies,2026,Finland U17,France U17,1.0,0.0,08:00,https://media.api-sports.io/football/teams/17952.png,https://media.api-sports.io/football/teams/12507.png,Friendly International
 1640059,2026-09-25,FT,10,Friendlies,2026,Poland U17,Czechia U17,4.0,1.0,09:00,https://media.api-sports.io/football/teams/17970.png,https://media.api-sports.io/football/teams/17947.png,Friendly International
 1640060,2026-09-25,FT,10,Friendlies,2026,Poland U19,Switzerland U19,0.0,1.0,09:30,https://media.api-sports.io/football/teams/10376.png,https://media.api-sports.io/football/teams/10350.png,Friendly International
 1583655,2026-09-25,FT,10,Friendlies,2026,Australia,Brazil,1.0,1.0,10:00,https://media.api-sports.io/football/teams/20.png,https://media.api-sports.io/football/teams/6.png,Friendly International
@@ -67430,7 +67430,7 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1644656,2026-09-26,FT,10,Friendlies,2026,Italy U17,Turkey U17,3.0,3.0,13:30,https://media.api-sports.io/football/teams/12510.png,https://media.api-sports.io/football/teams/17982.png,Friendly International
 1644657,2026-09-26,FT,10,Friendlies,2026,Serbia U19,Romania U19,1.0,3.0,14:00,https://media.api-sports.io/football/teams/10346.png,https://media.api-sports.io/football/teams/10378.png,Friendly International
 1640504,2026-09-26,FT,10,Friendlies,2026,Hungary U19,Bulgaria U19,1.0,1.0,14:00,https://media.api-sports.io/football/teams/10365.png,https://media.api-sports.io/football/teams/10328.png,Friendly International
-1644658,2026-09-26,FT,10,Friendlies,2026,Liechtenstein U19,Malta U19,0.0,3.0,16:00,https://media.api-sports.io/football/teams/10369.png,https://media.api-sports.io/football/teams/10372.png,Friendly International
+1644671,2026-09-26,FT,10,Friendlies,2026,Liechtenstein U19,Malta U19,0.0,3.0,16:00,https://media.api-sports.io/football/teams/10369.png,https://media.api-sports.io/football/teams/10372.png,Friendly International
 1628997,2026-09-26,FT,10,Friendlies,2026,USA,Peru,4.0,1.0,20:30,https://media.api-sports.io/football/teams/2384.png,https://media.api-sports.io/football/teams/30.png,Friendly International
 1610877,2026-09-26,FT,10,Friendlies,2026,Canada,Chile,1.0,0.0,23:00,https://media.api-sports.io/football/teams/5529.png,https://media.api-sports.io/football/teams/2383.png,Friendly International
 1628996,2026-09-27,FT,10,Friendlies,2026,Mexico,Colombia,1.0,1.0,01:00,https://media.api-sports.io/football/teams/16.png,https://media.api-sports.io/football/teams/8.png,Friendly International
@@ -67461,7 +67461,7 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1644668,2026-09-28,FT,10,Friendlies,2026,Italy U19,Turkey U19,3.0,0.0,13:30,https://media.api-sports.io/football/teams/10338.png,https://media.api-sports.io/football/teams/10351.png,Friendly International
 1640067,2026-09-28,FT,10,Friendlies,2026,Kyrgyzstan,Maldives,5.0,0.0,14:00,https://media.api-sports.io/football/teams/1554.png,https://media.api-sports.io/football/teams/1549.png,Friendly International
 1644670,2026-09-28,FT,10,Friendlies,2026,North Macedonia U21,Russia U21,2.0,3.0,14:00,https://media.api-sports.io/football/teams/8212.png,https://media.api-sports.io/football/teams/8219.png,Friendly International
-1644671,2026-09-28,FT,10,Friendlies,2026,Liechtenstein U19,Malta U19,0.0,4.0,14:00,https://media.api-sports.io/football/teams/10369.png,https://media.api-sports.io/football/teams/10372.png,Friendly International
+1644658,2026-09-28,FT,10,Friendlies,2026,Liechtenstein U19,Malta U19,0.0,4.0,14:00,https://media.api-sports.io/football/teams/10369.png,https://media.api-sports.io/football/teams/10372.png,Friendly International
 1638593,2026-09-28,FT,10,Friendlies,2026,England U17,Israel U17,2.0,1.0,14:00,https://media.api-sports.io/football/teams/17949.png,https://media.api-sports.io/football/teams/18914.png,Friendly International
 1640827,2026-09-28,FT,10,Friendlies,2026,Serbia U18,Russia U18,0.0,2.0,14:00,https://media.api-sports.io/football/teams/22437.png,https://media.api-sports.io/football/teams/25280.png,Friendly International
 1644672,2026-09-28,FT,10,Friendlies,2026,Slovenia U19,United Arab Emirates U19,3.0,0.0,14:30,https://media.api-sports.io/football/teams/10348.png,https://media.api-sports.io/football/teams/22439.png,Friendly International
@@ -67547,7 +67547,7 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1642998,2026-10-03,FT,10,Friendlies,2026,Germany U19,Czechia U19,1.0,1.0,09:00,https://media.api-sports.io/football/teams/10336.png,https://media.api-sports.io/football/teams/10330.png,Friendly International
 1644641,2026-10-03,FT,10,Friendlies,2026,Slovenia U19,Republic of Ireland U19,1.0,2.0,09:00,https://media.api-sports.io/football/teams/10348.png,https://media.api-sports.io/football/teams/10377.png,Friendly International
 1648280,2026-10-03,FT,10,Friendlies,2026,France U17,United States U17,4.0,1.0,10:00,https://media.api-sports.io/football/teams/12507.png,https://media.api-sports.io/football/teams/12522.png,Friendly International
-1642999,2026-10-03,FT,10,Friendlies,2026,Finland U18,Wales U18,3.0,2.0,10:00,https://media.api-sports.io/football/teams/21467.png,https://media.api-sports.io/football/teams/21481.png,Friendly International
+1643006,2026-10-03,FT,10,Friendlies,2026,Finland U18,Wales U18,3.0,2.0,10:00,https://media.api-sports.io/football/teams/21467.png,https://media.api-sports.io/football/teams/21481.png,Friendly International
 1643197,2026-10-03,FT,10,Friendlies,2026,Norway U18,USA U18,3.0,2.0,10:00,https://media.api-sports.io/football/teams/21474.png,https://media.api-sports.io/football/teams/22342.png,Friendly International
 1632352,2026-10-03,FT,10,Friendlies,2026,Netherlands U19,Austria U19,0.0,1.0,12:00,https://media.api-sports.io/football/teams/10340.png,https://media.api-sports.io/football/teams/10326.png,Friendly International
 1632356,2026-10-03,FT,10,Friendlies,2026,Netherlands U17,Belgium U17,1.0,5.0,12:00,https://media.api-sports.io/football/teams/12514.png,https://media.api-sports.io/football/teams/17942.png,Friendly International
@@ -67570,7 +67570,7 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1643199,2026-10-04,FT,10,Friendlies,2026,Faroe Islands U19,United Arab Emirates U19,2.0,4.0,09:30,https://media.api-sports.io/football/teams/10362.png,https://media.api-sports.io/football/teams/22439.png,Friendly International
 1644624,2026-10-04,FT,10,Friendlies,2026,Croatia U19,Turkey U19,2.0,0.0,10:00,https://media.api-sports.io/football/teams/10329.png,https://media.api-sports.io/football/teams/10351.png,Friendly International
 1638600,2026-10-04,FT,10,Friendlies,2026,Germany U17,England U17,3.0,2.0,10:00,https://media.api-sports.io/football/teams/17954.png,https://media.api-sports.io/football/teams/17949.png,Friendly International
-1644409,2026-10-04,FT,10,Friendlies,2026,North Macedonia U18,Montenegro U18,0.0,1.0,11:00,https://media.api-sports.io/football/teams/21472.png,https://media.api-sports.io/football/teams/27263.png,Friendly International
+1648282,2026-10-04,FT,10,Friendlies,2026,North Macedonia U18,Montenegro U18,0.0,1.0,11:00,https://media.api-sports.io/football/teams/21472.png,https://media.api-sports.io/football/teams/27263.png,Friendly International
 1648283,2026-10-04,FT,10,Friendlies,2026,China PR U20,Indonesia U20,1.0,0.0,11:35,https://media.api-sports.io/football/teams/17262.png,https://media.api-sports.io/football/teams/21057.png,Friendly International
 1644625,2026-10-04,PEN,10,Friendlies,2026,Uzbekistan U20,Saudi Arabia U20,2.0,2.0,12:00,https://media.api-sports.io/football/teams/21061.png,https://media.api-sports.io/football/teams/10301.png,Friendly International
 1643003,2026-10-04,FT,10,Friendlies,2026,Denmark U20,United States U20,3.0,3.0,12:00,https://media.api-sports.io/football/teams/22429.png,https://media.api-sports.io/football/teams/10306.png,Friendly International
@@ -67582,7 +67582,7 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1638601,2026-10-04,FT,10,Friendlies,2026,Egypt,South Africa,0.0,1.0,18:00,https://media.api-sports.io/football/teams/32.png,https://media.api-sports.io/football/teams/1531.png,Friendly International
 1640516,2026-10-05,FT,10,Friendlies,2026,Hungary U18,Italy U18,1.0,3.0,08:30,https://media.api-sports.io/football/teams/22498.png,https://media.api-sports.io/football/teams/19071.png,Friendly International
 1640831,2026-10-05,FT,10,Friendlies,2026,Wales U19,Northern Ireland U19,0.0,0.0,09:00,https://media.api-sports.io/football/teams/10353.png,https://media.api-sports.io/football/teams/10375.png,Friendly International
-1643006,2026-10-05,FT,10,Friendlies,2026,Finland U18,Wales U18,2.0,0.0,09:00,https://media.api-sports.io/football/teams/21467.png,https://media.api-sports.io/football/teams/21481.png,Friendly International
+1642999,2026-10-05,FT,10,Friendlies,2026,Finland U18,Wales U18,2.0,0.0,09:00,https://media.api-sports.io/football/teams/21467.png,https://media.api-sports.io/football/teams/21481.png,Friendly International
 1644628,2026-10-05,FT,10,Friendlies,2026,USA U19,Norway U19,4.0,3.0,09:00,https://media.api-sports.io/football/teams/25282.png,https://media.api-sports.io/football/teams/10342.png,Friendly International
 1643200,2026-10-05,FT,10,Friendlies,2026,Croatia U18,Chile U17,0.0,1.0,10:30,https://media.api-sports.io/football/teams/22340.png,https://media.api-sports.io/football/teams/12505.png,Friendly International
 1637606,2026-10-05,FT,10,Friendlies,2026,England U19,Belgium U19,0.0,1.0,11:00,https://media.api-sports.io/football/teams/10332.png,https://media.api-sports.io/football/teams/10327.png,Friendly International
@@ -67602,7 +67602,7 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1610880,2026-10-05,FT,10,Friendlies,2026,Liechtenstein,Gibraltar,0.0,2.0,18:45,https://media.api-sports.io/football/teams/1107.png,https://media.api-sports.io/football/teams/1093.png,Friendly International
 1643012,2026-10-06,FT,10,Friendlies,2026,Australia U23,Korea Republic U23,2.0,2.0,02:00,https://media.api-sports.io/football/teams/10927.png,https://media.api-sports.io/football/teams/10177.png,Friendly International
 1640079,2026-10-06,FT,10,Friendlies,2026,Poland U18,Uruguay U18,0.0,1.0,08:00,https://media.api-sports.io/football/teams/21476.png,https://media.api-sports.io/football/teams/27068.png,Friendly International
-1648282,2026-10-06,FT,10,Friendlies,2026,North Macedonia U18,Montenegro U18,1.0,0.0,09:00,https://media.api-sports.io/football/teams/21472.png,https://media.api-sports.io/football/teams/27263.png,Friendly International
+1644409,2026-10-06,FT,10,Friendlies,2026,North Macedonia U18,Montenegro U18,1.0,0.0,09:00,https://media.api-sports.io/football/teams/21472.png,https://media.api-sports.io/football/teams/27263.png,Friendly International
 1643014,2026-10-06,PEN,10,Friendlies,2026,USA U18,Netherlands U18,2.0,2.0,09:00,https://media.api-sports.io/football/teams/22342.png,https://media.api-sports.io/football/teams/22435.png,Friendly International
 1643013,2026-10-06,FT,10,Friendlies,2026,Belgium U18,Norway U19,0.0,0.0,09:00,https://media.api-sports.io/football/teams/22425.png,https://media.api-sports.io/football/teams/10342.png,Friendly International
 1648274,2026-10-06,FT,10,Friendlies,2026,Croatia U17,Italy U17,0.0,1.0,10:00,https://media.api-sports.io/football/teams/17945.png,https://media.api-sports.io/football/teams/12510.png,Friendly International
@@ -67633,24 +67633,40 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1649540,2026-11-11,FT,10,Friendlies,2026,Sint Maarten,Anguilla,5.0,1.0,00:30,https://media.api-sports.io/football/teams/10985.png,https://media.api-sports.io/football/teams/8150.png,Friendly International
 1647634,2026-11-11,FT,10,Friendlies,2026,China U19,Vietnam U19,3.0,1.0,11:35,https://media.api-sports.io/football/teams/25359.png,https://media.api-sports.io/football/teams/19157.png,Friendly International
 1647357,2026-11-11,FT,10,Friendlies,2026,Vietnam,Chinese Taipei,2.0,0.0,12:00,https://media.api-sports.io/football/teams/1542.png,https://media.api-sports.io/football/teams/1557.png,Friendly International
+1667366,2026-11-11,FT,10,Friendlies,2026,Jordan U20,Indonesia U20,2.0,0.0,12:30,https://media.api-sports.io/football/teams/19627.png,https://media.api-sports.io/football/teams/21057.png,Friendly International
 1647635,2026-11-11,FT,10,Friendlies,2026,England U18,Netherlands U18,3.0,2.0,14:00,https://media.api-sports.io/football/teams/21466.png,https://media.api-sports.io/football/teams/22435.png,Friendly International
 1649007,2026-11-11,FT,10,Friendlies,2026,Switzerland U18,Norway U19,2.0,1.0,14:00,https://media.api-sports.io/football/teams/22341.png,https://media.api-sports.io/football/teams/10342.png,Friendly International
+1667367,2026-11-11,FT,10,Friendlies,2026,Costa Rica U17,Canada W U17,3.0,3.0,16:30,https://media.api-sports.io/football/teams/20990.png,https://media.api-sports.io/football/teams/12504.png,Friendly International
 1586134,2026-11-12,FT,10,Friendlies,2026,New Zealand,India,5.0,0.0,06:10,https://media.api-sports.io/football/teams/4673.png,https://media.api-sports.io/football/teams/1537.png,Friendly International
 1649008,2026-11-12,FT,10,Friendlies,2026,Thailand U23,Qatar U23,1.0,2.0,08:00,https://media.api-sports.io/football/teams/10960.png,https://media.api-sports.io/football/teams/10954.png,Friendly International
+1667325,2026-11-12,FT,10,Friendlies,2026,Kazakhstan U21,Belarus U21,0.0,1.0,09:00,https://media.api-sports.io/football/teams/8202.png,https://media.api-sports.io/football/teams/8182.png,Friendly International
 1649009,2026-11-12,FT,10,Friendlies,2026,Singapore U23,Vietnam U23,0.0,1.0,12:00,https://media.api-sports.io/football/teams/10956.png,https://media.api-sports.io/football/teams/10964.png,Friendly International
 1649010,2026-11-12,FT,10,Friendlies,2026,Scotland U21,Ukraine U21,4.0,0.0,13:00,https://media.api-sports.io/football/teams/8221.png,https://media.api-sports.io/football/teams/8228.png,Friendly International
+1667326,2026-11-12,FT,10,Friendlies,2026,Serbia U21,North Macedonia U21,2.0,0.0,13:00,https://media.api-sports.io/football/teams/8222.png,https://media.api-sports.io/football/teams/8212.png,Friendly International
 1647358,2026-11-12,FT,10,Friendlies,2026,Uzbekistan,Russia,2.0,3.0,15:00,https://media.api-sports.io/football/teams/1568.png,https://media.api-sports.io/football/teams/4.png,Friendly International
+1667329,2026-11-12,FT,10,Friendlies,2026,Egypt U20,Tanzania U20,2.0,0.0,15:00,https://media.api-sports.io/football/teams/11027.png,https://media.api-sports.io/football/teams/11047.png,Friendly International
+1667328,2026-11-12,FT,10,Friendlies,2026,Portugal U18,Norway U18,1.0,0.0,15:00,https://media.api-sports.io/football/teams/19073.png,https://media.api-sports.io/football/teams/21474.png,Friendly International
+1667327,2026-11-12,FT,10,Friendlies,2026,Qatar U17,Honduras U17,2.0,2.0,15:00,https://media.api-sports.io/football/teams/21443.png,https://media.api-sports.io/football/teams/20997.png,Friendly International
 1649541,2026-11-12,FT,10,Friendlies,2026,France U20,Denmark U20,0.0,1.0,16:00,https://media.api-sports.io/football/teams/10287.png,https://media.api-sports.io/football/teams/22429.png,Friendly International
 1649011,2026-11-12,FT,10,Friendlies,2026,Lithuania,Suriname,0.0,0.0,17:00,https://media.api-sports.io/football/teams/1097.png,https://media.api-sports.io/football/teams/8171.png,Friendly International
 1647359,2026-11-12,FT,10,Friendlies,2026,Malta,Eswatini,1.0,1.0,17:30,https://media.api-sports.io/football/teams/1112.png,https://media.api-sports.io/football/teams/2995.png,Friendly International
+1667330,2026-11-12,FT,10,Friendlies,2026,Colombia U19,Paraguay U20,2.0,0.0,18:00,https://media.api-sports.io/football/teams/18981.png,https://media.api-sports.io/football/teams/16202.png,Friendly International
+1667331,2026-11-13,FT,10,Friendlies,2026,United States U20,Japan U19,0.0,2.0,01:00,https://media.api-sports.io/football/teams/10306.png,https://media.api-sports.io/football/teams/18982.png,Friendly International
+1667332,2026-11-13,FT,10,Friendlies,2026,Mangere United,Tonga,1.0,1.0,05:30,https://media.api-sports.io/football/teams/24262.png,https://media.api-sports.io/football/teams/5542.png,Friendly International
+1667333,2026-11-13,FT,10,Friendlies,2026,Uzbekistan U20,Venezuela U20,2.0,2.0,11:00,https://media.api-sports.io/football/teams/21061.png,https://media.api-sports.io/football/teams/10314.png,Friendly International
 1649012,2026-11-13,FT,10,Friendlies,2026,Czechia U18,Poland U18,0.0,3.0,11:00,https://media.api-sports.io/football/teams/21465.png,https://media.api-sports.io/football/teams/21476.png,Friendly International
 1640083,2026-11-13,FT,10,Friendlies,2026,Singapore,Paraguay,1.0,4.0,12:00,https://media.api-sports.io/football/teams/1546.png,https://media.api-sports.io/football/teams/2380.png,Friendly International
+1667334,2026-11-13,FT,10,Friendlies,2026,Russia U21,Kyrgyz Republic U23,7.0,0.0,12:00,https://media.api-sports.io/football/teams/8219.png,https://media.api-sports.io/football/teams/10941.png,Friendly International
+1667335,2026-11-13,FT,10,Friendlies,2026,Montenegro U21,Bosnia-Herzegovina U21,1.0,3.0,13:00,https://media.api-sports.io/football/teams/8210.png,https://media.api-sports.io/football/teams/8184.png,Friendly International
 1647636,2026-11-13,FT,10,Friendlies,2026,United Arab Emirates,Honduras,3.0,1.0,14:15,https://media.api-sports.io/football/teams/1563.png,https://media.api-sports.io/football/teams/4672.png,Friendly International
 1647361,2026-11-13,FT,10,Friendlies,2026,Saudi Arabia,South Korea,3.0,2.0,14:30,https://media.api-sports.io/football/teams/23.png,https://media.api-sports.io/football/teams/17.png,Friendly International
 1640084,2026-11-13,FT,10,Friendlies,2026,Qatar,Australia,0.0,3.0,14:45,https://media.api-sports.io/football/teams/1569.png,https://media.api-sports.io/football/teams/20.png,Friendly International
+1667336,2026-11-13,FT,10,Friendlies,2026,Iraq,Lebanon,0.0,0.0,15:00,https://media.api-sports.io/football/teams/1567.png,https://media.api-sports.io/football/teams/1551.png,Friendly International
+1667337,2026-11-13,FT,10,Friendlies,2026,Côte d'Ivoire U20,Morocco U20,0.0,0.0,15:30,https://media.api-sports.io/football/teams/11026.png,https://media.api-sports.io/football/teams/11039.png,Friendly International
 1649542,2026-11-13,FT,10,Friendlies,2026,Kuwait,Syria,3.0,0.0,16:30,https://media.api-sports.io/football/teams/1570.png,https://media.api-sports.io/football/teams/1565.png,Friendly International
 1649543,2026-11-13,FT,10,Friendlies,2026,Poland U21,Norway U21,2.0,0.0,16:30,https://media.api-sports.io/football/teams/8215.png,https://media.api-sports.io/football/teams/8214.png,Friendly International
 1649013,2026-11-13,FT,10,Friendlies,2026,Germany U21,Belgium U21,1.0,2.0,17:00,https://media.api-sports.io/football/teams/8196.png,https://media.api-sports.io/football/teams/8183.png,Friendly International
+1667338,2026-11-13,FT,10,Friendlies,2026,Saudi Arabia U23,Kuwait U23,1.0,0.0,17:00,https://media.api-sports.io/football/teams/10955.png,https://media.api-sports.io/football/teams/10940.png,Friendly International
 1647637,2026-11-13,FT,10,Friendlies,2026,France U21,Italy U21,1.0,2.0,17:30,https://media.api-sports.io/football/teams/8194.png,https://media.api-sports.io/football/teams/8201.png,Friendly International
 1649014,2026-11-13,FT,10,Friendlies,2026,Albania U21,Luxembourg U21,3.0,1.0,18:00,https://media.api-sports.io/football/teams/8177.png,https://media.api-sports.io/football/teams/8207.png,Friendly International
 1649544,2026-11-13,FT,10,Friendlies,2026,Spain U21,Japan U21,2.0,0.0,18:00,https://media.api-sports.io/football/teams/8224.png,https://media.api-sports.io/football/teams/23539.png,Friendly International
@@ -67661,6 +67677,7 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1640518,2026-11-14,FT,10,Friendlies,2026,Colombia,Chile,1.0,0.0,00:00,https://media.api-sports.io/football/teams/8.png,https://media.api-sports.io/football/teams/2383.png,Friendly International
 1647363,2026-11-14,FT,10,Friendlies,2026,Ecuador,Costa Rica,2.0,0.0,00:00,https://media.api-sports.io/football/teams/2382.png,https://media.api-sports.io/football/teams/29.png,Friendly International
 1647364,2026-11-14,FT,10,Friendlies,2026,Peru,Bolivia,2.0,0.0,01:00,https://media.api-sports.io/football/teams/30.png,https://media.api-sports.io/football/teams/2381.png,Friendly International
+1667339,2026-11-14,FT,10,Friendlies,2026,Tahiti,Cook Islands,4.0,0.0,05:30,https://media.api-sports.io/football/teams/5167.png,https://media.api-sports.io/football/teams/8174.png,Friendly International
 1647638,2026-11-14,FT,10,Friendlies,2026,Bahrain,Yemen,3.0,1.0,06:00,https://media.api-sports.io/football/teams/1547.png,https://media.api-sports.io/football/teams/1550.png,Friendly International
 1649016,2026-11-14,FT,10,Friendlies,2026,Korea Republic U21,Mexico U23,0.0,0.0,07:00,https://media.api-sports.io/football/teams/23540.png,https://media.api-sports.io/football/teams/10178.png,Friendly International
 1649017,2026-11-14,FT,10,Friendlies,2026,Thailand U23,Singapore U23,3.0,1.0,08:00,https://media.api-sports.io/football/teams/10960.png,https://media.api-sports.io/football/teams/10956.png,Friendly International
@@ -67670,27 +67687,51 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1647360,2026-11-14,FT,10,Friendlies,2026,Chinese Taipei,Kyrgyzstan,0.0,3.0,12:00,https://media.api-sports.io/football/teams/1557.png,https://media.api-sports.io/football/teams/1554.png,Friendly International
 1647365,2026-11-14,FT,10,Friendlies,2026,China,Malaysia,2.0,0.0,12:00,https://media.api-sports.io/football/teams/1566.png,https://media.api-sports.io/football/teams/1538.png,Friendly International
 1649019,2026-11-14,FT,10,Friendlies,2026,Vietnam U23,Qatar U23,1.0,1.0,12:00,https://media.api-sports.io/football/teams/10964.png,https://media.api-sports.io/football/teams/10954.png,Friendly International
+1667342,2026-11-14,FT,10,Friendlies,2026,Azerbaijan U21,Oman U23,2.0,1.0,13:00,https://media.api-sports.io/football/teams/8181.png,https://media.api-sports.io/football/teams/10950.png,Friendly International
+1667340,2026-11-14,FT,10,Friendlies,2026,UAE U23,Jordan U23,2.0,2.0,13:00,https://media.api-sports.io/football/teams/10184.png,https://media.api-sports.io/football/teams/10938.png,Friendly International
 1649018,2026-11-14,FT,10,Friendlies,2026,Turkey U18,Germany U18,0.0,2.0,13:00,https://media.api-sports.io/football/teams/19075.png,https://media.api-sports.io/football/teams/23258.png,Friendly International
+1667341,2026-11-14,FT,10,Friendlies,2026,Jordan U20,USA U19,0.0,4.0,13:00,https://media.api-sports.io/football/teams/19627.png,https://media.api-sports.io/football/teams/25282.png,Friendly International
 1648285,2026-11-14,FT,10,Friendlies,2026,Palestine,Iran,0.0,2.0,15:00,https://media.api-sports.io/football/teams/1562.png,https://media.api-sports.io/football/teams/22.png,Friendly International
+1667343,2026-11-14,FT,10,Friendlies,2026,Iraq U23,Lebanon U23,1.0,1.0,15:00,https://media.api-sports.io/football/teams/10192.png,https://media.api-sports.io/football/teams/10943.png,Friendly International
+1667344,2026-11-14,FT,10,Friendlies,2026,Canada W U17,United States U17,0.0,2.0,16:00,https://media.api-sports.io/football/teams/12504.png,https://media.api-sports.io/football/teams/12522.png,Friendly International
 1647641,2026-11-14,FT,10,Friendlies,2026,Basque Country,Venezuela,1.0,0.0,19:00,https://media.api-sports.io/football/teams/23263.png,https://media.api-sports.io/football/teams/2379.png,Friendly International
+1667345,2026-11-14,FT,10,Friendlies,2026,Paraguay U20,Japan U19,1.0,5.0,20:00,https://media.api-sports.io/football/teams/16202.png,https://media.api-sports.io/football/teams/18982.png,Friendly International
+1667346,2026-11-15,FT,10,Friendlies,2026,United States U20,Colombia U19,3.0,0.0,00:00,https://media.api-sports.io/football/teams/10306.png,https://media.api-sports.io/football/teams/18981.png,Friendly International
 1586133,2026-11-15,FT,10,Friendlies,2026,New Zealand,India,3.0,0.0,03:10,https://media.api-sports.io/football/teams/4673.png,https://media.api-sports.io/football/teams/1537.png,Friendly International
+1667347,2026-11-15,FT,10,Friendlies,2026,Kazakhstan U21,Belarus U21,1.0,2.0,09:00,https://media.api-sports.io/football/teams/8202.png,https://media.api-sports.io/football/teams/8182.png,Friendly International
 1649546,2026-11-15,FT,10,Friendlies,2026,France U20,Denmark U20,3.0,2.0,13:00,https://media.api-sports.io/football/teams/10287.png,https://media.api-sports.io/football/teams/22429.png,Friendly International
 1649020,2026-11-15,FT,10,Friendlies,2026,Scotland U21,USA U21,1.0,1.0,14:00,https://media.api-sports.io/football/teams/8221.png,https://media.api-sports.io/football/teams/27072.png,Friendly International
+1667348,2026-11-15,FT,10,Friendlies,2026,Norway U18,USA U18,3.0,3.0,15:00,https://media.api-sports.io/football/teams/21474.png,https://media.api-sports.io/football/teams/22342.png,Friendly International
+1667349,2026-11-15,FT,10,Friendlies,2026,Suriname,Eswatini,4.0,0.0,17:00,https://media.api-sports.io/football/teams/8171.png,https://media.api-sports.io/football/teams/2995.png,Friendly International
+1667350,2026-11-16,FT,10,Friendlies,2026,Uzbekistan U20,Venezuela U20,5.0,2.0,11:00,https://media.api-sports.io/football/teams/21061.png,https://media.api-sports.io/football/teams/10314.png,Friendly International
 1649021,2026-11-16,FT,10,Friendlies,2026,Poland U18,Czechia U18,1.0,0.0,11:00,https://media.api-sports.io/football/teams/21476.png,https://media.api-sports.io/football/teams/21465.png,Friendly International
+1667351,2026-11-16,FT,10,Friendlies,2026,Russia U21,Kyrgyz Republic U23,2.0,0.0,12:00,https://media.api-sports.io/football/teams/8219.png,https://media.api-sports.io/football/teams/10941.png,Friendly International
+1667352,2026-11-16,FT,10,Friendlies,2026,Indonesia U20,USA U19,0.0,0.0,13:00,https://media.api-sports.io/football/teams/21057.png,https://media.api-sports.io/football/teams/25282.png,Friendly International
 1649022,2026-11-16,FT,10,Friendlies,2026,Chile U20,Mexico U20,2.0,2.0,14:00,https://media.api-sports.io/football/teams/16201.png,https://media.api-sports.io/football/teams/10293.png,Friendly International
 1649547,2026-11-16,FT,10,Friendlies,2026,Kosovo U21,Luxembourg U21,0.0,2.0,15:00,https://media.api-sports.io/football/teams/8203.png,https://media.api-sports.io/football/teams/8207.png,Friendly International
+1667353,2026-11-16,FT,10,Friendlies,2026,Egypt U20,Tanzania U20,2.0,0.0,15:00,https://media.api-sports.io/football/teams/11027.png,https://media.api-sports.io/football/teams/11047.png,Friendly International
 1647642,2026-11-16,FT,10,Friendlies,2026,Switzerland U18,England U18,2.0,1.0,15:00,https://media.api-sports.io/football/teams/22341.png,https://media.api-sports.io/football/teams/21466.png,Friendly International
+1667354,2026-11-16,FT,10,Friendlies,2026,Côte d'Ivoire U20,Morocco U20,0.0,1.0,16:00,https://media.api-sports.io/football/teams/11026.png,https://media.api-sports.io/football/teams/11039.png,Friendly International
 1649548,2026-11-16,FT,10,Friendlies,2026,Italy U21,Belgium U21,2.0,2.0,17:15,https://media.api-sports.io/football/teams/8201.png,https://media.api-sports.io/football/teams/8183.png,Friendly International
 1638605,2026-11-16,FT,10,Friendlies,2026,Andorra,Azerbaijan,1.0,3.0,18:00,https://media.api-sports.io/football/teams/1110.png,https://media.api-sports.io/football/teams/1096.png,Friendly International
+1667356,2026-11-16,FT,10,Friendlies,2026,Hungary U21,Cyprus U21,5.0,3.0,18:00,https://media.api-sports.io/football/teams/16500.png,https://media.api-sports.io/football/teams/8187.png,Friendly International
+1667355,2026-11-16,FT,10,Friendlies,2026,Japan U19,Colombia U19,3.0,1.0,18:00,https://media.api-sports.io/football/teams/18982.png,https://media.api-sports.io/football/teams/18981.png,Friendly International
 1646121,2026-11-16,FT,10,Friendlies,2026,England U21,France U21,3.0,2.0,19:30,https://media.api-sports.io/football/teams/8190.png,https://media.api-sports.io/football/teams/8194.png,Friendly International
 1649549,2026-11-16,FT,10,Friendlies,2026,Brazil U20,Peru U20,9.0,0.0,23:00,https://media.api-sports.io/football/teams/16200.png,https://media.api-sports.io/football/teams/16203.png,Friendly International
+1667357,2026-11-17,FT,10,Friendlies,2026,Tahiti,Cook Islands,3.0,3.0,05:30,https://media.api-sports.io/football/teams/5167.png,https://media.api-sports.io/football/teams/8174.png,Friendly International
 1647367,2026-11-17,FT,10,Friendlies,2026,Yemen,Malaysia,1.0,2.0,06:00,https://media.api-sports.io/football/teams/1550.png,https://media.api-sports.io/football/teams/1538.png,Friendly International
 1640087,2026-11-17,FT,10,Friendlies,2026,Singapore,Brazil,0.0,7.0,10:00,https://media.api-sports.io/football/teams/1546.png,https://media.api-sports.io/football/teams/6.png,Friendly International
 1649024,2026-11-17,FT,10,Friendlies,2026,Korea Republic U21,Mexico U23,0.0,0.0,10:00,https://media.api-sports.io/football/teams/23540.png,https://media.api-sports.io/football/teams/10178.png,Friendly International
 1649025,2026-11-17,FT,10,Friendlies,2026,Norway U19,Netherlands U18,1.0,3.0,11:00,https://media.api-sports.io/football/teams/10342.png,https://media.api-sports.io/football/teams/22435.png,Friendly International
 1647366,2026-11-17,FT,10,Friendlies,2026,Kyrgyzstan,Vietnam,2.0,1.0,12:00,https://media.api-sports.io/football/teams/1554.png,https://media.api-sports.io/football/teams/1542.png,Friendly International
 1647368,2026-11-17,FT,10,Friendlies,2026,China,Bahrain,2.0,2.0,12:00,https://media.api-sports.io/football/teams/1566.png,https://media.api-sports.io/football/teams/1547.png,Friendly International
+1667361,2026-11-17,FT,10,Friendlies,2026,Lebanon,Palestine,0.0,0.0,13:00,https://media.api-sports.io/football/teams/1551.png,https://media.api-sports.io/football/teams/1562.png,Friendly International
+1667363,2026-11-17,FT,10,Friendlies,2026,Azerbaijan U21,Oman U23,4.0,2.0,13:00,https://media.api-sports.io/football/teams/8181.png,https://media.api-sports.io/football/teams/10950.png,Friendly International
 1649026,2026-11-17,FT,10,Friendlies,2026,Ukraine U21,USA U21,0.0,3.0,13:00,https://media.api-sports.io/football/teams/8228.png,https://media.api-sports.io/football/teams/27072.png,Friendly International
+1667358,2026-11-17,FT,10,Friendlies,2026,UAE U23,Jordan U23,0.0,2.0,13:00,https://media.api-sports.io/football/teams/10184.png,https://media.api-sports.io/football/teams/10938.png,Friendly International
+1667362,2026-11-17,FT,10,Friendlies,2026,Iraq U23,Lebanon U23,4.0,1.0,13:00,https://media.api-sports.io/football/teams/10192.png,https://media.api-sports.io/football/teams/10943.png,Friendly International
+1667359,2026-11-17,FT,10,Friendlies,2026,Saudi Arabia U23,Kuwait U23,3.0,2.0,13:00,https://media.api-sports.io/football/teams/10955.png,https://media.api-sports.io/football/teams/10940.png,Friendly International
+1667360,2026-11-17,FT,10,Friendlies,2026,Portugal U18,USA U18,2.0,1.0,13:00,https://media.api-sports.io/football/teams/19073.png,https://media.api-sports.io/football/teams/22342.png,Friendly International
 1640088,2026-11-17,FT,10,Friendlies,2026,Japan,Paraguay,1.0,2.0,13:10,https://media.api-sports.io/football/teams/12.png,https://media.api-sports.io/football/teams/2380.png,Friendly International
 1647369,2026-11-17,FT,10,Friendlies,2026,Qatar,South Korea,0.0,1.0,14:00,https://media.api-sports.io/football/teams/1569.png,https://media.api-sports.io/football/teams/17.png,Friendly International
 1649023,2026-11-17,FT,10,Friendlies,2026,Turkey U18,Germany U18,1.0,4.0,14:00,https://media.api-sports.io/football/teams/19075.png,https://media.api-sports.io/football/teams/23258.png,Friendly International
@@ -67698,25 +67739,34 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1647370,2026-11-17,FT,10,Friendlies,2026,Saudi Arabia,Uzbekistan,1.0,2.0,15:30,https://media.api-sports.io/football/teams/23.png,https://media.api-sports.io/football/teams/1568.png,Friendly International
 1647371,2026-11-17,FT,10,Friendlies,2026,Russia,Venezuela,2.0,0.0,16:00,https://media.api-sports.io/football/teams/4.png,https://media.api-sports.io/football/teams/2379.png,Friendly International
 1640089,2026-11-17,FT,10,Friendlies,2026,Jordan,Australia,2.0,0.0,16:00,https://media.api-sports.io/football/teams/1548.png,https://media.api-sports.io/football/teams/20.png,Friendly International
+1667364,2026-11-17,FT,10,Friendlies,2026,Costa Rica U17,United States U17,2.0,3.0,16:00,https://media.api-sports.io/football/teams/20990.png,https://media.api-sports.io/football/teams/12522.png,Friendly International
 1649551,2026-11-17,PEN,10,Friendlies,2026,Egypt U21,Japan U21,0.0,0.0,16:00,https://media.api-sports.io/football/teams/23538.png,https://media.api-sports.io/football/teams/23539.png,Friendly International
 1649550,2026-11-17,FT,10,Friendlies,2026,Iraq,Iran,1.0,1.0,16:15,https://media.api-sports.io/football/teams/1567.png,https://media.api-sports.io/football/teams/22.png,Friendly International
 1647643,2026-11-17,FT,10,Friendlies,2026,Kuwait,Honduras,0.0,2.0,16:30,https://media.api-sports.io/football/teams/1570.png,https://media.api-sports.io/football/teams/4672.png,Friendly International
 1647644,2026-11-17,FT,10,Friendlies,2026,Croatia U21,Germany U21,3.0,2.0,17:00,https://media.api-sports.io/football/teams/8186.png,https://media.api-sports.io/football/teams/8196.png,Friendly International
 1649552,2026-11-17,FT,10,Friendlies,2026,Poland U21,Serbia U21,1.0,0.0,17:00,https://media.api-sports.io/football/teams/8215.png,https://media.api-sports.io/football/teams/8222.png,Friendly International
-1648288,2026-11-17,FT,10,Friendlies,2026,Switzerland U17,Czechia U17,2.0,2.0,17:00,https://media.api-sports.io/football/teams/17981.png,https://media.api-sports.io/football/teams/17947.png,Friendly International
+1667365,2026-11-17,FT,10,Friendlies,2026,United States U20,Paraguay U20,1.0,2.0,17:00,https://media.api-sports.io/football/teams/10306.png,https://media.api-sports.io/football/teams/16202.png,Friendly International
+1648286,2026-11-17,FT,10,Friendlies,2026,Switzerland U17,Czechia U17,2.0,2.0,17:00,https://media.api-sports.io/football/teams/17981.png,https://media.api-sports.io/football/teams/17947.png,Friendly International
 1649027,2026-11-17,FT,10,Friendlies,2026,Portugal U21,Norway U21,1.0,0.0,17:30,https://media.api-sports.io/football/teams/8216.png,https://media.api-sports.io/football/teams/8214.png,Friendly International
 1649028,2026-11-17,FT,10,Friendlies,2026,Albania U21,Spain U21,0.0,0.0,18:00,https://media.api-sports.io/football/teams/8177.png,https://media.api-sports.io/football/teams/8224.png,Friendly International
 1647372,2026-11-17,FT,10,Friendlies,2026,Argentina,Costa Rica,7.0,0.0,23:00,https://media.api-sports.io/football/teams/26.png,https://media.api-sports.io/football/teams/29.png,Friendly International
 1640519,2026-11-17,FT,10,Friendlies,2026,Chile,Colombia,0.0,0.0,23:00,https://media.api-sports.io/football/teams/2383.png,https://media.api-sports.io/football/teams/8.png,Friendly International
 1648287,2026-11-17,FT,10,Friendlies,2026,Uruguay,Dominican Republic,5.0,0.0,23:30,https://media.api-sports.io/football/teams/7.png,https://media.api-sports.io/football/teams/5532.png,Friendly International
 1647373,2026-11-17,FT,10,Friendlies,2026,Ecuador,Bolivia,2.0,0.0,23:30,https://media.api-sports.io/football/teams/2382.png,https://media.api-sports.io/football/teams/2381.png,Friendly International
-1648286,2026-11-19,FT,10,Friendlies,2026,Switzerland U17,Czechia U17,4.0,0.0,10:00,https://media.api-sports.io/football/teams/17981.png,https://media.api-sports.io/football/teams/17947.png,Friendly International
+1667321,2026-11-19,FT,10,Friendlies,2026,Western Springs,Tonga,1.0,6.0,06:00,https://media.api-sports.io/football/teams/20659.png,https://media.api-sports.io/football/teams/5542.png,Friendly International
+1648288,2026-11-19,FT,10,Friendlies,2026,Switzerland U17,Czechia U17,4.0,0.0,10:00,https://media.api-sports.io/football/teams/17981.png,https://media.api-sports.io/football/teams/17947.png,Friendly International
+1667322,2026-12-08,FT,10,Friendlies,2026,North Macedonia U18,Turkey U18,0.0,0.0,12:00,https://media.api-sports.io/football/teams/21472.png,https://media.api-sports.io/football/teams/19075.png,Friendly International
 1651624,2026-12-09,FT,10,Friendlies,2026,Peru,Panama,4.0,0.0,23:00,https://media.api-sports.io/football/teams/30.png,https://media.api-sports.io/football/teams/11.png,Friendly International
 1654582,2026-12-10,FT,10,Friendlies,2026,North Macedonia U18,Turkey U18,2.0,4.0,12:00,https://media.api-sports.io/football/teams/21472.png,https://media.api-sports.io/football/teams/19075.png,Friendly International
 1650874,2026-12-13,FT,10,Friendlies,2026,USA,Jamaica,4.0,0.0,20:30,https://media.api-sports.io/football/teams/2384.png,https://media.api-sports.io/football/teams/2385.png,Friendly International
 1657487,2026-12-15,FT,10,Friendlies,2026,Uruguay U20,Chile U20,1.0,1.0,13:00,https://media.api-sports.io/football/teams/10307.png,https://media.api-sports.io/football/teams/16201.png,Friendly International
 1657488,2026-12-17,FT,10,Friendlies,2026,Japan U18,South Korea U18,1.0,3.0,09:30,https://media.api-sports.io/football/teams/22431.png,https://media.api-sports.io/football/teams/22592.png,Friendly International
 1657489,2026-12-17,FT,10,Friendlies,2026,Uruguay U20,Chile U20,4.0,0.0,13:00,https://media.api-sports.io/football/teams/10307.png,https://media.api-sports.io/football/teams/16201.png,Friendly International
+1667323,2026-12-27,FT,10,Friendlies,2026,Japan U19,Uzbekistan U20,0.0,1.0,02:00,https://media.api-sports.io/football/teams/18982.png,https://media.api-sports.io/football/teams/21061.png,Friendly International
+1667324,2026-12-27,FT,10,Friendlies,2026,Jordan U20,Lebanon U20,0.0,0.0,13:00,https://media.api-sports.io/football/teams/19627.png,https://media.api-sports.io/football/teams/19628.png,Friendly International
+1667368,2026-12-28,NS,10,Friendlies,2026,Iraq U20,Iran U20,,,12:00,https://media.api-sports.io/football/teams/19626.png,https://media.api-sports.io/football/teams/10312.png,Group Stage
+1667369,2026-12-30,NS,10,Friendlies,2026,Jordan U20,Lebanon U20,,,09:00,https://media.api-sports.io/football/teams/19627.png,https://media.api-sports.io/football/teams/19628.png,Group Stage
+1667370,2026-12-31,NS,10,Friendlies,2026,Iraq U20,Iran U20,,,12:00,https://media.api-sports.io/football/teams/19626.png,https://media.api-sports.io/football/teams/10312.png,Group Stage
 1564237,2026-08-15,FT,41,League One,2026,Reading,Luton,3.0,4.0,11:30,https://media.api-sports.io/football/teams/53.png,https://media.api-sports.io/football/teams/1359.png,Regular Season - 1
 1564236,2026-08-15,FT,41,League One,2026,Oxford United,Milton Keynes Dons,2.0,2.0,11:30,https://media.api-sports.io/football/teams/1338.png,https://media.api-sports.io/football/teams/1348.png,Regular Season - 1
 1564235,2026-08-15,FT,41,League One,2026,Notts County,Leicester,1.0,1.0,11:30,https://media.api-sports.io/football/teams/1376.png,https://media.api-sports.io/football/teams/46.png,Regular Season - 1
@@ -67970,8 +68020,6 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1564511,2027-01-09,PST,41,League One,2026,Bradford,Bromley,,,15:00,https://media.api-sports.io/football/teams/1343.png,https://media.api-sports.io/football/teams/1832.png,Regular Season - 24
 1564521,2027-01-09,PST,41,League One,2026,Peterborough,Wigan,,,15:00,https://media.api-sports.io/football/teams/1350.png,https://media.api-sports.io/football/teams/61.png,Regular Season - 24
 1564516,2027-01-09,PST,41,League One,2026,Luton,Sheffield Wednesday,,,15:00,https://media.api-sports.io/football/teams/1359.png,https://media.api-sports.io/football/teams/74.png,Regular Season - 24
-1564517,2027-01-09,PST,41,League One,2026,Mansfield Town,Plymouth,,,15:00,https://media.api-sports.io/football/teams/1374.png,https://media.api-sports.io/football/teams/1357.png,Regular Season - 24
-1564519,2027-01-09,PST,41,League One,2026,Notts County,Leyton Orient,,,15:00,https://media.api-sports.io/football/teams/1376.png,https://media.api-sports.io/football/teams/1373.png,Regular Season - 24
 1564407,2027-02-02,PST,41,League One,2026,Luton,Cambridge United,,,19:45,https://media.api-sports.io/football/teams/1359.png,https://media.api-sports.io/football/teams/1370.png,Regular Season - 15
 1564496,2026-12-29,NS,41,League One,2026,Wigan,Notts County,,,19:45,https://media.api-sports.io/football/teams/61.png,https://media.api-sports.io/football/teams/1376.png,Regular Season - 22
 1564494,2026-12-29,NS,41,League One,2026,Sheffield Wednesday,Mansfield Town,,,19:45,https://media.api-sports.io/football/teams/74.png,https://media.api-sports.io/football/teams/1374.png,Regular Season - 22
@@ -68269,6 +68317,8 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1564783,2027-05-08,NS,41,League One,2026,Stevenage,Huddersfield,,,11:30,https://media.api-sports.io/football/teams/1368.png,https://media.api-sports.io/football/teams/37.png,Regular Season - 46
 1564776,2027-05-08,NS,41,League One,2026,Bromley,Plymouth,,,11:30,https://media.api-sports.io/football/teams/1832.png,https://media.api-sports.io/football/teams/1357.png,Regular Season - 46
 1564784,2027-05-08,NS,41,League One,2026,Stockport County,Mansfield Town,,,11:30,https://media.api-sports.io/football/teams/4686.png,https://media.api-sports.io/football/teams/1374.png,Regular Season - 46
+1564517,2027-01-09,TBD,41,League One,2026,Mansfield Town,Plymouth,,,15:00,https://media.api-sports.io/football/teams/1374.png,https://media.api-sports.io/football/teams/1357.png,Regular Season - 24
+1564519,2027-01-09,TBD,41,League One,2026,Notts County,Leyton Orient,,,15:00,https://media.api-sports.io/football/teams/1376.png,https://media.api-sports.io/football/teams/1373.png,Regular Season - 24
 1563684,2026-08-15,FT,42,League Two,2026,Oldham,Port Vale,2.0,0.0,11:30,https://media.api-sports.io/football/teams/1349.png,https://media.api-sports.io/football/teams/1351.png,Regular Season - 1
 1563683,2026-08-15,FT,42,League Two,2026,Newport County,Rochdale,3.0,0.0,11:30,https://media.api-sports.io/football/teams/1367.png,https://media.api-sports.io/football/teams/1339.png,Regular Season - 1
 1563692,2026-08-15,FT,42,League Two,2026,Northampton,Swindon Town,0.0,0.0,14:00,https://media.api-sports.io/football/teams/1337.png,https://media.api-sports.io/football/teams/1353.png,Regular Season - 1
