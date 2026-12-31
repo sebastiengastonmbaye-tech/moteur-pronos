@@ -53536,13 +53536,13 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1557546,2026-12-29,FT,39,Premier League,2026,Tottenham,Brighton,1.0,1.0,19:30,https://media.api-sports.io/football/teams/47.png,https://media.api-sports.io/football/teams/51.png,Regular Season - 18
 1557542,2026-12-29,FT,39,Premier League,2026,Hull City,Leeds,0.0,5.0,19:30,https://media.api-sports.io/football/teams/64.png,https://media.api-sports.io/football/teams/63.png,Regular Season - 18
 1557540,2026-12-29,FT,39,Premier League,2026,Everton,Manchester City,0.0,0.0,20:15,https://media.api-sports.io/football/teams/45.png,https://media.api-sports.io/football/teams/50.png,Regular Season - 18
-1557544,2026-12-30,NS,39,Premier League,2026,Manchester United,Sunderland,,,19:30,https://media.api-sports.io/football/teams/33.png,https://media.api-sports.io/football/teams/746.png,Regular Season - 18
-1557545,2026-12-30,NS,39,Premier League,2026,Newcastle,Nottingham Forest,,,19:30,https://media.api-sports.io/football/teams/34.png,https://media.api-sports.io/football/teams/65.png,Regular Season - 18
-1557541,2026-12-30,NS,39,Premier League,2026,Fulham,Arsenal,,,19:30,https://media.api-sports.io/football/teams/36.png,https://media.api-sports.io/football/teams/42.png,Regular Season - 18
-1557539,2026-12-30,NS,39,Premier League,2026,Crystal Palace,Bournemouth,,,19:30,https://media.api-sports.io/football/teams/52.png,https://media.api-sports.io/football/teams/35.png,Regular Season - 18
-1557538,2026-12-30,NS,39,Premier League,2026,Coventry,Brentford,,,19:30,https://media.api-sports.io/football/teams/1346.png,https://media.api-sports.io/football/teams/55.png,Regular Season - 18
-1557543,2026-12-30,NS,39,Premier League,2026,Ipswich,Chelsea,,,20:15,https://media.api-sports.io/football/teams/57.png,https://media.api-sports.io/football/teams/49.png,Regular Season - 18
-1557537,2026-12-30,NS,39,Premier League,2026,Aston Villa,Liverpool,,,20:15,https://media.api-sports.io/football/teams/66.png,https://media.api-sports.io/football/teams/40.png,Regular Season - 18
+1557544,2026-12-30,FT,39,Premier League,2026,Manchester United,Sunderland,2.0,0.0,19:30,https://media.api-sports.io/football/teams/33.png,https://media.api-sports.io/football/teams/746.png,Regular Season - 18
+1557545,2026-12-30,FT,39,Premier League,2026,Newcastle,Nottingham Forest,2.0,2.0,19:30,https://media.api-sports.io/football/teams/34.png,https://media.api-sports.io/football/teams/65.png,Regular Season - 18
+1557541,2026-12-30,FT,39,Premier League,2026,Fulham,Arsenal,1.0,2.0,19:30,https://media.api-sports.io/football/teams/36.png,https://media.api-sports.io/football/teams/42.png,Regular Season - 18
+1557539,2026-12-30,FT,39,Premier League,2026,Crystal Palace,Bournemouth,0.0,2.0,19:30,https://media.api-sports.io/football/teams/52.png,https://media.api-sports.io/football/teams/35.png,Regular Season - 18
+1557538,2026-12-30,FT,39,Premier League,2026,Coventry,Brentford,1.0,3.0,19:30,https://media.api-sports.io/football/teams/1346.png,https://media.api-sports.io/football/teams/55.png,Regular Season - 18
+1557543,2026-12-30,FT,39,Premier League,2026,Ipswich,Chelsea,0.0,4.0,20:15,https://media.api-sports.io/football/teams/57.png,https://media.api-sports.io/football/teams/49.png,Regular Season - 18
+1557537,2026-12-30,FT,39,Premier League,2026,Aston Villa,Liverpool,2.0,5.0,20:15,https://media.api-sports.io/football/teams/66.png,https://media.api-sports.io/football/teams/40.png,Regular Season - 18
 1557552,2027-01-01,NS,39,Premier League,2026,Leeds,Everton,,,20:00,https://media.api-sports.io/football/teams/63.png,https://media.api-sports.io/football/teams/45.png,Regular Season - 19
 1557550,2027-01-02,NS,39,Premier League,2026,Brighton,Manchester United,,,12:30,https://media.api-sports.io/football/teams/51.png,https://media.api-sports.io/football/teams/33.png,Regular Season - 19
 1557553,2027-01-02,NS,39,Premier League,2026,Liverpool,Coventry,,,15:00,https://media.api-sports.io/football/teams/40.png,https://media.api-sports.io/football/teams/1346.png,Regular Season - 19
@@ -53563,76 +53563,76 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1557562,2027-01-06,NS,39,Premier League,2026,Ipswich,Coventry,,,19:30,https://media.api-sports.io/football/teams/57.png,https://media.api-sports.io/football/teams/1346.png,Regular Season - 20
 1557563,2027-01-06,NS,39,Premier League,2026,Leeds,Manchester City,,,20:15,https://media.api-sports.io/football/teams/63.png,https://media.api-sports.io/football/teams/50.png,Regular Season - 20
 1557564,2027-01-07,NS,39,Premier League,2026,Manchester United,Newcastle,,,20:00,https://media.api-sports.io/football/teams/33.png,https://media.api-sports.io/football/teams/34.png,Regular Season - 20
+1557571,2027-01-16,NS,39,Premier League,2026,Coventry,Everton,,,12:30,https://media.api-sports.io/football/teams/1346.png,https://media.api-sports.io/football/teams/45.png,Regular Season - 21
 1557575,2027-01-16,NS,39,Premier League,2026,Newcastle,Fulham,,,15:00,https://media.api-sports.io/football/teams/34.png,https://media.api-sports.io/football/teams/36.png,Regular Season - 21
-1557568,2027-01-16,NS,39,Premier League,2026,Bournemouth,Ipswich,,,15:00,https://media.api-sports.io/football/teams/35.png,https://media.api-sports.io/football/teams/57.png,Regular Season - 21
 1557573,2027-01-16,NS,39,Premier League,2026,Liverpool,Crystal Palace,,,15:00,https://media.api-sports.io/football/teams/40.png,https://media.api-sports.io/football/teams/52.png,Regular Season - 21
-1557576,2027-01-16,NS,39,Premier League,2026,Tottenham,Leeds,,,15:00,https://media.api-sports.io/football/teams/47.png,https://media.api-sports.io/football/teams/63.png,Regular Season - 21
 1557570,2027-01-16,NS,39,Premier League,2026,Chelsea,Sunderland,,,15:00,https://media.api-sports.io/football/teams/49.png,https://media.api-sports.io/football/teams/746.png,Regular Season - 21
 1557574,2027-01-16,NS,39,Premier League,2026,Manchester City,Nottingham Forest,,,15:00,https://media.api-sports.io/football/teams/50.png,https://media.api-sports.io/football/teams/65.png,Regular Season - 21
-1557569,2027-01-16,NS,39,Premier League,2026,Brentford,Brighton,,,15:00,https://media.api-sports.io/football/teams/55.png,https://media.api-sports.io/football/teams/51.png,Regular Season - 21
 1557572,2027-01-16,NS,39,Premier League,2026,Hull City,Arsenal,,,15:00,https://media.api-sports.io/football/teams/64.png,https://media.api-sports.io/football/teams/42.png,Regular Season - 21
-1557567,2027-01-16,NS,39,Premier League,2026,Aston Villa,Manchester United,,,15:00,https://media.api-sports.io/football/teams/66.png,https://media.api-sports.io/football/teams/33.png,Regular Season - 21
-1557571,2027-01-16,NS,39,Premier League,2026,Coventry,Everton,,,15:00,https://media.api-sports.io/football/teams/1346.png,https://media.api-sports.io/football/teams/45.png,Regular Season - 21
-1557584,2027-01-23,NS,39,Premier League,2026,Manchester United,Liverpool,,,15:00,https://media.api-sports.io/football/teams/33.png,https://media.api-sports.io/football/teams/40.png,Regular Season - 22
+1557567,2027-01-16,NS,39,Premier League,2026,Aston Villa,Manchester United,,,17:30,https://media.api-sports.io/football/teams/66.png,https://media.api-sports.io/football/teams/33.png,Regular Season - 21
+1557568,2027-01-17,NS,39,Premier League,2026,Bournemouth,Ipswich,,,14:00,https://media.api-sports.io/football/teams/35.png,https://media.api-sports.io/football/teams/57.png,Regular Season - 21
+1557576,2027-01-17,NS,39,Premier League,2026,Tottenham,Leeds,,,16:30,https://media.api-sports.io/football/teams/47.png,https://media.api-sports.io/football/teams/63.png,Regular Season - 21
+1557569,2027-01-18,NS,39,Premier League,2026,Brentford,Brighton,,,20:00,https://media.api-sports.io/football/teams/55.png,https://media.api-sports.io/football/teams/51.png,Regular Season - 21
 1557581,2027-01-23,NS,39,Premier League,2026,Fulham,Aston Villa,,,15:00,https://media.api-sports.io/football/teams/36.png,https://media.api-sports.io/football/teams/66.png,Regular Season - 22
-1557577,2027-01-23,NS,39,Premier League,2026,Arsenal,Newcastle,,,15:00,https://media.api-sports.io/football/teams/42.png,https://media.api-sports.io/football/teams/34.png,Regular Season - 22
-1557580,2027-01-23,NS,39,Premier League,2026,Everton,Brentford,,,15:00,https://media.api-sports.io/football/teams/45.png,https://media.api-sports.io/football/teams/55.png,Regular Season - 22
-1557578,2027-01-23,NS,39,Premier League,2026,Brighton,Manchester City,,,15:00,https://media.api-sports.io/football/teams/51.png,https://media.api-sports.io/football/teams/50.png,Regular Season - 22
-1557579,2027-01-23,NS,39,Premier League,2026,Crystal Palace,Tottenham,,,15:00,https://media.api-sports.io/football/teams/52.png,https://media.api-sports.io/football/teams/47.png,Regular Season - 22
 1557582,2027-01-23,NS,39,Premier League,2026,Ipswich,Hull City,,,15:00,https://media.api-sports.io/football/teams/57.png,https://media.api-sports.io/football/teams/64.png,Regular Season - 22
-1557583,2027-01-23,NS,39,Premier League,2026,Leeds,Chelsea,,,15:00,https://media.api-sports.io/football/teams/63.png,https://media.api-sports.io/football/teams/49.png,Regular Season - 22
-1557585,2027-01-23,NS,39,Premier League,2026,Nottingham Forest,Bournemouth,,,15:00,https://media.api-sports.io/football/teams/65.png,https://media.api-sports.io/football/teams/35.png,Regular Season - 22
-1557586,2027-01-23,NS,39,Premier League,2026,Sunderland,Coventry,,,15:00,https://media.api-sports.io/football/teams/746.png,https://media.api-sports.io/football/teams/1346.png,Regular Season - 22
+1557577,2027-01-23,NS,39,Premier League,2026,Arsenal,Newcastle,,,17:30,https://media.api-sports.io/football/teams/42.png,https://media.api-sports.io/football/teams/34.png,Regular Season - 22
+1557578,2027-01-23,NS,39,Premier League,2026,Brighton,Manchester City,,,20:00,https://media.api-sports.io/football/teams/51.png,https://media.api-sports.io/football/teams/50.png,Regular Season - 22
+1557580,2027-01-24,NS,39,Premier League,2026,Everton,Brentford,,,14:00,https://media.api-sports.io/football/teams/45.png,https://media.api-sports.io/football/teams/55.png,Regular Season - 22
+1557579,2027-01-24,NS,39,Premier League,2026,Crystal Palace,Tottenham,,,14:00,https://media.api-sports.io/football/teams/52.png,https://media.api-sports.io/football/teams/47.png,Regular Season - 22
+1557585,2027-01-24,NS,39,Premier League,2026,Nottingham Forest,Bournemouth,,,14:00,https://media.api-sports.io/football/teams/65.png,https://media.api-sports.io/football/teams/35.png,Regular Season - 22
+1557586,2027-01-24,NS,39,Premier League,2026,Sunderland,Coventry,,,14:00,https://media.api-sports.io/football/teams/746.png,https://media.api-sports.io/football/teams/1346.png,Regular Season - 22
+1557584,2027-01-24,NS,39,Premier League,2026,Manchester United,Liverpool,,,16:30,https://media.api-sports.io/football/teams/33.png,https://media.api-sports.io/football/teams/40.png,Regular Season - 22
+1557583,2027-01-25,NS,39,Premier League,2026,Leeds,Chelsea,,,20:00,https://media.api-sports.io/football/teams/63.png,https://media.api-sports.io/football/teams/49.png,Regular Season - 22
+1557593,2027-01-30,NS,39,Premier League,2026,Liverpool,Everton,,,12:30,https://media.api-sports.io/football/teams/40.png,https://media.api-sports.io/football/teams/45.png,Regular Season - 23
 1557595,2027-01-30,NS,39,Premier League,2026,Newcastle,Brighton,,,15:00,https://media.api-sports.io/football/teams/34.png,https://media.api-sports.io/football/teams/51.png,Regular Season - 23
-1557588,2027-01-30,NS,39,Premier League,2026,Bournemouth,Fulham,,,15:00,https://media.api-sports.io/football/teams/35.png,https://media.api-sports.io/football/teams/36.png,Regular Season - 23
-1557593,2027-01-30,NS,39,Premier League,2026,Liverpool,Everton,,,15:00,https://media.api-sports.io/football/teams/40.png,https://media.api-sports.io/football/teams/45.png,Regular Season - 23
-1557596,2027-01-30,NS,39,Premier League,2026,Tottenham,Sunderland,,,15:00,https://media.api-sports.io/football/teams/47.png,https://media.api-sports.io/football/teams/746.png,Regular Season - 23
-1557590,2027-01-30,NS,39,Premier League,2026,Chelsea,Nottingham Forest,,,15:00,https://media.api-sports.io/football/teams/49.png,https://media.api-sports.io/football/teams/65.png,Regular Season - 23
-1557594,2027-01-30,NS,39,Premier League,2026,Manchester City,Arsenal,,,15:00,https://media.api-sports.io/football/teams/50.png,https://media.api-sports.io/football/teams/42.png,Regular Season - 23
-1557589,2027-01-30,NS,39,Premier League,2026,Brentford,Manchester United,,,15:00,https://media.api-sports.io/football/teams/55.png,https://media.api-sports.io/football/teams/33.png,Regular Season - 23
-1557592,2027-01-30,NS,39,Premier League,2026,Hull City,Crystal Palace,,,15:00,https://media.api-sports.io/football/teams/64.png,https://media.api-sports.io/football/teams/52.png,Regular Season - 23
 1557587,2027-01-30,NS,39,Premier League,2026,Aston Villa,Ipswich,,,15:00,https://media.api-sports.io/football/teams/66.png,https://media.api-sports.io/football/teams/57.png,Regular Season - 23
-1557591,2027-01-30,NS,39,Premier League,2026,Coventry,Leeds,,,15:00,https://media.api-sports.io/football/teams/1346.png,https://media.api-sports.io/football/teams/63.png,Regular Season - 23
-1557604,2027-02-06,NS,39,Premier League,2026,Manchester United,Chelsea,,,15:00,https://media.api-sports.io/football/teams/33.png,https://media.api-sports.io/football/teams/49.png,Regular Season - 24
-1557601,2027-02-06,NS,39,Premier League,2026,Fulham,Manchester City,,,15:00,https://media.api-sports.io/football/teams/36.png,https://media.api-sports.io/football/teams/50.png,Regular Season - 24
-1557597,2027-02-06,NS,39,Premier League,2026,Arsenal,Liverpool,,,15:00,https://media.api-sports.io/football/teams/42.png,https://media.api-sports.io/football/teams/40.png,Regular Season - 24
-1557600,2027-02-06,NS,39,Premier League,2026,Everton,Newcastle,,,15:00,https://media.api-sports.io/football/teams/45.png,https://media.api-sports.io/football/teams/34.png,Regular Season - 24
+1557590,2027-01-30,NS,39,Premier League,2026,Chelsea,Nottingham Forest,,,17:30,https://media.api-sports.io/football/teams/49.png,https://media.api-sports.io/football/teams/65.png,Regular Season - 23
+1557588,2027-01-31,NS,39,Premier League,2026,Bournemouth,Fulham,,,14:00,https://media.api-sports.io/football/teams/35.png,https://media.api-sports.io/football/teams/36.png,Regular Season - 23
+1557596,2027-01-31,NS,39,Premier League,2026,Tottenham,Sunderland,,,14:00,https://media.api-sports.io/football/teams/47.png,https://media.api-sports.io/football/teams/746.png,Regular Season - 23
+1557592,2027-01-31,NS,39,Premier League,2026,Hull City,Crystal Palace,,,14:00,https://media.api-sports.io/football/teams/64.png,https://media.api-sports.io/football/teams/52.png,Regular Season - 23
+1557591,2027-01-31,NS,39,Premier League,2026,Coventry,Leeds,,,14:00,https://media.api-sports.io/football/teams/1346.png,https://media.api-sports.io/football/teams/63.png,Regular Season - 23
+1557594,2027-01-31,NS,39,Premier League,2026,Manchester City,Arsenal,,,16:30,https://media.api-sports.io/football/teams/50.png,https://media.api-sports.io/football/teams/42.png,Regular Season - 23
+1557589,2027-02-01,NS,39,Premier League,2026,Brentford,Manchester United,,,20:00,https://media.api-sports.io/football/teams/55.png,https://media.api-sports.io/football/teams/33.png,Regular Season - 23
+1557603,2027-02-05,NS,39,Premier League,2026,Leeds,Bournemouth,,,20:00,https://media.api-sports.io/football/teams/63.png,https://media.api-sports.io/football/teams/35.png,Regular Season - 24
+1557602,2027-02-06,NS,39,Premier League,2026,Ipswich,Tottenham,,,12:30,https://media.api-sports.io/football/teams/57.png,https://media.api-sports.io/football/teams/47.png,Regular Season - 24
 1557598,2027-02-06,NS,39,Premier League,2026,Brighton,Hull City,,,15:00,https://media.api-sports.io/football/teams/51.png,https://media.api-sports.io/football/teams/64.png,Regular Season - 24
 1557599,2027-02-06,NS,39,Premier League,2026,Crystal Palace,Coventry,,,15:00,https://media.api-sports.io/football/teams/52.png,https://media.api-sports.io/football/teams/1346.png,Regular Season - 24
-1557602,2027-02-06,NS,39,Premier League,2026,Ipswich,Tottenham,,,15:00,https://media.api-sports.io/football/teams/57.png,https://media.api-sports.io/football/teams/47.png,Regular Season - 24
-1557603,2027-02-06,NS,39,Premier League,2026,Leeds,Bournemouth,,,15:00,https://media.api-sports.io/football/teams/63.png,https://media.api-sports.io/football/teams/35.png,Regular Season - 24
 1557605,2027-02-06,NS,39,Premier League,2026,Nottingham Forest,Brentford,,,15:00,https://media.api-sports.io/football/teams/65.png,https://media.api-sports.io/football/teams/55.png,Regular Season - 24
 1557606,2027-02-06,NS,39,Premier League,2026,Sunderland,Aston Villa,,,15:00,https://media.api-sports.io/football/teams/746.png,https://media.api-sports.io/football/teams/66.png,Regular Season - 24
-1557614,2027-02-10,NS,39,Premier League,2026,Manchester United,Brighton,,,20:00,https://media.api-sports.io/football/teams/33.png,https://media.api-sports.io/football/teams/51.png,Regular Season - 25
-1557615,2027-02-10,NS,39,Premier League,2026,Newcastle,Chelsea,,,20:00,https://media.api-sports.io/football/teams/34.png,https://media.api-sports.io/football/teams/49.png,Regular Season - 25
-1557611,2027-02-10,NS,39,Premier League,2026,Fulham,Nottingham Forest,,,20:00,https://media.api-sports.io/football/teams/36.png,https://media.api-sports.io/football/teams/65.png,Regular Season - 25
-1557610,2027-02-10,NS,39,Premier League,2026,Everton,Leeds,,,20:00,https://media.api-sports.io/football/teams/45.png,https://media.api-sports.io/football/teams/63.png,Regular Season - 25
-1557616,2027-02-10,NS,39,Premier League,2026,Tottenham,Manchester City,,,20:00,https://media.api-sports.io/football/teams/47.png,https://media.api-sports.io/football/teams/50.png,Regular Season - 25
-1557609,2027-02-10,NS,39,Premier League,2026,Crystal Palace,Brentford,,,20:00,https://media.api-sports.io/football/teams/52.png,https://media.api-sports.io/football/teams/55.png,Regular Season - 25
-1557613,2027-02-10,NS,39,Premier League,2026,Ipswich,Arsenal,,,20:00,https://media.api-sports.io/football/teams/57.png,https://media.api-sports.io/football/teams/42.png,Regular Season - 25
-1557612,2027-02-10,NS,39,Premier League,2026,Hull City,Sunderland,,,20:00,https://media.api-sports.io/football/teams/64.png,https://media.api-sports.io/football/teams/746.png,Regular Season - 25
-1557607,2027-02-10,NS,39,Premier League,2026,Aston Villa,Bournemouth,,,20:00,https://media.api-sports.io/football/teams/66.png,https://media.api-sports.io/football/teams/35.png,Regular Season - 25
-1557608,2027-02-10,NS,39,Premier League,2026,Coventry,Liverpool,,,20:00,https://media.api-sports.io/football/teams/1346.png,https://media.api-sports.io/football/teams/40.png,Regular Season - 25
+1557604,2027-02-06,NS,39,Premier League,2026,Manchester United,Chelsea,,,17:30,https://media.api-sports.io/football/teams/33.png,https://media.api-sports.io/football/teams/49.png,Regular Season - 24
+1557601,2027-02-07,NS,39,Premier League,2026,Fulham,Manchester City,,,14:00,https://media.api-sports.io/football/teams/36.png,https://media.api-sports.io/football/teams/50.png,Regular Season - 24
+1557600,2027-02-07,NS,39,Premier League,2026,Everton,Newcastle,,,14:00,https://media.api-sports.io/football/teams/45.png,https://media.api-sports.io/football/teams/34.png,Regular Season - 24
+1557597,2027-02-07,NS,39,Premier League,2026,Arsenal,Liverpool,,,16:30,https://media.api-sports.io/football/teams/42.png,https://media.api-sports.io/football/teams/40.png,Regular Season - 24
+1557609,2027-02-09,NS,39,Premier League,2026,Crystal Palace,Brentford,,,19:30,https://media.api-sports.io/football/teams/52.png,https://media.api-sports.io/football/teams/55.png,Regular Season - 25
+1557612,2027-02-09,NS,39,Premier League,2026,Hull City,Sunderland,,,19:30,https://media.api-sports.io/football/teams/64.png,https://media.api-sports.io/football/teams/746.png,Regular Season - 25
+1557607,2027-02-09,NS,39,Premier League,2026,Aston Villa,Bournemouth,,,19:30,https://media.api-sports.io/football/teams/66.png,https://media.api-sports.io/football/teams/35.png,Regular Season - 25
+1557614,2027-02-09,NS,39,Premier League,2026,Manchester United,Brighton,,,20:15,https://media.api-sports.io/football/teams/33.png,https://media.api-sports.io/football/teams/51.png,Regular Season - 25
+1557615,2027-02-10,NS,39,Premier League,2026,Newcastle,Chelsea,,,19:30,https://media.api-sports.io/football/teams/34.png,https://media.api-sports.io/football/teams/49.png,Regular Season - 25
+1557611,2027-02-10,NS,39,Premier League,2026,Fulham,Nottingham Forest,,,19:30,https://media.api-sports.io/football/teams/36.png,https://media.api-sports.io/football/teams/65.png,Regular Season - 25
+1557610,2027-02-10,NS,39,Premier League,2026,Everton,Leeds,,,19:30,https://media.api-sports.io/football/teams/45.png,https://media.api-sports.io/football/teams/63.png,Regular Season - 25
+1557608,2027-02-10,NS,39,Premier League,2026,Coventry,Liverpool,,,19:30,https://media.api-sports.io/football/teams/1346.png,https://media.api-sports.io/football/teams/40.png,Regular Season - 25
+1557616,2027-02-10,NS,39,Premier League,2026,Tottenham,Manchester City,,,20:15,https://media.api-sports.io/football/teams/47.png,https://media.api-sports.io/football/teams/50.png,Regular Season - 25
+1557613,2027-02-11,NS,39,Premier League,2026,Ipswich,Arsenal,,,20:00,https://media.api-sports.io/football/teams/57.png,https://media.api-sports.io/football/teams/42.png,Regular Season - 25
+1557617,2027-02-20,NS,39,Premier League,2026,Arsenal,Fulham,,,12:30,https://media.api-sports.io/football/teams/42.png,https://media.api-sports.io/football/teams/36.png,Regular Season - 26
 1557618,2027-02-20,NS,39,Premier League,2026,Bournemouth,Crystal Palace,,,15:00,https://media.api-sports.io/football/teams/35.png,https://media.api-sports.io/football/teams/52.png,Regular Season - 26
-1557623,2027-02-20,NS,39,Premier League,2026,Liverpool,Hull City,,,15:00,https://media.api-sports.io/football/teams/40.png,https://media.api-sports.io/football/teams/64.png,Regular Season - 26
-1557617,2027-02-20,NS,39,Premier League,2026,Arsenal,Fulham,,,15:00,https://media.api-sports.io/football/teams/42.png,https://media.api-sports.io/football/teams/36.png,Regular Season - 26
 1557621,2027-02-20,NS,39,Premier League,2026,Chelsea,Ipswich,,,15:00,https://media.api-sports.io/football/teams/49.png,https://media.api-sports.io/football/teams/57.png,Regular Season - 26
-1557624,2027-02-20,NS,39,Premier League,2026,Manchester City,Newcastle,,,15:00,https://media.api-sports.io/football/teams/50.png,https://media.api-sports.io/football/teams/34.png,Regular Season - 26
-1557620,2027-02-20,NS,39,Premier League,2026,Brighton,Tottenham,,,15:00,https://media.api-sports.io/football/teams/51.png,https://media.api-sports.io/football/teams/47.png,Regular Season - 26
 1557619,2027-02-20,NS,39,Premier League,2026,Brentford,Coventry,,,15:00,https://media.api-sports.io/football/teams/55.png,https://media.api-sports.io/football/teams/1346.png,Regular Season - 26
 1557622,2027-02-20,NS,39,Premier League,2026,Leeds,Aston Villa,,,15:00,https://media.api-sports.io/football/teams/63.png,https://media.api-sports.io/football/teams/66.png,Regular Season - 26
-1557625,2027-02-20,NS,39,Premier League,2026,Nottingham Forest,Manchester United,,,15:00,https://media.api-sports.io/football/teams/65.png,https://media.api-sports.io/football/teams/33.png,Regular Season - 26
 1557626,2027-02-20,NS,39,Premier League,2026,Sunderland,Everton,,,15:00,https://media.api-sports.io/football/teams/746.png,https://media.api-sports.io/football/teams/45.png,Regular Season - 26
-1557634,2027-02-27,NS,39,Premier League,2026,Manchester United,Arsenal,,,15:00,https://media.api-sports.io/football/teams/33.png,https://media.api-sports.io/football/teams/42.png,Regular Season - 27
+1557624,2027-02-20,NS,39,Premier League,2026,Manchester City,Newcastle,,,17:30,https://media.api-sports.io/football/teams/50.png,https://media.api-sports.io/football/teams/34.png,Regular Season - 26
+1557623,2027-02-21,NS,39,Premier League,2026,Liverpool,Hull City,,,14:00,https://media.api-sports.io/football/teams/40.png,https://media.api-sports.io/football/teams/64.png,Regular Season - 26
+1557625,2027-02-21,NS,39,Premier League,2026,Nottingham Forest,Manchester United,,,16:30,https://media.api-sports.io/football/teams/65.png,https://media.api-sports.io/football/teams/33.png,Regular Season - 26
+1557620,2027-02-22,NS,39,Premier League,2026,Brighton,Tottenham,,,20:00,https://media.api-sports.io/football/teams/51.png,https://media.api-sports.io/football/teams/47.png,Regular Season - 26
+1557631,2027-02-26,NS,39,Premier League,2026,Fulham,Leeds,,,20:00,https://media.api-sports.io/football/teams/36.png,https://media.api-sports.io/football/teams/63.png,Regular Season - 27
+1557632,2027-02-27,NS,39,Premier League,2026,Hull City,Manchester City,,,12:30,https://media.api-sports.io/football/teams/64.png,https://media.api-sports.io/football/teams/50.png,Regular Season - 27
 1557635,2027-02-27,NS,39,Premier League,2026,Newcastle,Brentford,,,15:00,https://media.api-sports.io/football/teams/34.png,https://media.api-sports.io/football/teams/55.png,Regular Season - 27
-1557631,2027-02-27,NS,39,Premier League,2026,Fulham,Leeds,,,15:00,https://media.api-sports.io/football/teams/36.png,https://media.api-sports.io/football/teams/63.png,Regular Season - 27
 1557630,2027-02-27,NS,39,Premier League,2026,Everton,Nottingham Forest,,,15:00,https://media.api-sports.io/football/teams/45.png,https://media.api-sports.io/football/teams/65.png,Regular Season - 27
-1557636,2027-02-27,NS,39,Premier League,2026,Tottenham,Liverpool,,,15:00,https://media.api-sports.io/football/teams/47.png,https://media.api-sports.io/football/teams/40.png,Regular Season - 27
 1557629,2027-02-27,NS,39,Premier League,2026,Crystal Palace,Sunderland,,,15:00,https://media.api-sports.io/football/teams/52.png,https://media.api-sports.io/football/teams/746.png,Regular Season - 27
 1557633,2027-02-27,NS,39,Premier League,2026,Ipswich,Brighton,,,15:00,https://media.api-sports.io/football/teams/57.png,https://media.api-sports.io/football/teams/51.png,Regular Season - 27
-1557632,2027-02-27,NS,39,Premier League,2026,Hull City,Manchester City,,,15:00,https://media.api-sports.io/football/teams/64.png,https://media.api-sports.io/football/teams/50.png,Regular Season - 27
-1557627,2027-02-27,NS,39,Premier League,2026,Aston Villa,Chelsea,,,15:00,https://media.api-sports.io/football/teams/66.png,https://media.api-sports.io/football/teams/49.png,Regular Season - 27
 1557628,2027-02-27,NS,39,Premier League,2026,Coventry,Bournemouth,,,15:00,https://media.api-sports.io/football/teams/1346.png,https://media.api-sports.io/football/teams/35.png,Regular Season - 27
+1557636,2027-02-27,NS,39,Premier League,2026,Tottenham,Liverpool,,,17:30,https://media.api-sports.io/football/teams/47.png,https://media.api-sports.io/football/teams/40.png,Regular Season - 27
+1557627,2027-02-28,NS,39,Premier League,2026,Aston Villa,Chelsea,,,14:00,https://media.api-sports.io/football/teams/66.png,https://media.api-sports.io/football/teams/49.png,Regular Season - 27
+1557634,2027-02-28,NS,39,Premier League,2026,Manchester United,Arsenal,,,16:30,https://media.api-sports.io/football/teams/33.png,https://media.api-sports.io/football/teams/42.png,Regular Season - 27
 1557638,2027-03-03,NS,39,Premier League,2026,Bournemouth,Tottenham,,,20:00,https://media.api-sports.io/football/teams/35.png,https://media.api-sports.io/football/teams/47.png,Regular Season - 28
 1557643,2027-03-03,NS,39,Premier League,2026,Liverpool,Aston Villa,,,20:00,https://media.api-sports.io/football/teams/40.png,https://media.api-sports.io/football/teams/66.png,Regular Season - 28
 1557637,2027-03-03,NS,39,Premier League,2026,Arsenal,Crystal Palace,,,20:00,https://media.api-sports.io/football/teams/42.png,https://media.api-sports.io/football/teams/52.png,Regular Season - 28
@@ -54313,26 +54313,26 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1550272,2027-01-10,NS,135,Serie A,2026,Inter,Juventus,,,19:45,https://media.api-sports.io/football/teams/505.png,https://media.api-sports.io/football/teams/496.png,Regular Season - 19
 1550269,2027-01-11,NS,135,Serie A,2026,Cagliari,Sassuolo,,,17:30,https://media.api-sports.io/football/teams/490.png,https://media.api-sports.io/football/teams/488.png,Regular Season - 19
 1550276,2027-01-11,NS,135,Serie A,2026,Udinese,Napoli,,,19:45,https://media.api-sports.io/football/teams/494.png,https://media.api-sports.io/football/teams/492.png,Regular Season - 19
-1550281,2027-01-17,NS,135,Serie A,2026,Lazio,Bologna,,,17:30,https://media.api-sports.io/football/teams/487.png,https://media.api-sports.io/football/teams/500.png,Regular Season - 20
-1550285,2027-01-17,NS,135,Serie A,2026,Sassuolo,Monza,,,17:30,https://media.api-sports.io/football/teams/488.png,https://media.api-sports.io/football/teams/1579.png,Regular Season - 20
-1550277,2027-01-17,NS,135,Serie A,2026,AC Milan,Torino,,,17:30,https://media.api-sports.io/football/teams/489.png,https://media.api-sports.io/football/teams/503.png,Regular Season - 20
-1550279,2027-01-17,NS,135,Serie A,2026,Cagliari,Como,,,17:30,https://media.api-sports.io/football/teams/490.png,https://media.api-sports.io/football/teams/895.png,Regular Season - 20
-1550283,2027-01-17,NS,135,Serie A,2026,Napoli,Fiorentina,,,17:30,https://media.api-sports.io/football/teams/492.png,https://media.api-sports.io/football/teams/502.png,Regular Season - 20
-1550280,2027-01-17,NS,135,Serie A,2026,Juventus,Genoa,,,17:30,https://media.api-sports.io/football/teams/496.png,https://media.api-sports.io/football/teams/495.png,Regular Season - 20
-1550278,2027-01-17,NS,135,Serie A,2026,Atalanta,AS Roma,,,17:30,https://media.api-sports.io/football/teams/499.png,https://media.api-sports.io/football/teams/497.png,Regular Season - 20
-1550286,2027-01-17,NS,135,Serie A,2026,Venezia,Frosinone,,,17:30,https://media.api-sports.io/football/teams/517.png,https://media.api-sports.io/football/teams/512.png,Regular Season - 20
-1550284,2027-01-17,NS,135,Serie A,2026,Parma,Inter,,,17:30,https://media.api-sports.io/football/teams/523.png,https://media.api-sports.io/football/teams/505.png,Regular Season - 20
-1550282,2027-01-17,NS,135,Serie A,2026,Lecce,Udinese,,,17:30,https://media.api-sports.io/football/teams/867.png,https://media.api-sports.io/football/teams/494.png,Regular Season - 20
-1550292,2027-01-24,NS,135,Serie A,2026,Genoa,Parma,,,17:30,https://media.api-sports.io/football/teams/495.png,https://media.api-sports.io/football/teams/523.png,Regular Season - 21
-1550294,2027-01-24,NS,135,Serie A,2026,Juventus,Cagliari,,,17:30,https://media.api-sports.io/football/teams/496.png,https://media.api-sports.io/football/teams/490.png,Regular Season - 21
-1550287,2027-01-24,NS,135,Serie A,2026,AS Roma,Udinese,,,17:30,https://media.api-sports.io/football/teams/497.png,https://media.api-sports.io/football/teams/494.png,Regular Season - 21
-1550288,2027-01-24,NS,135,Serie A,2026,Bologna,Atalanta,,,17:30,https://media.api-sports.io/football/teams/500.png,https://media.api-sports.io/football/teams/499.png,Regular Season - 21
-1550290,2027-01-24,NS,135,Serie A,2026,Fiorentina,Sassuolo,,,17:30,https://media.api-sports.io/football/teams/502.png,https://media.api-sports.io/football/teams/488.png,Regular Season - 21
-1550293,2027-01-24,NS,135,Serie A,2026,Inter,Venezia,,,17:30,https://media.api-sports.io/football/teams/505.png,https://media.api-sports.io/football/teams/517.png,Regular Season - 21
-1550291,2027-01-24,NS,135,Serie A,2026,Frosinone,AC Milan,,,17:30,https://media.api-sports.io/football/teams/512.png,https://media.api-sports.io/football/teams/489.png,Regular Season - 21
-1550295,2027-01-24,NS,135,Serie A,2026,Lecce,Torino,,,17:30,https://media.api-sports.io/football/teams/867.png,https://media.api-sports.io/football/teams/503.png,Regular Season - 21
-1550289,2027-01-24,NS,135,Serie A,2026,Como,Napoli,,,17:30,https://media.api-sports.io/football/teams/895.png,https://media.api-sports.io/football/teams/492.png,Regular Season - 21
-1550296,2027-01-24,NS,135,Serie A,2026,Monza,Lazio,,,17:30,https://media.api-sports.io/football/teams/1579.png,https://media.api-sports.io/football/teams/487.png,Regular Season - 21
+1550284,2027-01-15,NS,135,Serie A,2026,Parma,Inter,,,17:30,https://media.api-sports.io/football/teams/523.png,https://media.api-sports.io/football/teams/505.png,Regular Season - 20
+1550278,2027-01-15,NS,135,Serie A,2026,Atalanta,AS Roma,,,19:45,https://media.api-sports.io/football/teams/499.png,https://media.api-sports.io/football/teams/497.png,Regular Season - 20
+1550279,2027-01-16,NS,135,Serie A,2026,Cagliari,Como,,,14:00,https://media.api-sports.io/football/teams/490.png,https://media.api-sports.io/football/teams/895.png,Regular Season - 20
+1550281,2027-01-16,NS,135,Serie A,2026,Lazio,Bologna,,,17:00,https://media.api-sports.io/football/teams/487.png,https://media.api-sports.io/football/teams/500.png,Regular Season - 20
+1550283,2027-01-16,NS,135,Serie A,2026,Napoli,Fiorentina,,,19:45,https://media.api-sports.io/football/teams/492.png,https://media.api-sports.io/football/teams/502.png,Regular Season - 20
+1550282,2027-01-17,NS,135,Serie A,2026,Lecce,Udinese,,,11:30,https://media.api-sports.io/football/teams/867.png,https://media.api-sports.io/football/teams/494.png,Regular Season - 20
+1550285,2027-01-17,NS,135,Serie A,2026,Sassuolo,Monza,,,14:00,https://media.api-sports.io/football/teams/488.png,https://media.api-sports.io/football/teams/1579.png,Regular Season - 20
+1550277,2027-01-17,NS,135,Serie A,2026,AC Milan,Torino,,,17:00,https://media.api-sports.io/football/teams/489.png,https://media.api-sports.io/football/teams/503.png,Regular Season - 20
+1550280,2027-01-17,NS,135,Serie A,2026,Juventus,Genoa,,,19:45,https://media.api-sports.io/football/teams/496.png,https://media.api-sports.io/football/teams/495.png,Regular Season - 20
+1550286,2027-01-18,NS,135,Serie A,2026,Venezia,Frosinone,,,19:45,https://media.api-sports.io/football/teams/517.png,https://media.api-sports.io/football/teams/512.png,Regular Season - 20
+1550288,2027-01-22,NS,135,Serie A,2026,Bologna,Atalanta,,,19:45,https://media.api-sports.io/football/teams/500.png,https://media.api-sports.io/football/teams/499.png,Regular Season - 21
+1550290,2027-01-23,NS,135,Serie A,2026,Fiorentina,Sassuolo,,,14:00,https://media.api-sports.io/football/teams/502.png,https://media.api-sports.io/football/teams/488.png,Regular Season - 21
+1550295,2027-01-23,NS,135,Serie A,2026,Lecce,Torino,,,14:00,https://media.api-sports.io/football/teams/867.png,https://media.api-sports.io/football/teams/503.png,Regular Season - 21
+1550293,2027-01-23,NS,135,Serie A,2026,Inter,Venezia,,,17:00,https://media.api-sports.io/football/teams/505.png,https://media.api-sports.io/football/teams/517.png,Regular Season - 21
+1550287,2027-01-23,NS,135,Serie A,2026,AS Roma,Udinese,,,19:45,https://media.api-sports.io/football/teams/497.png,https://media.api-sports.io/football/teams/494.png,Regular Season - 21
+1550292,2027-01-24,NS,135,Serie A,2026,Genoa,Parma,,,11:30,https://media.api-sports.io/football/teams/495.png,https://media.api-sports.io/football/teams/523.png,Regular Season - 21
+1550289,2027-01-24,NS,135,Serie A,2026,Como,Napoli,,,14:00,https://media.api-sports.io/football/teams/895.png,https://media.api-sports.io/football/teams/492.png,Regular Season - 21
+1550291,2027-01-24,NS,135,Serie A,2026,Frosinone,AC Milan,,,17:00,https://media.api-sports.io/football/teams/512.png,https://media.api-sports.io/football/teams/489.png,Regular Season - 21
+1550294,2027-01-24,NS,135,Serie A,2026,Juventus,Cagliari,,,19:45,https://media.api-sports.io/football/teams/496.png,https://media.api-sports.io/football/teams/490.png,Regular Season - 21
+1550296,2027-01-25,NS,135,Serie A,2026,Monza,Lazio,,,19:45,https://media.api-sports.io/football/teams/1579.png,https://media.api-sports.io/football/teams/487.png,Regular Season - 21
 1550301,2027-01-31,NS,135,Serie A,2026,Lazio,Venezia,,,17:30,https://media.api-sports.io/football/teams/487.png,https://media.api-sports.io/football/teams/517.png,Regular Season - 22
 1550304,2027-01-31,NS,135,Serie A,2026,Sassuolo,Como,,,17:30,https://media.api-sports.io/football/teams/488.png,https://media.api-sports.io/football/teams/895.png,Regular Season - 22
 1550297,2027-01-31,NS,135,Serie A,2026,AC Milan,Juventus,,,17:30,https://media.api-sports.io/football/teams/489.png,https://media.api-sports.io/football/teams/496.png,Regular Season - 22
@@ -54665,51 +54665,51 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1575296,2027-01-24,NS,78,Bundesliga,2026,Eintracht Frankfurt,Union Berlin,,,14:30,https://media.api-sports.io/football/teams/169.png,https://media.api-sports.io/football/teams/182.png,Regular Season - 18
 1575295,2027-01-24,NS,78,Bundesliga,2026,Bayer Leverkusen,SV Elversberg,,,16:30,https://media.api-sports.io/football/teams/168.png,https://media.api-sports.io/football/teams/1660.png,Regular Season - 18
 1575294,2027-01-24,NS,78,Bundesliga,2026,1899 Hoffenheim,1. FC Köln,,,18:30,https://media.api-sports.io/football/teams/167.png,https://media.api-sports.io/football/teams/192.png,Regular Season - 18
-1575302,2027-01-30,NS,78,Bundesliga,2026,Bayern München,FC Schalke 04,,,14:30,https://media.api-sports.io/football/teams/157.png,https://media.api-sports.io/football/teams/174.png,Regular Season - 19
+1575306,2027-01-29,NS,78,Bundesliga,2026,FC Augsburg,Eintracht Frankfurt,,,19:30,https://media.api-sports.io/football/teams/170.png,https://media.api-sports.io/football/teams/169.png,Regular Season - 19
 1575305,2027-01-30,NS,78,Bundesliga,2026,SC Freiburg,SC Paderborn 07,,,14:30,https://media.api-sports.io/football/teams/160.png,https://media.api-sports.io/football/teams/185.png,Regular Season - 19
 1575307,2027-01-30,NS,78,Bundesliga,2026,FSV Mainz 05,Hamburger SV,,,14:30,https://media.api-sports.io/football/teams/164.png,https://media.api-sports.io/football/teams/175.png,Regular Season - 19
-1575303,2027-01-30,NS,78,Bundesliga,2026,Borussia Dortmund,1899 Hoffenheim,,,14:30,https://media.api-sports.io/football/teams/165.png,https://media.api-sports.io/football/teams/167.png,Regular Season - 19
-1575306,2027-01-30,NS,78,Bundesliga,2026,FC Augsburg,Eintracht Frankfurt,,,14:30,https://media.api-sports.io/football/teams/170.png,https://media.api-sports.io/football/teams/169.png,Regular Season - 19
 1575304,2027-01-30,NS,78,Bundesliga,2026,RB Leipzig,Werder Bremen,,,14:30,https://media.api-sports.io/football/teams/173.png,https://media.api-sports.io/football/teams/162.png,Regular Season - 19
-1575308,2027-01-30,NS,78,Bundesliga,2026,Union Berlin,Bayer Leverkusen,,,14:30,https://media.api-sports.io/football/teams/182.png,https://media.api-sports.io/football/teams/168.png,Regular Season - 19
-1575309,2027-01-30,NS,78,Bundesliga,2026,1. FC Köln,VfB Stuttgart,,,14:30,https://media.api-sports.io/football/teams/192.png,https://media.api-sports.io/football/teams/172.png,Regular Season - 19
 1575310,2027-01-30,NS,78,Bundesliga,2026,SV Elversberg,Borussia Mönchengladbach,,,14:30,https://media.api-sports.io/football/teams/1660.png,https://media.api-sports.io/football/teams/163.png,Regular Season - 19
-1575311,2027-02-06,NS,78,Bundesliga,2026,Bayern München,SV Elversberg,,,14:30,https://media.api-sports.io/football/teams/157.png,https://media.api-sports.io/football/teams/1660.png,Regular Season - 20
-1575319,2027-02-06,NS,78,Bundesliga,2026,Werder Bremen,1. FC Köln,,,14:30,https://media.api-sports.io/football/teams/162.png,https://media.api-sports.io/football/teams/192.png,Regular Season - 20
+1575302,2027-01-30,NS,78,Bundesliga,2026,Bayern München,FC Schalke 04,,,17:30,https://media.api-sports.io/football/teams/157.png,https://media.api-sports.io/football/teams/174.png,Regular Season - 19
+1575308,2027-01-31,NS,78,Bundesliga,2026,Union Berlin,Bayer Leverkusen,,,14:30,https://media.api-sports.io/football/teams/182.png,https://media.api-sports.io/football/teams/168.png,Regular Season - 19
+1575303,2027-01-31,NS,78,Bundesliga,2026,Borussia Dortmund,1899 Hoffenheim,,,16:30,https://media.api-sports.io/football/teams/165.png,https://media.api-sports.io/football/teams/167.png,Regular Season - 19
+1575309,2027-01-31,NS,78,Bundesliga,2026,1. FC Köln,VfB Stuttgart,,,18:30,https://media.api-sports.io/football/teams/192.png,https://media.api-sports.io/football/teams/172.png,Regular Season - 19
+1575319,2027-02-05,NS,78,Bundesliga,2026,Werder Bremen,1. FC Köln,,,19:30,https://media.api-sports.io/football/teams/162.png,https://media.api-sports.io/football/teams/192.png,Regular Season - 20
 1575315,2027-02-06,NS,78,Bundesliga,2026,Borussia Mönchengladbach,SC Freiburg,,,14:30,https://media.api-sports.io/football/teams/163.png,https://media.api-sports.io/football/teams/160.png,Regular Season - 20
 1575313,2027-02-06,NS,78,Bundesliga,2026,Bayer Leverkusen,FC Augsburg,,,14:30,https://media.api-sports.io/football/teams/168.png,https://media.api-sports.io/football/teams/170.png,Regular Season - 20
 1575314,2027-02-06,NS,78,Bundesliga,2026,Eintracht Frankfurt,FSV Mainz 05,,,14:30,https://media.api-sports.io/football/teams/169.png,https://media.api-sports.io/football/teams/164.png,Regular Season - 20
 1575312,2027-02-06,NS,78,Bundesliga,2026,VfB Stuttgart,1899 Hoffenheim,,,14:30,https://media.api-sports.io/football/teams/172.png,https://media.api-sports.io/football/teams/167.png,Regular Season - 20
 1575317,2027-02-06,NS,78,Bundesliga,2026,FC Schalke 04,Union Berlin,,,14:30,https://media.api-sports.io/football/teams/174.png,https://media.api-sports.io/football/teams/182.png,Regular Season - 20
-1575316,2027-02-06,NS,78,Bundesliga,2026,Hamburger SV,RB Leipzig,,,14:30,https://media.api-sports.io/football/teams/175.png,https://media.api-sports.io/football/teams/173.png,Regular Season - 20
-1575318,2027-02-06,NS,78,Bundesliga,2026,SC Paderborn 07,Borussia Dortmund,,,14:30,https://media.api-sports.io/football/teams/185.png,https://media.api-sports.io/football/teams/165.png,Regular Season - 20
-1575323,2027-02-13,NS,78,Bundesliga,2026,SC Freiburg,Eintracht Frankfurt,,,14:30,https://media.api-sports.io/football/teams/160.png,https://media.api-sports.io/football/teams/169.png,Regular Season - 21
+1575316,2027-02-06,NS,78,Bundesliga,2026,Hamburger SV,RB Leipzig,,,17:30,https://media.api-sports.io/football/teams/175.png,https://media.api-sports.io/football/teams/173.png,Regular Season - 20
+1575311,2027-02-07,NS,78,Bundesliga,2026,Bayern München,SV Elversberg,,,14:30,https://media.api-sports.io/football/teams/157.png,https://media.api-sports.io/football/teams/1660.png,Regular Season - 20
+1575318,2027-02-07,NS,78,Bundesliga,2026,SC Paderborn 07,Borussia Dortmund,,,16:30,https://media.api-sports.io/football/teams/185.png,https://media.api-sports.io/football/teams/165.png,Regular Season - 20
+1575328,2027-02-12,NS,78,Bundesliga,2026,SV Elversberg,FC Schalke 04,,,19:30,https://media.api-sports.io/football/teams/1660.png,https://media.api-sports.io/football/teams/174.png,Regular Season - 21
 1575325,2027-02-13,NS,78,Bundesliga,2026,FSV Mainz 05,Borussia Mönchengladbach,,,14:30,https://media.api-sports.io/football/teams/164.png,https://media.api-sports.io/football/teams/163.png,Regular Season - 21
 1575320,2027-02-13,NS,78,Bundesliga,2026,Borussia Dortmund,VfB Stuttgart,,,14:30,https://media.api-sports.io/football/teams/165.png,https://media.api-sports.io/football/teams/172.png,Regular Season - 21
 1575322,2027-02-13,NS,78,Bundesliga,2026,1899 Hoffenheim,SC Paderborn 07,,,14:30,https://media.api-sports.io/football/teams/167.png,https://media.api-sports.io/football/teams/185.png,Regular Season - 21
-1575324,2027-02-13,NS,78,Bundesliga,2026,FC Augsburg,Werder Bremen,,,14:30,https://media.api-sports.io/football/teams/170.png,https://media.api-sports.io/football/teams/162.png,Regular Season - 21
 1575321,2027-02-13,NS,78,Bundesliga,2026,RB Leipzig,Bayer Leverkusen,,,14:30,https://media.api-sports.io/football/teams/173.png,https://media.api-sports.io/football/teams/168.png,Regular Season - 21
 1575326,2027-02-13,NS,78,Bundesliga,2026,Union Berlin,Bayern München,,,14:30,https://media.api-sports.io/football/teams/182.png,https://media.api-sports.io/football/teams/157.png,Regular Season - 21
-1575327,2027-02-13,NS,78,Bundesliga,2026,1. FC Köln,Hamburger SV,,,14:30,https://media.api-sports.io/football/teams/192.png,https://media.api-sports.io/football/teams/175.png,Regular Season - 21
-1575328,2027-02-13,NS,78,Bundesliga,2026,SV Elversberg,FC Schalke 04,,,14:30,https://media.api-sports.io/football/teams/1660.png,https://media.api-sports.io/football/teams/174.png,Regular Season - 21
+1575327,2027-02-13,NS,78,Bundesliga,2026,1. FC Köln,Hamburger SV,,,17:30,https://media.api-sports.io/football/teams/192.png,https://media.api-sports.io/football/teams/175.png,Regular Season - 21
+1575324,2027-02-14,NS,78,Bundesliga,2026,FC Augsburg,Werder Bremen,,,14:30,https://media.api-sports.io/football/teams/170.png,https://media.api-sports.io/football/teams/162.png,Regular Season - 21
+1575323,2027-02-14,NS,78,Bundesliga,2026,SC Freiburg,Eintracht Frankfurt,,,16:30,https://media.api-sports.io/football/teams/160.png,https://media.api-sports.io/football/teams/169.png,Regular Season - 21
+1575336,2027-02-19,NS,78,Bundesliga,2026,FC Schalke 04,SC Freiburg,,,19:30,https://media.api-sports.io/football/teams/174.png,https://media.api-sports.io/football/teams/160.png,Regular Season - 22
 1575329,2027-02-20,NS,78,Bundesliga,2026,Bayern München,FC Augsburg,,,14:30,https://media.api-sports.io/football/teams/157.png,https://media.api-sports.io/football/teams/170.png,Regular Season - 22
 1575335,2027-02-20,NS,78,Bundesliga,2026,Werder Bremen,Borussia Dortmund,,,14:30,https://media.api-sports.io/football/teams/162.png,https://media.api-sports.io/football/teams/165.png,Regular Season - 22
-1575333,2027-02-20,NS,78,Bundesliga,2026,Borussia Mönchengladbach,1. FC Köln,,,14:30,https://media.api-sports.io/football/teams/163.png,https://media.api-sports.io/football/teams/192.png,Regular Season - 22
-1575331,2027-02-20,NS,78,Bundesliga,2026,Bayer Leverkusen,FSV Mainz 05,,,14:30,https://media.api-sports.io/football/teams/168.png,https://media.api-sports.io/football/teams/164.png,Regular Season - 22
-1575332,2027-02-20,NS,78,Bundesliga,2026,Eintracht Frankfurt,RB Leipzig,,,14:30,https://media.api-sports.io/football/teams/169.png,https://media.api-sports.io/football/teams/173.png,Regular Season - 22
 1575330,2027-02-20,NS,78,Bundesliga,2026,VfB Stuttgart,SC Paderborn 07,,,14:30,https://media.api-sports.io/football/teams/172.png,https://media.api-sports.io/football/teams/185.png,Regular Season - 22
-1575336,2027-02-20,NS,78,Bundesliga,2026,FC Schalke 04,SC Freiburg,,,14:30,https://media.api-sports.io/football/teams/174.png,https://media.api-sports.io/football/teams/160.png,Regular Season - 22
-1575334,2027-02-20,NS,78,Bundesliga,2026,Hamburger SV,1899 Hoffenheim,,,14:30,https://media.api-sports.io/football/teams/175.png,https://media.api-sports.io/football/teams/167.png,Regular Season - 22
 1575337,2027-02-20,NS,78,Bundesliga,2026,SV Elversberg,Union Berlin,,,14:30,https://media.api-sports.io/football/teams/1660.png,https://media.api-sports.io/football/teams/182.png,Regular Season - 22
-1575342,2027-02-27,NS,78,Bundesliga,2026,SC Freiburg,Bayer Leverkusen,,,14:30,https://media.api-sports.io/football/teams/160.png,https://media.api-sports.io/football/teams/168.png,Regular Season - 23
-1575344,2027-02-27,NS,78,Bundesliga,2026,FSV Mainz 05,FC Schalke 04,,,14:30,https://media.api-sports.io/football/teams/164.png,https://media.api-sports.io/football/teams/174.png,Regular Season - 23
-1575338,2027-02-27,NS,78,Bundesliga,2026,Borussia Dortmund,Union Berlin,,,14:30,https://media.api-sports.io/football/teams/165.png,https://media.api-sports.io/football/teams/182.png,Regular Season - 23
-1575341,2027-02-27,NS,78,Bundesliga,2026,1899 Hoffenheim,Borussia Mönchengladbach,,,14:30,https://media.api-sports.io/football/teams/167.png,https://media.api-sports.io/football/teams/163.png,Regular Season - 23
-1575343,2027-02-27,NS,78,Bundesliga,2026,FC Augsburg,SV Elversberg,,,14:30,https://media.api-sports.io/football/teams/170.png,https://media.api-sports.io/football/teams/1660.png,Regular Season - 23
-1575340,2027-02-27,NS,78,Bundesliga,2026,VfB Stuttgart,Hamburger SV,,,14:30,https://media.api-sports.io/football/teams/172.png,https://media.api-sports.io/football/teams/175.png,Regular Season - 23
-1575339,2027-02-27,NS,78,Bundesliga,2026,RB Leipzig,Bayern München,,,14:30,https://media.api-sports.io/football/teams/173.png,https://media.api-sports.io/football/teams/157.png,Regular Season - 23
-1575346,2027-02-27,NS,78,Bundesliga,2026,SC Paderborn 07,Werder Bremen,,,14:30,https://media.api-sports.io/football/teams/185.png,https://media.api-sports.io/football/teams/162.png,Regular Season - 23
-1575345,2027-02-27,NS,78,Bundesliga,2026,1. FC Köln,Eintracht Frankfurt,,,14:30,https://media.api-sports.io/football/teams/192.png,https://media.api-sports.io/football/teams/169.png,Regular Season - 23
+1575332,2027-02-20,NS,78,Bundesliga,2026,Eintracht Frankfurt,RB Leipzig,,,17:30,https://media.api-sports.io/football/teams/169.png,https://media.api-sports.io/football/teams/173.png,Regular Season - 22
+1575333,2027-02-21,NS,78,Bundesliga,2026,Borussia Mönchengladbach,1. FC Köln,,,14:30,https://media.api-sports.io/football/teams/163.png,https://media.api-sports.io/football/teams/192.png,Regular Season - 22
+1575334,2027-02-21,NS,78,Bundesliga,2026,Hamburger SV,1899 Hoffenheim,,,16:30,https://media.api-sports.io/football/teams/175.png,https://media.api-sports.io/football/teams/167.png,Regular Season - 22
+1575331,2027-02-21,NS,78,Bundesliga,2026,Bayer Leverkusen,FSV Mainz 05,,,18:30,https://media.api-sports.io/football/teams/168.png,https://media.api-sports.io/football/teams/164.png,Regular Season - 22
+1575342,2027-02-26,NS,78,Bundesliga,2026,SC Freiburg,Bayer Leverkusen,,,14:30,https://media.api-sports.io/football/teams/160.png,https://media.api-sports.io/football/teams/168.png,Regular Season - 23
+1575344,2027-02-26,NS,78,Bundesliga,2026,FSV Mainz 05,FC Schalke 04,,,14:30,https://media.api-sports.io/football/teams/164.png,https://media.api-sports.io/football/teams/174.png,Regular Season - 23
+1575338,2027-02-26,NS,78,Bundesliga,2026,Borussia Dortmund,Union Berlin,,,14:30,https://media.api-sports.io/football/teams/165.png,https://media.api-sports.io/football/teams/182.png,Regular Season - 23
+1575341,2027-02-26,NS,78,Bundesliga,2026,1899 Hoffenheim,Borussia Mönchengladbach,,,14:30,https://media.api-sports.io/football/teams/167.png,https://media.api-sports.io/football/teams/163.png,Regular Season - 23
+1575343,2027-02-26,NS,78,Bundesliga,2026,FC Augsburg,SV Elversberg,,,14:30,https://media.api-sports.io/football/teams/170.png,https://media.api-sports.io/football/teams/1660.png,Regular Season - 23
+1575340,2027-02-26,NS,78,Bundesliga,2026,VfB Stuttgart,Hamburger SV,,,14:30,https://media.api-sports.io/football/teams/172.png,https://media.api-sports.io/football/teams/175.png,Regular Season - 23
+1575339,2027-02-26,NS,78,Bundesliga,2026,RB Leipzig,Bayern München,,,14:30,https://media.api-sports.io/football/teams/173.png,https://media.api-sports.io/football/teams/157.png,Regular Season - 23
+1575346,2027-02-26,NS,78,Bundesliga,2026,SC Paderborn 07,Werder Bremen,,,14:30,https://media.api-sports.io/football/teams/185.png,https://media.api-sports.io/football/teams/162.png,Regular Season - 23
+1575345,2027-02-26,NS,78,Bundesliga,2026,1. FC Köln,Eintracht Frankfurt,,,14:30,https://media.api-sports.io/football/teams/192.png,https://media.api-sports.io/football/teams/169.png,Regular Season - 23
 1575347,2027-03-02,NS,78,Bundesliga,2026,Bayern München,SC Freiburg,,,19:30,https://media.api-sports.io/football/teams/157.png,https://media.api-sports.io/football/teams/160.png,Regular Season - 24
 1575353,2027-03-02,NS,78,Bundesliga,2026,Werder Bremen,FSV Mainz 05,,,19:30,https://media.api-sports.io/football/teams/162.png,https://media.api-sports.io/football/teams/164.png,Regular Season - 24
 1575351,2027-03-02,NS,78,Bundesliga,2026,Borussia Mönchengladbach,VfB Stuttgart,,,19:30,https://media.api-sports.io/football/teams/163.png,https://media.api-sports.io/football/teams/172.png,Regular Season - 24
@@ -54719,87 +54719,87 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1575352,2027-03-02,NS,78,Bundesliga,2026,Hamburger SV,SC Paderborn 07,,,19:30,https://media.api-sports.io/football/teams/175.png,https://media.api-sports.io/football/teams/185.png,Regular Season - 24
 1575350,2027-03-02,NS,78,Bundesliga,2026,Union Berlin,FC Augsburg,,,19:30,https://media.api-sports.io/football/teams/182.png,https://media.api-sports.io/football/teams/170.png,Regular Season - 24
 1575355,2027-03-02,NS,78,Bundesliga,2026,SV Elversberg,RB Leipzig,,,19:30,https://media.api-sports.io/football/teams/1660.png,https://media.api-sports.io/football/teams/173.png,Regular Season - 24
-1575360,2027-03-06,NS,78,Bundesliga,2026,SC Freiburg,FC Augsburg,,,14:30,https://media.api-sports.io/football/teams/160.png,https://media.api-sports.io/football/teams/170.png,Regular Season - 25
-1575361,2027-03-06,NS,78,Bundesliga,2026,FSV Mainz 05,SV Elversberg,,,14:30,https://media.api-sports.io/football/teams/164.png,https://media.api-sports.io/football/teams/1660.png,Regular Season - 25
-1575356,2027-03-06,NS,78,Bundesliga,2026,Borussia Dortmund,Bayern München,,,14:30,https://media.api-sports.io/football/teams/165.png,https://media.api-sports.io/football/teams/157.png,Regular Season - 25
-1575359,2027-03-06,NS,78,Bundesliga,2026,1899 Hoffenheim,Werder Bremen,,,14:30,https://media.api-sports.io/football/teams/167.png,https://media.api-sports.io/football/teams/162.png,Regular Season - 25
-1575358,2027-03-06,NS,78,Bundesliga,2026,VfB Stuttgart,Bayer Leverkusen,,,14:30,https://media.api-sports.io/football/teams/172.png,https://media.api-sports.io/football/teams/168.png,Regular Season - 25
-1575357,2027-03-06,NS,78,Bundesliga,2026,RB Leipzig,FC Schalke 04,,,14:30,https://media.api-sports.io/football/teams/173.png,https://media.api-sports.io/football/teams/174.png,Regular Season - 25
-1575362,2027-03-06,NS,78,Bundesliga,2026,Hamburger SV,Eintracht Frankfurt,,,14:30,https://media.api-sports.io/football/teams/175.png,https://media.api-sports.io/football/teams/169.png,Regular Season - 25
-1575364,2027-03-06,NS,78,Bundesliga,2026,SC Paderborn 07,Borussia Mönchengladbach,,,14:30,https://media.api-sports.io/football/teams/185.png,https://media.api-sports.io/football/teams/163.png,Regular Season - 25
-1575363,2027-03-06,NS,78,Bundesliga,2026,1. FC Köln,Union Berlin,,,14:30,https://media.api-sports.io/football/teams/192.png,https://media.api-sports.io/football/teams/182.png,Regular Season - 25
-1575365,2027-03-13,NS,78,Bundesliga,2026,Bayern München,FSV Mainz 05,,,14:30,https://media.api-sports.io/football/teams/157.png,https://media.api-sports.io/football/teams/164.png,Regular Season - 26
-1575371,2027-03-13,NS,78,Bundesliga,2026,Werder Bremen,VfB Stuttgart,,,14:30,https://media.api-sports.io/football/teams/162.png,https://media.api-sports.io/football/teams/172.png,Regular Season - 26
-1575370,2027-03-13,NS,78,Bundesliga,2026,Borussia Mönchengladbach,Hamburger SV,,,14:30,https://media.api-sports.io/football/teams/163.png,https://media.api-sports.io/football/teams/175.png,Regular Season - 26
-1575366,2027-03-13,NS,78,Bundesliga,2026,Bayer Leverkusen,1. FC Köln,,,14:30,https://media.api-sports.io/football/teams/168.png,https://media.api-sports.io/football/teams/192.png,Regular Season - 26
-1575367,2027-03-13,NS,78,Bundesliga,2026,Eintracht Frankfurt,SC Paderborn 07,,,14:30,https://media.api-sports.io/football/teams/169.png,https://media.api-sports.io/football/teams/185.png,Regular Season - 26
-1575368,2027-03-13,NS,78,Bundesliga,2026,FC Augsburg,RB Leipzig,,,14:30,https://media.api-sports.io/football/teams/170.png,https://media.api-sports.io/football/teams/173.png,Regular Season - 26
-1575372,2027-03-13,NS,78,Bundesliga,2026,FC Schalke 04,1899 Hoffenheim,,,14:30,https://media.api-sports.io/football/teams/174.png,https://media.api-sports.io/football/teams/167.png,Regular Season - 26
-1575369,2027-03-13,NS,78,Bundesliga,2026,Union Berlin,SC Freiburg,,,14:30,https://media.api-sports.io/football/teams/182.png,https://media.api-sports.io/football/teams/160.png,Regular Season - 26
-1575373,2027-03-13,NS,78,Bundesliga,2026,SV Elversberg,Borussia Dortmund,,,14:30,https://media.api-sports.io/football/teams/1660.png,https://media.api-sports.io/football/teams/165.png,Regular Season - 26
-1575378,2027-03-20,NS,78,Bundesliga,2026,SC Freiburg,SV Elversberg,,,14:30,https://media.api-sports.io/football/teams/160.png,https://media.api-sports.io/football/teams/1660.png,Regular Season - 27
-1575379,2027-03-20,NS,78,Bundesliga,2026,FSV Mainz 05,FC Augsburg,,,14:30,https://media.api-sports.io/football/teams/164.png,https://media.api-sports.io/football/teams/170.png,Regular Season - 27
-1575374,2027-03-20,NS,78,Bundesliga,2026,Borussia Dortmund,Borussia Mönchengladbach,,,14:30,https://media.api-sports.io/football/teams/165.png,https://media.api-sports.io/football/teams/163.png,Regular Season - 27
-1575377,2027-03-20,NS,78,Bundesliga,2026,1899 Hoffenheim,Eintracht Frankfurt,,,14:30,https://media.api-sports.io/football/teams/167.png,https://media.api-sports.io/football/teams/169.png,Regular Season - 27
-1575376,2027-03-20,NS,78,Bundesliga,2026,VfB Stuttgart,FC Schalke 04,,,14:30,https://media.api-sports.io/football/teams/172.png,https://media.api-sports.io/football/teams/174.png,Regular Season - 27
-1575375,2027-03-20,NS,78,Bundesliga,2026,RB Leipzig,Union Berlin,,,14:30,https://media.api-sports.io/football/teams/173.png,https://media.api-sports.io/football/teams/182.png,Regular Season - 27
-1575380,2027-03-20,NS,78,Bundesliga,2026,Hamburger SV,Werder Bremen,,,14:30,https://media.api-sports.io/football/teams/175.png,https://media.api-sports.io/football/teams/162.png,Regular Season - 27
-1575382,2027-03-20,NS,78,Bundesliga,2026,SC Paderborn 07,Bayer Leverkusen,,,14:30,https://media.api-sports.io/football/teams/185.png,https://media.api-sports.io/football/teams/168.png,Regular Season - 27
-1575381,2027-03-20,NS,78,Bundesliga,2026,1. FC Köln,Bayern München,,,14:30,https://media.api-sports.io/football/teams/192.png,https://media.api-sports.io/football/teams/157.png,Regular Season - 27
-1575383,2027-04-03,NS,78,Bundesliga,2026,Bayern München,Hamburger SV,,,13:30,https://media.api-sports.io/football/teams/157.png,https://media.api-sports.io/football/teams/175.png,Regular Season - 28
-1575389,2027-04-03,NS,78,Bundesliga,2026,Borussia Mönchengladbach,Werder Bremen,,,13:30,https://media.api-sports.io/football/teams/163.png,https://media.api-sports.io/football/teams/162.png,Regular Season - 28
-1575385,2027-04-03,NS,78,Bundesliga,2026,Bayer Leverkusen,Borussia Dortmund,,,13:30,https://media.api-sports.io/football/teams/168.png,https://media.api-sports.io/football/teams/165.png,Regular Season - 28
-1575386,2027-04-03,NS,78,Bundesliga,2026,Eintracht Frankfurt,VfB Stuttgart,,,13:30,https://media.api-sports.io/football/teams/169.png,https://media.api-sports.io/football/teams/172.png,Regular Season - 28
-1575387,2027-04-03,NS,78,Bundesliga,2026,FC Augsburg,1899 Hoffenheim,,,13:30,https://media.api-sports.io/football/teams/170.png,https://media.api-sports.io/football/teams/167.png,Regular Season - 28
-1575384,2027-04-03,NS,78,Bundesliga,2026,RB Leipzig,SC Freiburg,,,13:30,https://media.api-sports.io/football/teams/173.png,https://media.api-sports.io/football/teams/160.png,Regular Season - 28
-1575390,2027-04-03,NS,78,Bundesliga,2026,FC Schalke 04,SC Paderborn 07,,,13:30,https://media.api-sports.io/football/teams/174.png,https://media.api-sports.io/football/teams/185.png,Regular Season - 28
-1575388,2027-04-03,NS,78,Bundesliga,2026,Union Berlin,FSV Mainz 05,,,13:30,https://media.api-sports.io/football/teams/182.png,https://media.api-sports.io/football/teams/164.png,Regular Season - 28
-1575391,2027-04-03,NS,78,Bundesliga,2026,SV Elversberg,1. FC Köln,,,13:30,https://media.api-sports.io/football/teams/1660.png,https://media.api-sports.io/football/teams/192.png,Regular Season - 28
-1575399,2027-04-10,NS,78,Bundesliga,2026,Werder Bremen,Eintracht Frankfurt,,,13:30,https://media.api-sports.io/football/teams/162.png,https://media.api-sports.io/football/teams/169.png,Regular Season - 29
-1575396,2027-04-10,NS,78,Bundesliga,2026,Borussia Mönchengladbach,Bayer Leverkusen,,,13:30,https://media.api-sports.io/football/teams/163.png,https://media.api-sports.io/football/teams/168.png,Regular Season - 29
-1575395,2027-04-10,NS,78,Bundesliga,2026,FSV Mainz 05,RB Leipzig,,,13:30,https://media.api-sports.io/football/teams/164.png,https://media.api-sports.io/football/teams/173.png,Regular Season - 29
-1575392,2027-04-10,NS,78,Bundesliga,2026,Borussia Dortmund,FC Schalke 04,,,13:30,https://media.api-sports.io/football/teams/165.png,https://media.api-sports.io/football/teams/174.png,Regular Season - 29
-1575394,2027-04-10,NS,78,Bundesliga,2026,1899 Hoffenheim,SC Freiburg,,,13:30,https://media.api-sports.io/football/teams/167.png,https://media.api-sports.io/football/teams/160.png,Regular Season - 29
-1575393,2027-04-10,NS,78,Bundesliga,2026,VfB Stuttgart,SV Elversberg,,,13:30,https://media.api-sports.io/football/teams/172.png,https://media.api-sports.io/football/teams/1660.png,Regular Season - 29
-1575397,2027-04-10,NS,78,Bundesliga,2026,Hamburger SV,Union Berlin,,,13:30,https://media.api-sports.io/football/teams/175.png,https://media.api-sports.io/football/teams/182.png,Regular Season - 29
-1575400,2027-04-10,NS,78,Bundesliga,2026,SC Paderborn 07,Bayern München,,,13:30,https://media.api-sports.io/football/teams/185.png,https://media.api-sports.io/football/teams/157.png,Regular Season - 29
-1575398,2027-04-10,NS,78,Bundesliga,2026,1. FC Köln,FC Augsburg,,,13:30,https://media.api-sports.io/football/teams/192.png,https://media.api-sports.io/football/teams/170.png,Regular Season - 29
-1575401,2027-04-17,NS,78,Bundesliga,2026,Bayern München,1899 Hoffenheim,,,13:30,https://media.api-sports.io/football/teams/157.png,https://media.api-sports.io/football/teams/167.png,Regular Season - 30
-1575404,2027-04-17,NS,78,Bundesliga,2026,SC Freiburg,FSV Mainz 05,,,13:30,https://media.api-sports.io/football/teams/160.png,https://media.api-sports.io/football/teams/164.png,Regular Season - 30
-1575403,2027-04-17,NS,78,Bundesliga,2026,Bayer Leverkusen,Werder Bremen,,,13:30,https://media.api-sports.io/football/teams/168.png,https://media.api-sports.io/football/teams/162.png,Regular Season - 30
-1575405,2027-04-17,NS,78,Bundesliga,2026,Eintracht Frankfurt,Borussia Mönchengladbach,,,13:30,https://media.api-sports.io/football/teams/169.png,https://media.api-sports.io/football/teams/163.png,Regular Season - 30
-1575406,2027-04-17,NS,78,Bundesliga,2026,FC Augsburg,Borussia Dortmund,,,13:30,https://media.api-sports.io/football/teams/170.png,https://media.api-sports.io/football/teams/165.png,Regular Season - 30
-1575402,2027-04-17,NS,78,Bundesliga,2026,RB Leipzig,1. FC Köln,,,13:30,https://media.api-sports.io/football/teams/173.png,https://media.api-sports.io/football/teams/192.png,Regular Season - 30
-1575408,2027-04-17,NS,78,Bundesliga,2026,FC Schalke 04,Hamburger SV,,,13:30,https://media.api-sports.io/football/teams/174.png,https://media.api-sports.io/football/teams/175.png,Regular Season - 30
-1575407,2027-04-17,NS,78,Bundesliga,2026,Union Berlin,VfB Stuttgart,,,13:30,https://media.api-sports.io/football/teams/182.png,https://media.api-sports.io/football/teams/172.png,Regular Season - 30
-1575409,2027-04-17,NS,78,Bundesliga,2026,SV Elversberg,SC Paderborn 07,,,13:30,https://media.api-sports.io/football/teams/1660.png,https://media.api-sports.io/football/teams/185.png,Regular Season - 30
-1575417,2027-04-24,NS,78,Bundesliga,2026,Werder Bremen,Bayern München,,,13:30,https://media.api-sports.io/football/teams/162.png,https://media.api-sports.io/football/teams/157.png,Regular Season - 31
-1575414,2027-04-24,NS,78,Bundesliga,2026,Borussia Mönchengladbach,FC Schalke 04,,,13:30,https://media.api-sports.io/football/teams/163.png,https://media.api-sports.io/football/teams/174.png,Regular Season - 31
-1575410,2027-04-24,NS,78,Bundesliga,2026,Borussia Dortmund,RB Leipzig,,,13:30,https://media.api-sports.io/football/teams/165.png,https://media.api-sports.io/football/teams/173.png,Regular Season - 31
-1575412,2027-04-24,NS,78,Bundesliga,2026,1899 Hoffenheim,Union Berlin,,,13:30,https://media.api-sports.io/football/teams/167.png,https://media.api-sports.io/football/teams/182.png,Regular Season - 31
-1575413,2027-04-24,NS,78,Bundesliga,2026,Eintracht Frankfurt,Bayer Leverkusen,,,13:30,https://media.api-sports.io/football/teams/169.png,https://media.api-sports.io/football/teams/168.png,Regular Season - 31
-1575411,2027-04-24,NS,78,Bundesliga,2026,VfB Stuttgart,SC Freiburg,,,13:30,https://media.api-sports.io/football/teams/172.png,https://media.api-sports.io/football/teams/160.png,Regular Season - 31
-1575415,2027-04-24,NS,78,Bundesliga,2026,Hamburger SV,SV Elversberg,,,13:30,https://media.api-sports.io/football/teams/175.png,https://media.api-sports.io/football/teams/1660.png,Regular Season - 31
-1575418,2027-04-24,NS,78,Bundesliga,2026,SC Paderborn 07,FC Augsburg,,,13:30,https://media.api-sports.io/football/teams/185.png,https://media.api-sports.io/football/teams/170.png,Regular Season - 31
-1575416,2027-04-24,NS,78,Bundesliga,2026,1. FC Köln,FSV Mainz 05,,,13:30,https://media.api-sports.io/football/teams/192.png,https://media.api-sports.io/football/teams/164.png,Regular Season - 31
-1575419,2027-05-08,NS,78,Bundesliga,2026,Bayern München,Borussia Mönchengladbach,,,13:30,https://media.api-sports.io/football/teams/157.png,https://media.api-sports.io/football/teams/163.png,Regular Season - 32
-1575422,2027-05-08,NS,78,Bundesliga,2026,SC Freiburg,1. FC Köln,,,13:30,https://media.api-sports.io/football/teams/160.png,https://media.api-sports.io/football/teams/192.png,Regular Season - 32
-1575424,2027-05-08,NS,78,Bundesliga,2026,FSV Mainz 05,Borussia Dortmund,,,13:30,https://media.api-sports.io/football/teams/164.png,https://media.api-sports.io/football/teams/165.png,Regular Season - 32
-1575421,2027-05-08,NS,78,Bundesliga,2026,Bayer Leverkusen,Hamburger SV,,,13:30,https://media.api-sports.io/football/teams/168.png,https://media.api-sports.io/football/teams/175.png,Regular Season - 32
-1575423,2027-05-08,NS,78,Bundesliga,2026,FC Augsburg,VfB Stuttgart,,,13:30,https://media.api-sports.io/football/teams/170.png,https://media.api-sports.io/football/teams/172.png,Regular Season - 32
-1575420,2027-05-08,NS,78,Bundesliga,2026,RB Leipzig,SC Paderborn 07,,,13:30,https://media.api-sports.io/football/teams/173.png,https://media.api-sports.io/football/teams/185.png,Regular Season - 32
-1575426,2027-05-08,NS,78,Bundesliga,2026,FC Schalke 04,Eintracht Frankfurt,,,13:30,https://media.api-sports.io/football/teams/174.png,https://media.api-sports.io/football/teams/169.png,Regular Season - 32
-1575425,2027-05-08,NS,78,Bundesliga,2026,Union Berlin,Werder Bremen,,,13:30,https://media.api-sports.io/football/teams/182.png,https://media.api-sports.io/football/teams/162.png,Regular Season - 32
-1575427,2027-05-08,NS,78,Bundesliga,2026,SV Elversberg,1899 Hoffenheim,,,13:30,https://media.api-sports.io/football/teams/1660.png,https://media.api-sports.io/football/teams/167.png,Regular Season - 32
-1575430,2027-05-15,NS,78,Bundesliga,2026,Werder Bremen,FC Schalke 04,,,13:30,https://media.api-sports.io/football/teams/162.png,https://media.api-sports.io/football/teams/174.png,Regular Season - 33
-1575428,2027-05-15,NS,78,Bundesliga,2026,Borussia Mönchengladbach,FC Augsburg,,,13:30,https://media.api-sports.io/football/teams/163.png,https://media.api-sports.io/football/teams/170.png,Regular Season - 33
-1575432,2027-05-15,NS,78,Bundesliga,2026,Borussia Dortmund,1. FC Köln,,,13:30,https://media.api-sports.io/football/teams/165.png,https://media.api-sports.io/football/teams/192.png,Regular Season - 33
-1575434,2027-05-15,NS,78,Bundesliga,2026,1899 Hoffenheim,FSV Mainz 05,,,13:30,https://media.api-sports.io/football/teams/167.png,https://media.api-sports.io/football/teams/164.png,Regular Season - 33
-1575435,2027-05-15,NS,78,Bundesliga,2026,Bayer Leverkusen,Bayern München,,,13:30,https://media.api-sports.io/football/teams/168.png,https://media.api-sports.io/football/teams/157.png,Regular Season - 33
-1575436,2027-05-15,NS,78,Bundesliga,2026,Eintracht Frankfurt,SV Elversberg,,,13:30,https://media.api-sports.io/football/teams/169.png,https://media.api-sports.io/football/teams/1660.png,Regular Season - 33
-1575433,2027-05-15,NS,78,Bundesliga,2026,VfB Stuttgart,RB Leipzig,,,13:30,https://media.api-sports.io/football/teams/172.png,https://media.api-sports.io/football/teams/173.png,Regular Season - 33
-1575429,2027-05-15,NS,78,Bundesliga,2026,Hamburger SV,SC Freiburg,,,13:30,https://media.api-sports.io/football/teams/175.png,https://media.api-sports.io/football/teams/160.png,Regular Season - 33
-1575431,2027-05-15,NS,78,Bundesliga,2026,SC Paderborn 07,Union Berlin,,,13:30,https://media.api-sports.io/football/teams/185.png,https://media.api-sports.io/football/teams/182.png,Regular Season - 33
+1575360,2027-03-05,NS,78,Bundesliga,2026,SC Freiburg,FC Augsburg,,,14:30,https://media.api-sports.io/football/teams/160.png,https://media.api-sports.io/football/teams/170.png,Regular Season - 25
+1575361,2027-03-05,NS,78,Bundesliga,2026,FSV Mainz 05,SV Elversberg,,,14:30,https://media.api-sports.io/football/teams/164.png,https://media.api-sports.io/football/teams/1660.png,Regular Season - 25
+1575356,2027-03-05,NS,78,Bundesliga,2026,Borussia Dortmund,Bayern München,,,14:30,https://media.api-sports.io/football/teams/165.png,https://media.api-sports.io/football/teams/157.png,Regular Season - 25
+1575359,2027-03-05,NS,78,Bundesliga,2026,1899 Hoffenheim,Werder Bremen,,,14:30,https://media.api-sports.io/football/teams/167.png,https://media.api-sports.io/football/teams/162.png,Regular Season - 25
+1575358,2027-03-05,NS,78,Bundesliga,2026,VfB Stuttgart,Bayer Leverkusen,,,14:30,https://media.api-sports.io/football/teams/172.png,https://media.api-sports.io/football/teams/168.png,Regular Season - 25
+1575357,2027-03-05,NS,78,Bundesliga,2026,RB Leipzig,FC Schalke 04,,,14:30,https://media.api-sports.io/football/teams/173.png,https://media.api-sports.io/football/teams/174.png,Regular Season - 25
+1575362,2027-03-05,NS,78,Bundesliga,2026,Hamburger SV,Eintracht Frankfurt,,,14:30,https://media.api-sports.io/football/teams/175.png,https://media.api-sports.io/football/teams/169.png,Regular Season - 25
+1575364,2027-03-05,NS,78,Bundesliga,2026,SC Paderborn 07,Borussia Mönchengladbach,,,14:30,https://media.api-sports.io/football/teams/185.png,https://media.api-sports.io/football/teams/163.png,Regular Season - 25
+1575363,2027-03-05,NS,78,Bundesliga,2026,1. FC Köln,Union Berlin,,,14:30,https://media.api-sports.io/football/teams/192.png,https://media.api-sports.io/football/teams/182.png,Regular Season - 25
+1575365,2027-03-12,NS,78,Bundesliga,2026,Bayern München,FSV Mainz 05,,,14:30,https://media.api-sports.io/football/teams/157.png,https://media.api-sports.io/football/teams/164.png,Regular Season - 26
+1575371,2027-03-12,NS,78,Bundesliga,2026,Werder Bremen,VfB Stuttgart,,,14:30,https://media.api-sports.io/football/teams/162.png,https://media.api-sports.io/football/teams/172.png,Regular Season - 26
+1575370,2027-03-12,NS,78,Bundesliga,2026,Borussia Mönchengladbach,Hamburger SV,,,14:30,https://media.api-sports.io/football/teams/163.png,https://media.api-sports.io/football/teams/175.png,Regular Season - 26
+1575366,2027-03-12,NS,78,Bundesliga,2026,Bayer Leverkusen,1. FC Köln,,,14:30,https://media.api-sports.io/football/teams/168.png,https://media.api-sports.io/football/teams/192.png,Regular Season - 26
+1575367,2027-03-12,NS,78,Bundesliga,2026,Eintracht Frankfurt,SC Paderborn 07,,,14:30,https://media.api-sports.io/football/teams/169.png,https://media.api-sports.io/football/teams/185.png,Regular Season - 26
+1575368,2027-03-12,NS,78,Bundesliga,2026,FC Augsburg,RB Leipzig,,,14:30,https://media.api-sports.io/football/teams/170.png,https://media.api-sports.io/football/teams/173.png,Regular Season - 26
+1575372,2027-03-12,NS,78,Bundesliga,2026,FC Schalke 04,1899 Hoffenheim,,,14:30,https://media.api-sports.io/football/teams/174.png,https://media.api-sports.io/football/teams/167.png,Regular Season - 26
+1575369,2027-03-12,NS,78,Bundesliga,2026,Union Berlin,SC Freiburg,,,14:30,https://media.api-sports.io/football/teams/182.png,https://media.api-sports.io/football/teams/160.png,Regular Season - 26
+1575373,2027-03-12,NS,78,Bundesliga,2026,SV Elversberg,Borussia Dortmund,,,14:30,https://media.api-sports.io/football/teams/1660.png,https://media.api-sports.io/football/teams/165.png,Regular Season - 26
+1575378,2027-03-19,NS,78,Bundesliga,2026,SC Freiburg,SV Elversberg,,,14:30,https://media.api-sports.io/football/teams/160.png,https://media.api-sports.io/football/teams/1660.png,Regular Season - 27
+1575379,2027-03-19,NS,78,Bundesliga,2026,FSV Mainz 05,FC Augsburg,,,14:30,https://media.api-sports.io/football/teams/164.png,https://media.api-sports.io/football/teams/170.png,Regular Season - 27
+1575374,2027-03-19,NS,78,Bundesliga,2026,Borussia Dortmund,Borussia Mönchengladbach,,,14:30,https://media.api-sports.io/football/teams/165.png,https://media.api-sports.io/football/teams/163.png,Regular Season - 27
+1575377,2027-03-19,NS,78,Bundesliga,2026,1899 Hoffenheim,Eintracht Frankfurt,,,14:30,https://media.api-sports.io/football/teams/167.png,https://media.api-sports.io/football/teams/169.png,Regular Season - 27
+1575376,2027-03-19,NS,78,Bundesliga,2026,VfB Stuttgart,FC Schalke 04,,,14:30,https://media.api-sports.io/football/teams/172.png,https://media.api-sports.io/football/teams/174.png,Regular Season - 27
+1575375,2027-03-19,NS,78,Bundesliga,2026,RB Leipzig,Union Berlin,,,14:30,https://media.api-sports.io/football/teams/173.png,https://media.api-sports.io/football/teams/182.png,Regular Season - 27
+1575380,2027-03-19,NS,78,Bundesliga,2026,Hamburger SV,Werder Bremen,,,14:30,https://media.api-sports.io/football/teams/175.png,https://media.api-sports.io/football/teams/162.png,Regular Season - 27
+1575382,2027-03-19,NS,78,Bundesliga,2026,SC Paderborn 07,Bayer Leverkusen,,,14:30,https://media.api-sports.io/football/teams/185.png,https://media.api-sports.io/football/teams/168.png,Regular Season - 27
+1575381,2027-03-19,NS,78,Bundesliga,2026,1. FC Köln,Bayern München,,,14:30,https://media.api-sports.io/football/teams/192.png,https://media.api-sports.io/football/teams/157.png,Regular Season - 27
+1575383,2027-04-02,NS,78,Bundesliga,2026,Bayern München,Hamburger SV,,,13:30,https://media.api-sports.io/football/teams/157.png,https://media.api-sports.io/football/teams/175.png,Regular Season - 28
+1575389,2027-04-02,NS,78,Bundesliga,2026,Borussia Mönchengladbach,Werder Bremen,,,13:30,https://media.api-sports.io/football/teams/163.png,https://media.api-sports.io/football/teams/162.png,Regular Season - 28
+1575385,2027-04-02,NS,78,Bundesliga,2026,Bayer Leverkusen,Borussia Dortmund,,,13:30,https://media.api-sports.io/football/teams/168.png,https://media.api-sports.io/football/teams/165.png,Regular Season - 28
+1575386,2027-04-02,NS,78,Bundesliga,2026,Eintracht Frankfurt,VfB Stuttgart,,,13:30,https://media.api-sports.io/football/teams/169.png,https://media.api-sports.io/football/teams/172.png,Regular Season - 28
+1575387,2027-04-02,NS,78,Bundesliga,2026,FC Augsburg,1899 Hoffenheim,,,13:30,https://media.api-sports.io/football/teams/170.png,https://media.api-sports.io/football/teams/167.png,Regular Season - 28
+1575384,2027-04-02,NS,78,Bundesliga,2026,RB Leipzig,SC Freiburg,,,13:30,https://media.api-sports.io/football/teams/173.png,https://media.api-sports.io/football/teams/160.png,Regular Season - 28
+1575390,2027-04-02,NS,78,Bundesliga,2026,FC Schalke 04,SC Paderborn 07,,,13:30,https://media.api-sports.io/football/teams/174.png,https://media.api-sports.io/football/teams/185.png,Regular Season - 28
+1575388,2027-04-02,NS,78,Bundesliga,2026,Union Berlin,FSV Mainz 05,,,13:30,https://media.api-sports.io/football/teams/182.png,https://media.api-sports.io/football/teams/164.png,Regular Season - 28
+1575391,2027-04-02,NS,78,Bundesliga,2026,SV Elversberg,1. FC Köln,,,13:30,https://media.api-sports.io/football/teams/1660.png,https://media.api-sports.io/football/teams/192.png,Regular Season - 28
+1575399,2027-04-09,NS,78,Bundesliga,2026,Werder Bremen,Eintracht Frankfurt,,,13:30,https://media.api-sports.io/football/teams/162.png,https://media.api-sports.io/football/teams/169.png,Regular Season - 29
+1575396,2027-04-09,NS,78,Bundesliga,2026,Borussia Mönchengladbach,Bayer Leverkusen,,,13:30,https://media.api-sports.io/football/teams/163.png,https://media.api-sports.io/football/teams/168.png,Regular Season - 29
+1575395,2027-04-09,NS,78,Bundesliga,2026,FSV Mainz 05,RB Leipzig,,,13:30,https://media.api-sports.io/football/teams/164.png,https://media.api-sports.io/football/teams/173.png,Regular Season - 29
+1575392,2027-04-09,NS,78,Bundesliga,2026,Borussia Dortmund,FC Schalke 04,,,13:30,https://media.api-sports.io/football/teams/165.png,https://media.api-sports.io/football/teams/174.png,Regular Season - 29
+1575394,2027-04-09,NS,78,Bundesliga,2026,1899 Hoffenheim,SC Freiburg,,,13:30,https://media.api-sports.io/football/teams/167.png,https://media.api-sports.io/football/teams/160.png,Regular Season - 29
+1575393,2027-04-09,NS,78,Bundesliga,2026,VfB Stuttgart,SV Elversberg,,,13:30,https://media.api-sports.io/football/teams/172.png,https://media.api-sports.io/football/teams/1660.png,Regular Season - 29
+1575397,2027-04-09,NS,78,Bundesliga,2026,Hamburger SV,Union Berlin,,,13:30,https://media.api-sports.io/football/teams/175.png,https://media.api-sports.io/football/teams/182.png,Regular Season - 29
+1575400,2027-04-09,NS,78,Bundesliga,2026,SC Paderborn 07,Bayern München,,,13:30,https://media.api-sports.io/football/teams/185.png,https://media.api-sports.io/football/teams/157.png,Regular Season - 29
+1575398,2027-04-09,NS,78,Bundesliga,2026,1. FC Köln,FC Augsburg,,,13:30,https://media.api-sports.io/football/teams/192.png,https://media.api-sports.io/football/teams/170.png,Regular Season - 29
+1575401,2027-04-16,NS,78,Bundesliga,2026,Bayern München,1899 Hoffenheim,,,13:30,https://media.api-sports.io/football/teams/157.png,https://media.api-sports.io/football/teams/167.png,Regular Season - 30
+1575404,2027-04-16,NS,78,Bundesliga,2026,SC Freiburg,FSV Mainz 05,,,13:30,https://media.api-sports.io/football/teams/160.png,https://media.api-sports.io/football/teams/164.png,Regular Season - 30
+1575403,2027-04-16,NS,78,Bundesliga,2026,Bayer Leverkusen,Werder Bremen,,,13:30,https://media.api-sports.io/football/teams/168.png,https://media.api-sports.io/football/teams/162.png,Regular Season - 30
+1575405,2027-04-16,NS,78,Bundesliga,2026,Eintracht Frankfurt,Borussia Mönchengladbach,,,13:30,https://media.api-sports.io/football/teams/169.png,https://media.api-sports.io/football/teams/163.png,Regular Season - 30
+1575406,2027-04-16,NS,78,Bundesliga,2026,FC Augsburg,Borussia Dortmund,,,13:30,https://media.api-sports.io/football/teams/170.png,https://media.api-sports.io/football/teams/165.png,Regular Season - 30
+1575402,2027-04-16,NS,78,Bundesliga,2026,RB Leipzig,1. FC Köln,,,13:30,https://media.api-sports.io/football/teams/173.png,https://media.api-sports.io/football/teams/192.png,Regular Season - 30
+1575408,2027-04-16,NS,78,Bundesliga,2026,FC Schalke 04,Hamburger SV,,,13:30,https://media.api-sports.io/football/teams/174.png,https://media.api-sports.io/football/teams/175.png,Regular Season - 30
+1575407,2027-04-16,NS,78,Bundesliga,2026,Union Berlin,VfB Stuttgart,,,13:30,https://media.api-sports.io/football/teams/182.png,https://media.api-sports.io/football/teams/172.png,Regular Season - 30
+1575409,2027-04-16,NS,78,Bundesliga,2026,SV Elversberg,SC Paderborn 07,,,13:30,https://media.api-sports.io/football/teams/1660.png,https://media.api-sports.io/football/teams/185.png,Regular Season - 30
+1575417,2027-04-23,NS,78,Bundesliga,2026,Werder Bremen,Bayern München,,,13:30,https://media.api-sports.io/football/teams/162.png,https://media.api-sports.io/football/teams/157.png,Regular Season - 31
+1575414,2027-04-23,NS,78,Bundesliga,2026,Borussia Mönchengladbach,FC Schalke 04,,,13:30,https://media.api-sports.io/football/teams/163.png,https://media.api-sports.io/football/teams/174.png,Regular Season - 31
+1575410,2027-04-23,NS,78,Bundesliga,2026,Borussia Dortmund,RB Leipzig,,,13:30,https://media.api-sports.io/football/teams/165.png,https://media.api-sports.io/football/teams/173.png,Regular Season - 31
+1575412,2027-04-23,NS,78,Bundesliga,2026,1899 Hoffenheim,Union Berlin,,,13:30,https://media.api-sports.io/football/teams/167.png,https://media.api-sports.io/football/teams/182.png,Regular Season - 31
+1575413,2027-04-23,NS,78,Bundesliga,2026,Eintracht Frankfurt,Bayer Leverkusen,,,13:30,https://media.api-sports.io/football/teams/169.png,https://media.api-sports.io/football/teams/168.png,Regular Season - 31
+1575411,2027-04-23,NS,78,Bundesliga,2026,VfB Stuttgart,SC Freiburg,,,13:30,https://media.api-sports.io/football/teams/172.png,https://media.api-sports.io/football/teams/160.png,Regular Season - 31
+1575415,2027-04-23,NS,78,Bundesliga,2026,Hamburger SV,SV Elversberg,,,13:30,https://media.api-sports.io/football/teams/175.png,https://media.api-sports.io/football/teams/1660.png,Regular Season - 31
+1575418,2027-04-23,NS,78,Bundesliga,2026,SC Paderborn 07,FC Augsburg,,,13:30,https://media.api-sports.io/football/teams/185.png,https://media.api-sports.io/football/teams/170.png,Regular Season - 31
+1575416,2027-04-23,NS,78,Bundesliga,2026,1. FC Köln,FSV Mainz 05,,,13:30,https://media.api-sports.io/football/teams/192.png,https://media.api-sports.io/football/teams/164.png,Regular Season - 31
+1575419,2027-05-07,NS,78,Bundesliga,2026,Bayern München,Borussia Mönchengladbach,,,13:30,https://media.api-sports.io/football/teams/157.png,https://media.api-sports.io/football/teams/163.png,Regular Season - 32
+1575422,2027-05-07,NS,78,Bundesliga,2026,SC Freiburg,1. FC Köln,,,13:30,https://media.api-sports.io/football/teams/160.png,https://media.api-sports.io/football/teams/192.png,Regular Season - 32
+1575424,2027-05-07,NS,78,Bundesliga,2026,FSV Mainz 05,Borussia Dortmund,,,13:30,https://media.api-sports.io/football/teams/164.png,https://media.api-sports.io/football/teams/165.png,Regular Season - 32
+1575421,2027-05-07,NS,78,Bundesliga,2026,Bayer Leverkusen,Hamburger SV,,,13:30,https://media.api-sports.io/football/teams/168.png,https://media.api-sports.io/football/teams/175.png,Regular Season - 32
+1575423,2027-05-07,NS,78,Bundesliga,2026,FC Augsburg,VfB Stuttgart,,,13:30,https://media.api-sports.io/football/teams/170.png,https://media.api-sports.io/football/teams/172.png,Regular Season - 32
+1575420,2027-05-07,NS,78,Bundesliga,2026,RB Leipzig,SC Paderborn 07,,,13:30,https://media.api-sports.io/football/teams/173.png,https://media.api-sports.io/football/teams/185.png,Regular Season - 32
+1575426,2027-05-07,NS,78,Bundesliga,2026,FC Schalke 04,Eintracht Frankfurt,,,13:30,https://media.api-sports.io/football/teams/174.png,https://media.api-sports.io/football/teams/169.png,Regular Season - 32
+1575425,2027-05-07,NS,78,Bundesliga,2026,Union Berlin,Werder Bremen,,,13:30,https://media.api-sports.io/football/teams/182.png,https://media.api-sports.io/football/teams/162.png,Regular Season - 32
+1575427,2027-05-07,NS,78,Bundesliga,2026,SV Elversberg,1899 Hoffenheim,,,13:30,https://media.api-sports.io/football/teams/1660.png,https://media.api-sports.io/football/teams/167.png,Regular Season - 32
+1575430,2027-05-14,NS,78,Bundesliga,2026,Werder Bremen,FC Schalke 04,,,13:30,https://media.api-sports.io/football/teams/162.png,https://media.api-sports.io/football/teams/174.png,Regular Season - 33
+1575428,2027-05-14,NS,78,Bundesliga,2026,Borussia Mönchengladbach,FC Augsburg,,,13:30,https://media.api-sports.io/football/teams/163.png,https://media.api-sports.io/football/teams/170.png,Regular Season - 33
+1575432,2027-05-14,NS,78,Bundesliga,2026,Borussia Dortmund,1. FC Köln,,,13:30,https://media.api-sports.io/football/teams/165.png,https://media.api-sports.io/football/teams/192.png,Regular Season - 33
+1575434,2027-05-14,NS,78,Bundesliga,2026,1899 Hoffenheim,FSV Mainz 05,,,13:30,https://media.api-sports.io/football/teams/167.png,https://media.api-sports.io/football/teams/164.png,Regular Season - 33
+1575435,2027-05-14,NS,78,Bundesliga,2026,Bayer Leverkusen,Bayern München,,,13:30,https://media.api-sports.io/football/teams/168.png,https://media.api-sports.io/football/teams/157.png,Regular Season - 33
+1575436,2027-05-14,NS,78,Bundesliga,2026,Eintracht Frankfurt,SV Elversberg,,,13:30,https://media.api-sports.io/football/teams/169.png,https://media.api-sports.io/football/teams/1660.png,Regular Season - 33
+1575433,2027-05-14,NS,78,Bundesliga,2026,VfB Stuttgart,RB Leipzig,,,13:30,https://media.api-sports.io/football/teams/172.png,https://media.api-sports.io/football/teams/173.png,Regular Season - 33
+1575429,2027-05-14,NS,78,Bundesliga,2026,Hamburger SV,SC Freiburg,,,13:30,https://media.api-sports.io/football/teams/175.png,https://media.api-sports.io/football/teams/160.png,Regular Season - 33
+1575431,2027-05-14,NS,78,Bundesliga,2026,SC Paderborn 07,Union Berlin,,,13:30,https://media.api-sports.io/football/teams/185.png,https://media.api-sports.io/football/teams/182.png,Regular Season - 33
 1575437,2027-05-22,NS,78,Bundesliga,2026,Bayern München,Eintracht Frankfurt,,,13:30,https://media.api-sports.io/football/teams/157.png,https://media.api-sports.io/football/teams/169.png,Regular Season - 34
 1575439,2027-05-22,NS,78,Bundesliga,2026,SC Freiburg,Borussia Dortmund,,,13:30,https://media.api-sports.io/football/teams/160.png,https://media.api-sports.io/football/teams/165.png,Regular Season - 34
 1575441,2027-05-22,NS,78,Bundesliga,2026,FSV Mainz 05,VfB Stuttgart,,,13:30,https://media.api-sports.io/football/teams/164.png,https://media.api-sports.io/football/teams/172.png,Regular Season - 34
@@ -55561,7 +55561,7 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1575584,2026-12-28,FT,94,Primeira Liga,2026,FC Porto,Nacional,3.0,1.0,20:45,https://media.api-sports.io/football/teams/212.png,https://media.api-sports.io/football/teams/225.png,Regular Season - 16
 1575582,2026-12-29,FT,94,Primeira Liga,2026,Casa Pia,Famalicao,2.0,2.0,18:45,https://media.api-sports.io/football/teams/4716.png,https://media.api-sports.io/football/teams/242.png,Regular Season - 16
 1575581,2026-12-29,FT,94,Primeira Liga,2026,Benfica,Sporting CP,3.0,1.0,20:45,https://media.api-sports.io/football/teams/211.png,https://media.api-sports.io/football/teams/228.png,Regular Season - 16
-1575583,2026-12-30,NS,94,Primeira Liga,2026,Estoril,Alverca,,,20:15,https://media.api-sports.io/football/teams/230.png,https://media.api-sports.io/football/teams/4724.png,Regular Season - 16
+1575583,2026-12-30,FT,94,Primeira Liga,2026,Estoril,Alverca,1.0,1.0,20:15,https://media.api-sports.io/football/teams/230.png,https://media.api-sports.io/football/teams/4724.png,Regular Season - 16
 1575598,2027-01-02,NS,94,Primeira Liga,2026,Sporting CP,Santa Clara,,,20:30,https://media.api-sports.io/football/teams/228.png,https://media.api-sports.io/football/teams/227.png,Regular Season - 17
 1575587,2027-01-03,NS,94,Primeira Liga,2026,Moreirense,Academico Viseu,,,15:30,https://media.api-sports.io/football/teams/215.png,https://media.api-sports.io/football/teams/238.png,Regular Season - 16
 1575589,2027-01-03,NS,94,Primeira Liga,2026,Vitória SC,Rio Ave,,,20:30,https://media.api-sports.io/football/teams/224.png,https://media.api-sports.io/football/teams/226.png,Regular Season - 16
@@ -58709,10 +58709,10 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1576579,2026-12-27,FT,95,Segunda Liga,2026,Felgueiras 1932,Academica,2.0,1.0,18:00,https://media.api-sports.io/football/teams/4744.png,https://media.api-sports.io/football/teams/239.png,Regular Season - 16
 1576582,2026-12-27,FT,95,Segunda Liga,2026,Farense,Portimonense,1.0,1.0,20:30,https://media.api-sports.io/football/teams/231.png,https://media.api-sports.io/football/teams/216.png,Regular Season - 16
 1576581,2026-12-29,FT,95,Segunda Liga,2026,Penafiel,Amarante,1.0,1.0,18:00,https://media.api-sports.io/football/teams/235.png,https://media.api-sports.io/football/teams/4725.png,Regular Season - 16
+1576578,2026-12-30,FT,95,Segunda Liga,2026,Feirense,Tondela,2.0,3.0,18:00,https://media.api-sports.io/football/teams/213.png,https://media.api-sports.io/football/teams/218.png,Regular Season - 16
+1576576,2026-12-30,FT,95,Segunda Liga,2026,Benfica B,Sporting CP B,0.0,2.0,18:00,https://media.api-sports.io/football/teams/229.png,https://media.api-sports.io/football/teams/761.png,Regular Season - 16
+1576580,2026-12-30,FT,95,Segunda Liga,2026,Lusitânia Lourosa,União de Leiria,3.0,3.0,20:15,https://media.api-sports.io/football/teams/6358.png,https://media.api-sports.io/football/teams/4662.png,Regular Season - 16
 1576569,2026-12-22,PST,95,Segunda Liga,2026,União de Leiria,Felgueiras 1932,,,18:00,https://media.api-sports.io/football/teams/4662.png,https://media.api-sports.io/football/teams/4744.png,Regular Season - 15
-1576578,2026-12-30,NS,95,Segunda Liga,2026,Feirense,Tondela,,,18:00,https://media.api-sports.io/football/teams/213.png,https://media.api-sports.io/football/teams/218.png,Regular Season - 16
-1576576,2026-12-30,NS,95,Segunda Liga,2026,Benfica B,Sporting CP B,,,18:00,https://media.api-sports.io/football/teams/229.png,https://media.api-sports.io/football/teams/761.png,Regular Season - 16
-1576580,2026-12-30,NS,95,Segunda Liga,2026,Lusitânia Lourosa,União de Leiria,,,20:15,https://media.api-sports.io/football/teams/6358.png,https://media.api-sports.io/football/teams/4662.png,Regular Season - 16
 1576532,2027-01-03,NS,95,Segunda Liga,2026,FC Porto B,Torreense,,,15:30,https://media.api-sports.io/football/teams/243.png,https://media.api-sports.io/football/teams/4799.png,Regular Season - 11
 1576583,2027-01-04,NS,95,Segunda Liga,2026,Vizela,Leixoes,,,18:00,https://media.api-sports.io/football/teams/810.png,https://media.api-sports.io/football/teams/244.png,Regular Season - 16
 1576584,2027-01-08,NS,95,Segunda Liga,2026,Academica,Farense,,,20:15,https://media.api-sports.io/football/teams/239.png,https://media.api-sports.io/football/teams/231.png,Regular Season - 17
@@ -59030,87 +59030,87 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1558727,2027-01-17,NS,144,Jupiler Pro League,2026,Cercle Brugge,Genk,,,15:00,https://media.api-sports.io/football/teams/741.png,https://media.api-sports.io/football/teams/742.png,Regular Season - 17
 1558728,2027-01-17,NS,144,Jupiler Pro League,2026,Charleroi,Gent,,,17:30,https://media.api-sports.io/football/teams/736.png,https://media.api-sports.io/football/teams/631.png,Regular Season - 17
 1558732,2027-01-17,NS,144,Jupiler Pro League,2026,Zulte Waregem,OH Leuven,,,18:15,https://media.api-sports.io/football/teams/600.png,https://media.api-sports.io/football/teams/260.png,Regular Season - 17
-1558740,2027-01-23,NS,144,Jupiler Pro League,2026,OH Leuven,St. Truiden,,,16:00,https://media.api-sports.io/football/teams/260.png,https://media.api-sports.io/football/teams/735.png,Regular Season - 18
-1558739,2027-01-23,NS,144,Jupiler Pro League,2026,KV Mechelen,Lommel United,,,16:00,https://media.api-sports.io/football/teams/266.png,https://media.api-sports.io/football/teams/259.png,Regular Season - 18
-1558735,2027-01-23,NS,144,Jupiler Pro League,2026,Club Brugge KV,RAAL La Louvière,,,16:00,https://media.api-sports.io/football/teams/569.png,https://media.api-sports.io/football/teams/5902.png,Regular Season - 18
-1558737,2027-01-23,NS,144,Jupiler Pro League,2026,Gent,Cercle Brugge,,,16:00,https://media.api-sports.io/football/teams/631.png,https://media.api-sports.io/football/teams/741.png,Regular Season - 18
-1558742,2027-01-23,NS,144,Jupiler Pro League,2026,Standard Liege,KVC Westerlo,,,16:00,https://media.api-sports.io/football/teams/733.png,https://media.api-sports.io/football/teams/261.png,Regular Season - 18
-1558738,2027-01-23,NS,144,Jupiler Pro League,2026,Kortrijk,Anderlecht,,,16:00,https://media.api-sports.io/football/teams/734.png,https://media.api-sports.io/football/teams/554.png,Regular Season - 18
-1558734,2027-01-23,NS,144,Jupiler Pro League,2026,Charleroi,Antwerp,,,16:00,https://media.api-sports.io/football/teams/736.png,https://media.api-sports.io/football/teams/740.png,Regular Season - 18
-1558736,2027-01-23,NS,144,Jupiler Pro League,2026,Genk,Zulte Waregem,,,16:00,https://media.api-sports.io/football/teams/742.png,https://media.api-sports.io/football/teams/600.png,Regular Season - 18
-1558741,2027-01-23,NS,144,Jupiler Pro League,2026,Union St. Gilloise,SK Beveren,,,16:00,https://media.api-sports.io/football/teams/1393.png,https://media.api-sports.io/football/teams/738.png,Regular Season - 18
-1558747,2027-01-30,NS,144,Jupiler Pro League,2026,Lommel United,OH Leuven,,,16:00,https://media.api-sports.io/football/teams/259.png,https://media.api-sports.io/football/teams/260.png,Regular Season - 19
-1558751,2027-01-30,NS,144,Jupiler Pro League,2026,KVC Westerlo,Genk,,,16:00,https://media.api-sports.io/football/teams/261.png,https://media.api-sports.io/football/teams/742.png,Regular Season - 19
-1558743,2027-01-30,NS,144,Jupiler Pro League,2026,Anderlecht,Gent,,,16:00,https://media.api-sports.io/football/teams/554.png,https://media.api-sports.io/football/teams/631.png,Regular Season - 19
-1558750,2027-01-30,NS,144,Jupiler Pro League,2026,Zulte Waregem,Union St. Gilloise,,,16:00,https://media.api-sports.io/football/teams/600.png,https://media.api-sports.io/football/teams/1393.png,Regular Season - 19
-1558749,2027-01-30,NS,144,Jupiler Pro League,2026,St. Truiden,KV Mechelen,,,16:00,https://media.api-sports.io/football/teams/735.png,https://media.api-sports.io/football/teams/266.png,Regular Season - 19
-1558745,2027-01-30,NS,144,Jupiler Pro League,2026,SK Beveren,Kortrijk,,,16:00,https://media.api-sports.io/football/teams/738.png,https://media.api-sports.io/football/teams/734.png,Regular Season - 19
-1558744,2027-01-30,NS,144,Jupiler Pro League,2026,Antwerp,Club Brugge KV,,,16:00,https://media.api-sports.io/football/teams/740.png,https://media.api-sports.io/football/teams/569.png,Regular Season - 19
-1558746,2027-01-30,NS,144,Jupiler Pro League,2026,Cercle Brugge,Standard Liege,,,16:00,https://media.api-sports.io/football/teams/741.png,https://media.api-sports.io/football/teams/733.png,Regular Season - 19
-1558748,2027-01-30,NS,144,Jupiler Pro League,2026,RAAL La Louvière,Charleroi,,,16:00,https://media.api-sports.io/football/teams/5902.png,https://media.api-sports.io/football/teams/736.png,Regular Season - 19
-1558758,2027-02-06,NS,144,Jupiler Pro League,2026,OH Leuven,Anderlecht,,,16:00,https://media.api-sports.io/football/teams/260.png,https://media.api-sports.io/football/teams/554.png,Regular Season - 20
-1558757,2027-02-06,NS,144,Jupiler Pro League,2026,KV Mechelen,Cercle Brugge,,,16:00,https://media.api-sports.io/football/teams/266.png,https://media.api-sports.io/football/teams/741.png,Regular Season - 20
-1558753,2027-02-06,NS,144,Jupiler Pro League,2026,Club Brugge KV,Standard Liege,,,16:00,https://media.api-sports.io/football/teams/569.png,https://media.api-sports.io/football/teams/733.png,Regular Season - 20
-1558760,2027-02-06,NS,144,Jupiler Pro League,2026,Zulte Waregem,Lommel United,,,16:00,https://media.api-sports.io/football/teams/600.png,https://media.api-sports.io/football/teams/259.png,Regular Season - 20
-1558755,2027-02-06,NS,144,Jupiler Pro League,2026,Gent,SK Beveren,,,16:00,https://media.api-sports.io/football/teams/631.png,https://media.api-sports.io/football/teams/738.png,Regular Season - 20
-1558756,2027-02-06,NS,144,Jupiler Pro League,2026,Kortrijk,RAAL La Louvière,,,16:00,https://media.api-sports.io/football/teams/734.png,https://media.api-sports.io/football/teams/5902.png,Regular Season - 20
-1558752,2027-02-06,NS,144,Jupiler Pro League,2026,Charleroi,KVC Westerlo,,,16:00,https://media.api-sports.io/football/teams/736.png,https://media.api-sports.io/football/teams/261.png,Regular Season - 20
-1558754,2027-02-06,NS,144,Jupiler Pro League,2026,Genk,Antwerp,,,16:00,https://media.api-sports.io/football/teams/742.png,https://media.api-sports.io/football/teams/740.png,Regular Season - 20
-1558759,2027-02-06,NS,144,Jupiler Pro League,2026,Union St. Gilloise,St. Truiden,,,16:00,https://media.api-sports.io/football/teams/1393.png,https://media.api-sports.io/football/teams/735.png,Regular Season - 20
-1558765,2027-02-13,NS,144,Jupiler Pro League,2026,Lommel United,Union St. Gilloise,,,16:00,https://media.api-sports.io/football/teams/259.png,https://media.api-sports.io/football/teams/1393.png,Regular Season - 21
-1558769,2027-02-13,NS,144,Jupiler Pro League,2026,KVC Westerlo,Club Brugge KV,,,16:00,https://media.api-sports.io/football/teams/261.png,https://media.api-sports.io/football/teams/569.png,Regular Season - 21
-1558761,2027-02-13,NS,144,Jupiler Pro League,2026,Anderlecht,KV Mechelen,,,16:00,https://media.api-sports.io/football/teams/554.png,https://media.api-sports.io/football/teams/266.png,Regular Season - 21
-1558767,2027-02-13,NS,144,Jupiler Pro League,2026,Standard Liege,Zulte Waregem,,,16:00,https://media.api-sports.io/football/teams/733.png,https://media.api-sports.io/football/teams/600.png,Regular Season - 21
-1558768,2027-02-13,NS,144,Jupiler Pro League,2026,St. Truiden,Gent,,,16:00,https://media.api-sports.io/football/teams/735.png,https://media.api-sports.io/football/teams/631.png,Regular Season - 21
-1558763,2027-02-13,NS,144,Jupiler Pro League,2026,SK Beveren,Genk,,,16:00,https://media.api-sports.io/football/teams/738.png,https://media.api-sports.io/football/teams/742.png,Regular Season - 21
-1558762,2027-02-13,NS,144,Jupiler Pro League,2026,Antwerp,Kortrijk,,,16:00,https://media.api-sports.io/football/teams/740.png,https://media.api-sports.io/football/teams/734.png,Regular Season - 21
-1558764,2027-02-13,NS,144,Jupiler Pro League,2026,Cercle Brugge,Charleroi,,,16:00,https://media.api-sports.io/football/teams/741.png,https://media.api-sports.io/football/teams/736.png,Regular Season - 21
-1558766,2027-02-13,NS,144,Jupiler Pro League,2026,RAAL La Louvière,OH Leuven,,,16:00,https://media.api-sports.io/football/teams/5902.png,https://media.api-sports.io/football/teams/260.png,Regular Season - 21
-1558775,2027-02-20,NS,144,Jupiler Pro League,2026,OH Leuven,Antwerp,,,16:00,https://media.api-sports.io/football/teams/260.png,https://media.api-sports.io/football/teams/740.png,Regular Season - 22
-1558774,2027-02-20,NS,144,Jupiler Pro League,2026,KV Mechelen,SK Beveren,,,16:00,https://media.api-sports.io/football/teams/266.png,https://media.api-sports.io/football/teams/738.png,Regular Season - 22
-1558771,2027-02-20,NS,144,Jupiler Pro League,2026,Club Brugge KV,Lommel United,,,16:00,https://media.api-sports.io/football/teams/569.png,https://media.api-sports.io/football/teams/259.png,Regular Season - 22
-1558778,2027-02-20,NS,144,Jupiler Pro League,2026,Zulte Waregem,Anderlecht,,,16:00,https://media.api-sports.io/football/teams/600.png,https://media.api-sports.io/football/teams/554.png,Regular Season - 22
-1558772,2027-02-20,NS,144,Jupiler Pro League,2026,Gent,RAAL La Louvière,,,16:00,https://media.api-sports.io/football/teams/631.png,https://media.api-sports.io/football/teams/5902.png,Regular Season - 22
-1558773,2027-02-20,NS,144,Jupiler Pro League,2026,Kortrijk,Genk,,,16:00,https://media.api-sports.io/football/teams/734.png,https://media.api-sports.io/football/teams/742.png,Regular Season - 22
-1558777,2027-02-20,NS,144,Jupiler Pro League,2026,St. Truiden,Cercle Brugge,,,16:00,https://media.api-sports.io/football/teams/735.png,https://media.api-sports.io/football/teams/741.png,Regular Season - 22
-1558770,2027-02-20,NS,144,Jupiler Pro League,2026,Charleroi,Standard Liege,,,16:00,https://media.api-sports.io/football/teams/736.png,https://media.api-sports.io/football/teams/733.png,Regular Season - 22
-1558776,2027-02-20,NS,144,Jupiler Pro League,2026,Union St. Gilloise,KVC Westerlo,,,16:00,https://media.api-sports.io/football/teams/1393.png,https://media.api-sports.io/football/teams/261.png,Regular Season - 22
-1558784,2027-02-27,NS,144,Jupiler Pro League,2026,Lommel United,Kortrijk,,,16:00,https://media.api-sports.io/football/teams/259.png,https://media.api-sports.io/football/teams/734.png,Regular Season - 23
-1558787,2027-02-27,NS,144,Jupiler Pro League,2026,KVC Westerlo,KV Mechelen,,,16:00,https://media.api-sports.io/football/teams/261.png,https://media.api-sports.io/football/teams/266.png,Regular Season - 23
-1558779,2027-02-27,NS,144,Jupiler Pro League,2026,Anderlecht,Club Brugge KV,,,16:00,https://media.api-sports.io/football/teams/554.png,https://media.api-sports.io/football/teams/569.png,Regular Season - 23
-1558786,2027-02-27,NS,144,Jupiler Pro League,2026,Standard Liege,Gent,,,16:00,https://media.api-sports.io/football/teams/733.png,https://media.api-sports.io/football/teams/631.png,Regular Season - 23
-1558781,2027-02-27,NS,144,Jupiler Pro League,2026,SK Beveren,Charleroi,,,16:00,https://media.api-sports.io/football/teams/738.png,https://media.api-sports.io/football/teams/736.png,Regular Season - 23
-1558780,2027-02-27,NS,144,Jupiler Pro League,2026,Antwerp,Zulte Waregem,,,16:00,https://media.api-sports.io/football/teams/740.png,https://media.api-sports.io/football/teams/600.png,Regular Season - 23
-1558782,2027-02-27,NS,144,Jupiler Pro League,2026,Cercle Brugge,OH Leuven,,,16:00,https://media.api-sports.io/football/teams/741.png,https://media.api-sports.io/football/teams/260.png,Regular Season - 23
-1558783,2027-02-27,NS,144,Jupiler Pro League,2026,Genk,Union St. Gilloise,,,16:00,https://media.api-sports.io/football/teams/742.png,https://media.api-sports.io/football/teams/1393.png,Regular Season - 23
-1558785,2027-02-27,NS,144,Jupiler Pro League,2026,RAAL La Louvière,St. Truiden,,,16:00,https://media.api-sports.io/football/teams/5902.png,https://media.api-sports.io/football/teams/735.png,Regular Season - 23
-1558791,2027-03-06,NS,144,Jupiler Pro League,2026,OH Leuven,Genk,,,16:00,https://media.api-sports.io/football/teams/260.png,https://media.api-sports.io/football/teams/742.png,Regular Season - 24
-1558796,2027-03-06,NS,144,Jupiler Pro League,2026,KVC Westerlo,Anderlecht,,,16:00,https://media.api-sports.io/football/teams/261.png,https://media.api-sports.io/football/teams/554.png,Regular Season - 24
-1558790,2027-03-06,NS,144,Jupiler Pro League,2026,KV Mechelen,Kortrijk,,,16:00,https://media.api-sports.io/football/teams/266.png,https://media.api-sports.io/football/teams/734.png,Regular Season - 24
-1558788,2027-03-06,NS,144,Jupiler Pro League,2026,Club Brugge KV,SK Beveren,,,16:00,https://media.api-sports.io/football/teams/569.png,https://media.api-sports.io/football/teams/738.png,Regular Season - 24
-1558795,2027-03-06,NS,144,Jupiler Pro League,2026,Zulte Waregem,Cercle Brugge,,,16:00,https://media.api-sports.io/football/teams/600.png,https://media.api-sports.io/football/teams/741.png,Regular Season - 24
-1558789,2027-03-06,NS,144,Jupiler Pro League,2026,Gent,Charleroi,,,16:00,https://media.api-sports.io/football/teams/631.png,https://media.api-sports.io/football/teams/736.png,Regular Season - 24
-1558794,2027-03-06,NS,144,Jupiler Pro League,2026,St. Truiden,Antwerp,,,16:00,https://media.api-sports.io/football/teams/735.png,https://media.api-sports.io/football/teams/740.png,Regular Season - 24
-1558793,2027-03-06,NS,144,Jupiler Pro League,2026,Union St. Gilloise,Standard Liege,,,16:00,https://media.api-sports.io/football/teams/1393.png,https://media.api-sports.io/football/teams/733.png,Regular Season - 24
-1558792,2027-03-06,NS,144,Jupiler Pro League,2026,RAAL La Louvière,Lommel United,,,16:00,https://media.api-sports.io/football/teams/5902.png,https://media.api-sports.io/football/teams/259.png,Regular Season - 24
-1558797,2027-03-13,NS,144,Jupiler Pro League,2026,Anderlecht,Lommel United,,,16:00,https://media.api-sports.io/football/teams/554.png,https://media.api-sports.io/football/teams/259.png,Regular Season - 25
-1558803,2027-03-13,NS,144,Jupiler Pro League,2026,Gent,Zulte Waregem,,,16:00,https://media.api-sports.io/football/teams/631.png,https://media.api-sports.io/football/teams/600.png,Regular Season - 25
-1558805,2027-03-13,NS,144,Jupiler Pro League,2026,Standard Liege,KV Mechelen,,,16:00,https://media.api-sports.io/football/teams/733.png,https://media.api-sports.io/football/teams/266.png,Regular Season - 25
-1558804,2027-03-13,NS,144,Jupiler Pro League,2026,Kortrijk,OH Leuven,,,16:00,https://media.api-sports.io/football/teams/734.png,https://media.api-sports.io/football/teams/260.png,Regular Season - 25
-1558801,2027-03-13,NS,144,Jupiler Pro League,2026,Charleroi,Club Brugge KV,,,16:00,https://media.api-sports.io/football/teams/736.png,https://media.api-sports.io/football/teams/569.png,Regular Season - 25
-1558799,2027-03-13,NS,144,Jupiler Pro League,2026,SK Beveren,KVC Westerlo,,,16:00,https://media.api-sports.io/football/teams/738.png,https://media.api-sports.io/football/teams/261.png,Regular Season - 25
-1558798,2027-03-13,NS,144,Jupiler Pro League,2026,Antwerp,RAAL La Louvière,,,16:00,https://media.api-sports.io/football/teams/740.png,https://media.api-sports.io/football/teams/5902.png,Regular Season - 25
-1558800,2027-03-13,NS,144,Jupiler Pro League,2026,Cercle Brugge,Union St. Gilloise,,,16:00,https://media.api-sports.io/football/teams/741.png,https://media.api-sports.io/football/teams/1393.png,Regular Season - 25
-1558802,2027-03-13,NS,144,Jupiler Pro League,2026,Genk,St. Truiden,,,16:00,https://media.api-sports.io/football/teams/742.png,https://media.api-sports.io/football/teams/735.png,Regular Season - 25
-1558810,2027-03-20,NS,144,Jupiler Pro League,2026,Lommel United,Antwerp,,,16:00,https://media.api-sports.io/football/teams/259.png,https://media.api-sports.io/football/teams/740.png,Regular Season - 26
-1558809,2027-03-20,NS,144,Jupiler Pro League,2026,OH Leuven,Union St. Gilloise,,,16:00,https://media.api-sports.io/football/teams/260.png,https://media.api-sports.io/football/teams/1393.png,Regular Season - 26
-1558814,2027-03-20,NS,144,Jupiler Pro League,2026,KVC Westerlo,Cercle Brugge,,,16:00,https://media.api-sports.io/football/teams/261.png,https://media.api-sports.io/football/teams/741.png,Regular Season - 26
-1558808,2027-03-20,NS,144,Jupiler Pro League,2026,KV Mechelen,Charleroi,,,16:00,https://media.api-sports.io/football/teams/266.png,https://media.api-sports.io/football/teams/736.png,Regular Season - 26
-1558806,2027-03-20,NS,144,Jupiler Pro League,2026,Anderlecht,Standard Liege,,,16:00,https://media.api-sports.io/football/teams/554.png,https://media.api-sports.io/football/teams/733.png,Regular Season - 26
-1558807,2027-03-20,NS,144,Jupiler Pro League,2026,Club Brugge KV,Gent,,,16:00,https://media.api-sports.io/football/teams/569.png,https://media.api-sports.io/football/teams/631.png,Regular Season - 26
-1558813,2027-03-20,NS,144,Jupiler Pro League,2026,Zulte Waregem,Kortrijk,,,16:00,https://media.api-sports.io/football/teams/600.png,https://media.api-sports.io/football/teams/734.png,Regular Season - 26
-1558812,2027-03-20,NS,144,Jupiler Pro League,2026,St. Truiden,SK Beveren,,,16:00,https://media.api-sports.io/football/teams/735.png,https://media.api-sports.io/football/teams/738.png,Regular Season - 26
-1558811,2027-03-20,NS,144,Jupiler Pro League,2026,RAAL La Louvière,Genk,,,16:00,https://media.api-sports.io/football/teams/5902.png,https://media.api-sports.io/football/teams/742.png,Regular Season - 26
+1558739,2027-01-22,NS,144,Jupiler Pro League,2026,KV Mechelen,Lommel United,,,19:45,https://media.api-sports.io/football/teams/266.png,https://media.api-sports.io/football/teams/259.png,Regular Season - 18
+1558740,2027-01-23,NS,144,Jupiler Pro League,2026,OH Leuven,St. Truiden,,,15:00,https://media.api-sports.io/football/teams/260.png,https://media.api-sports.io/football/teams/735.png,Regular Season - 18
+1558734,2027-01-23,NS,144,Jupiler Pro League,2026,Charleroi,Antwerp,,,17:15,https://media.api-sports.io/football/teams/736.png,https://media.api-sports.io/football/teams/740.png,Regular Season - 18
+1558737,2027-01-23,NS,144,Jupiler Pro League,2026,Gent,Cercle Brugge,,,19:45,https://media.api-sports.io/football/teams/631.png,https://media.api-sports.io/football/teams/741.png,Regular Season - 18
+1558742,2027-01-24,NS,144,Jupiler Pro League,2026,Standard Liege,KVC Westerlo,,,12:30,https://media.api-sports.io/football/teams/733.png,https://media.api-sports.io/football/teams/261.png,Regular Season - 18
+1558741,2027-01-24,NS,144,Jupiler Pro League,2026,Union St. Gilloise,SK Beveren,,,15:00,https://media.api-sports.io/football/teams/1393.png,https://media.api-sports.io/football/teams/738.png,Regular Season - 18
+1558738,2027-01-24,NS,144,Jupiler Pro League,2026,Kortrijk,Anderlecht,,,17:30,https://media.api-sports.io/football/teams/734.png,https://media.api-sports.io/football/teams/554.png,Regular Season - 18
+1558736,2027-01-24,NS,144,Jupiler Pro League,2026,Genk,Zulte Waregem,,,18:15,https://media.api-sports.io/football/teams/742.png,https://media.api-sports.io/football/teams/600.png,Regular Season - 18
+1558746,2027-01-29,NS,144,Jupiler Pro League,2026,Cercle Brugge,Standard Liege,,,19:45,https://media.api-sports.io/football/teams/741.png,https://media.api-sports.io/football/teams/733.png,Regular Season - 19
+1558748,2027-01-30,NS,144,Jupiler Pro League,2026,RAAL La Louvière,Charleroi,,,15:00,https://media.api-sports.io/football/teams/5902.png,https://media.api-sports.io/football/teams/736.png,Regular Season - 19
+1558747,2027-01-30,NS,144,Jupiler Pro League,2026,Lommel United,OH Leuven,,,17:15,https://media.api-sports.io/football/teams/259.png,https://media.api-sports.io/football/teams/260.png,Regular Season - 19
+1558751,2027-01-30,NS,144,Jupiler Pro League,2026,KVC Westerlo,Genk,,,19:45,https://media.api-sports.io/football/teams/261.png,https://media.api-sports.io/football/teams/742.png,Regular Season - 19
+1558745,2027-01-30,NS,144,Jupiler Pro League,2026,SK Beveren,Kortrijk,,,19:45,https://media.api-sports.io/football/teams/738.png,https://media.api-sports.io/football/teams/734.png,Regular Season - 19
+1558744,2027-01-31,NS,144,Jupiler Pro League,2026,Antwerp,Club Brugge KV,,,12:30,https://media.api-sports.io/football/teams/740.png,https://media.api-sports.io/football/teams/569.png,Regular Season - 19
+1558750,2027-01-31,NS,144,Jupiler Pro League,2026,Zulte Waregem,Union St. Gilloise,,,15:00,https://media.api-sports.io/football/teams/600.png,https://media.api-sports.io/football/teams/1393.png,Regular Season - 19
+1558743,2027-01-31,NS,144,Jupiler Pro League,2026,Anderlecht,Gent,,,17:30,https://media.api-sports.io/football/teams/554.png,https://media.api-sports.io/football/teams/631.png,Regular Season - 19
+1558749,2027-01-31,NS,144,Jupiler Pro League,2026,St. Truiden,KV Mechelen,,,18:15,https://media.api-sports.io/football/teams/735.png,https://media.api-sports.io/football/teams/266.png,Regular Season - 19
+1558753,2027-02-05,NS,144,Jupiler Pro League,2026,Club Brugge KV,Standard Liege,,,19:45,https://media.api-sports.io/football/teams/569.png,https://media.api-sports.io/football/teams/733.png,Regular Season - 20
+1558752,2027-02-06,NS,144,Jupiler Pro League,2026,Charleroi,KVC Westerlo,,,15:00,https://media.api-sports.io/football/teams/736.png,https://media.api-sports.io/football/teams/261.png,Regular Season - 20
+1558756,2027-02-06,NS,144,Jupiler Pro League,2026,Kortrijk,RAAL La Louvière,,,17:15,https://media.api-sports.io/football/teams/734.png,https://media.api-sports.io/football/teams/5902.png,Regular Season - 20
+1558757,2027-02-06,NS,144,Jupiler Pro League,2026,KV Mechelen,Cercle Brugge,,,19:45,https://media.api-sports.io/football/teams/266.png,https://media.api-sports.io/football/teams/741.png,Regular Season - 20
+1558755,2027-02-06,NS,144,Jupiler Pro League,2026,Gent,SK Beveren,,,19:45,https://media.api-sports.io/football/teams/631.png,https://media.api-sports.io/football/teams/738.png,Regular Season - 20
+1558754,2027-02-07,NS,144,Jupiler Pro League,2026,Genk,Antwerp,,,12:30,https://media.api-sports.io/football/teams/742.png,https://media.api-sports.io/football/teams/740.png,Regular Season - 20
+1558759,2027-02-07,NS,144,Jupiler Pro League,2026,Union St. Gilloise,St. Truiden,,,15:00,https://media.api-sports.io/football/teams/1393.png,https://media.api-sports.io/football/teams/735.png,Regular Season - 20
+1558758,2027-02-07,NS,144,Jupiler Pro League,2026,OH Leuven,Anderlecht,,,17:30,https://media.api-sports.io/football/teams/260.png,https://media.api-sports.io/football/teams/554.png,Regular Season - 20
+1558760,2027-02-07,NS,144,Jupiler Pro League,2026,Zulte Waregem,Lommel United,,,18:15,https://media.api-sports.io/football/teams/600.png,https://media.api-sports.io/football/teams/259.png,Regular Season - 20
+1558735,2027-02-09,NS,144,Jupiler Pro League,2026,Club Brugge KV,RAAL La Louvière,,,19:30,https://media.api-sports.io/football/teams/569.png,https://media.api-sports.io/football/teams/5902.png,Regular Season - 18
+1558767,2027-02-12,NS,144,Jupiler Pro League,2026,Standard Liege,Zulte Waregem,,,19:45,https://media.api-sports.io/football/teams/733.png,https://media.api-sports.io/football/teams/600.png,Regular Season - 21
+1558769,2027-02-13,NS,144,Jupiler Pro League,2026,KVC Westerlo,Club Brugge KV,,,15:00,https://media.api-sports.io/football/teams/261.png,https://media.api-sports.io/football/teams/569.png,Regular Season - 21
+1558764,2027-02-13,NS,144,Jupiler Pro League,2026,Cercle Brugge,Charleroi,,,17:15,https://media.api-sports.io/football/teams/741.png,https://media.api-sports.io/football/teams/736.png,Regular Season - 21
+1558768,2027-02-13,NS,144,Jupiler Pro League,2026,St. Truiden,Gent,,,19:45,https://media.api-sports.io/football/teams/735.png,https://media.api-sports.io/football/teams/631.png,Regular Season - 21
+1558766,2027-02-13,NS,144,Jupiler Pro League,2026,RAAL La Louvière,OH Leuven,,,19:45,https://media.api-sports.io/football/teams/5902.png,https://media.api-sports.io/football/teams/260.png,Regular Season - 21
+1558765,2027-02-14,NS,144,Jupiler Pro League,2026,Lommel United,Union St. Gilloise,,,12:30,https://media.api-sports.io/football/teams/259.png,https://media.api-sports.io/football/teams/1393.png,Regular Season - 21
+1558763,2027-02-14,NS,144,Jupiler Pro League,2026,SK Beveren,Genk,,,15:00,https://media.api-sports.io/football/teams/738.png,https://media.api-sports.io/football/teams/742.png,Regular Season - 21
+1558761,2027-02-14,NS,144,Jupiler Pro League,2026,Anderlecht,KV Mechelen,,,17:30,https://media.api-sports.io/football/teams/554.png,https://media.api-sports.io/football/teams/266.png,Regular Season - 21
+1558762,2027-02-14,NS,144,Jupiler Pro League,2026,Antwerp,Kortrijk,,,18:15,https://media.api-sports.io/football/teams/740.png,https://media.api-sports.io/football/teams/734.png,Regular Season - 21
+1558775,2027-02-19,NS,144,Jupiler Pro League,2026,OH Leuven,Antwerp,,,19:45,https://media.api-sports.io/football/teams/260.png,https://media.api-sports.io/football/teams/740.png,Regular Season - 22
+1558774,2027-02-20,NS,144,Jupiler Pro League,2026,KV Mechelen,SK Beveren,,,15:00,https://media.api-sports.io/football/teams/266.png,https://media.api-sports.io/football/teams/738.png,Regular Season - 22
+1558771,2027-02-20,NS,144,Jupiler Pro League,2026,Club Brugge KV,Lommel United,,,17:15,https://media.api-sports.io/football/teams/569.png,https://media.api-sports.io/football/teams/259.png,Regular Season - 22
+1558773,2027-02-20,NS,144,Jupiler Pro League,2026,Kortrijk,Genk,,,19:45,https://media.api-sports.io/football/teams/734.png,https://media.api-sports.io/football/teams/742.png,Regular Season - 22
+1558770,2027-02-20,NS,144,Jupiler Pro League,2026,Charleroi,Standard Liege,,,19:45,https://media.api-sports.io/football/teams/736.png,https://media.api-sports.io/football/teams/733.png,Regular Season - 22
+1558776,2027-02-21,NS,144,Jupiler Pro League,2026,Union St. Gilloise,KVC Westerlo,,,12:30,https://media.api-sports.io/football/teams/1393.png,https://media.api-sports.io/football/teams/261.png,Regular Season - 22
+1558772,2027-02-21,NS,144,Jupiler Pro League,2026,Gent,RAAL La Louvière,,,15:00,https://media.api-sports.io/football/teams/631.png,https://media.api-sports.io/football/teams/5902.png,Regular Season - 22
+1558778,2027-02-21,NS,144,Jupiler Pro League,2026,Zulte Waregem,Anderlecht,,,17:30,https://media.api-sports.io/football/teams/600.png,https://media.api-sports.io/football/teams/554.png,Regular Season - 22
+1558777,2027-02-21,NS,144,Jupiler Pro League,2026,St. Truiden,Cercle Brugge,,,18:15,https://media.api-sports.io/football/teams/735.png,https://media.api-sports.io/football/teams/741.png,Regular Season - 22
+1558781,2027-02-26,NS,144,Jupiler Pro League,2026,SK Beveren,Charleroi,,,19:45,https://media.api-sports.io/football/teams/738.png,https://media.api-sports.io/football/teams/736.png,Regular Season - 23
+1558784,2027-02-27,NS,144,Jupiler Pro League,2026,Lommel United,Kortrijk,,,15:00,https://media.api-sports.io/football/teams/259.png,https://media.api-sports.io/football/teams/734.png,Regular Season - 23
+1558782,2027-02-27,NS,144,Jupiler Pro League,2026,Cercle Brugge,OH Leuven,,,17:15,https://media.api-sports.io/football/teams/741.png,https://media.api-sports.io/football/teams/260.png,Regular Season - 23
+1558787,2027-02-27,NS,144,Jupiler Pro League,2026,KVC Westerlo,KV Mechelen,,,19:45,https://media.api-sports.io/football/teams/261.png,https://media.api-sports.io/football/teams/266.png,Regular Season - 23
+1558780,2027-02-27,NS,144,Jupiler Pro League,2026,Antwerp,Zulte Waregem,,,19:45,https://media.api-sports.io/football/teams/740.png,https://media.api-sports.io/football/teams/600.png,Regular Season - 23
+1558783,2027-02-28,NS,144,Jupiler Pro League,2026,Genk,Union St. Gilloise,,,12:30,https://media.api-sports.io/football/teams/742.png,https://media.api-sports.io/football/teams/1393.png,Regular Season - 23
+1558786,2027-02-28,NS,144,Jupiler Pro League,2026,Standard Liege,Gent,,,15:00,https://media.api-sports.io/football/teams/733.png,https://media.api-sports.io/football/teams/631.png,Regular Season - 23
+1558779,2027-02-28,NS,144,Jupiler Pro League,2026,Anderlecht,Club Brugge KV,,,17:30,https://media.api-sports.io/football/teams/554.png,https://media.api-sports.io/football/teams/569.png,Regular Season - 23
+1558785,2027-02-28,NS,144,Jupiler Pro League,2026,RAAL La Louvière,St. Truiden,,,18:15,https://media.api-sports.io/football/teams/5902.png,https://media.api-sports.io/football/teams/735.png,Regular Season - 23
+1558794,2027-03-05,NS,144,Jupiler Pro League,2026,St. Truiden,Antwerp,,,19:45,https://media.api-sports.io/football/teams/735.png,https://media.api-sports.io/football/teams/740.png,Regular Season - 24
+1558788,2027-03-06,NS,144,Jupiler Pro League,2026,Club Brugge KV,SK Beveren,,,15:00,https://media.api-sports.io/football/teams/569.png,https://media.api-sports.io/football/teams/738.png,Regular Season - 24
+1558790,2027-03-06,NS,144,Jupiler Pro League,2026,KV Mechelen,Kortrijk,,,17:15,https://media.api-sports.io/football/teams/266.png,https://media.api-sports.io/football/teams/734.png,Regular Season - 24
+1558796,2027-03-06,NS,144,Jupiler Pro League,2026,KVC Westerlo,Anderlecht,,,19:45,https://media.api-sports.io/football/teams/261.png,https://media.api-sports.io/football/teams/554.png,Regular Season - 24
+1558792,2027-03-06,NS,144,Jupiler Pro League,2026,RAAL La Louvière,Lommel United,,,19:45,https://media.api-sports.io/football/teams/5902.png,https://media.api-sports.io/football/teams/259.png,Regular Season - 24
+1558789,2027-03-07,NS,144,Jupiler Pro League,2026,Gent,Charleroi,,,12:30,https://media.api-sports.io/football/teams/631.png,https://media.api-sports.io/football/teams/736.png,Regular Season - 24
+1558791,2027-03-07,NS,144,Jupiler Pro League,2026,OH Leuven,Genk,,,15:00,https://media.api-sports.io/football/teams/260.png,https://media.api-sports.io/football/teams/742.png,Regular Season - 24
+1558793,2027-03-07,NS,144,Jupiler Pro League,2026,Union St. Gilloise,Standard Liege,,,17:30,https://media.api-sports.io/football/teams/1393.png,https://media.api-sports.io/football/teams/733.png,Regular Season - 24
+1558795,2027-03-07,NS,144,Jupiler Pro League,2026,Zulte Waregem,Cercle Brugge,,,18:15,https://media.api-sports.io/football/teams/600.png,https://media.api-sports.io/football/teams/741.png,Regular Season - 24
+1558805,2027-03-12,NS,144,Jupiler Pro League,2026,Standard Liege,KV Mechelen,,,19:45,https://media.api-sports.io/football/teams/733.png,https://media.api-sports.io/football/teams/266.png,Regular Season - 25
+1558804,2027-03-13,NS,144,Jupiler Pro League,2026,Kortrijk,OH Leuven,,,15:00,https://media.api-sports.io/football/teams/734.png,https://media.api-sports.io/football/teams/260.png,Regular Season - 25
+1558801,2027-03-13,NS,144,Jupiler Pro League,2026,Charleroi,Club Brugge KV,,,17:15,https://media.api-sports.io/football/teams/736.png,https://media.api-sports.io/football/teams/569.png,Regular Season - 25
+1558799,2027-03-13,NS,144,Jupiler Pro League,2026,SK Beveren,KVC Westerlo,,,19:45,https://media.api-sports.io/football/teams/738.png,https://media.api-sports.io/football/teams/261.png,Regular Season - 25
+1558798,2027-03-13,NS,144,Jupiler Pro League,2026,Antwerp,RAAL La Louvière,,,19:45,https://media.api-sports.io/football/teams/740.png,https://media.api-sports.io/football/teams/5902.png,Regular Season - 25
+1558802,2027-03-14,NS,144,Jupiler Pro League,2026,Genk,St. Truiden,,,12:30,https://media.api-sports.io/football/teams/742.png,https://media.api-sports.io/football/teams/735.png,Regular Season - 25
+1558800,2027-03-14,NS,144,Jupiler Pro League,2026,Cercle Brugge,Union St. Gilloise,,,15:00,https://media.api-sports.io/football/teams/741.png,https://media.api-sports.io/football/teams/1393.png,Regular Season - 25
+1558797,2027-03-14,NS,144,Jupiler Pro League,2026,Anderlecht,Lommel United,,,17:30,https://media.api-sports.io/football/teams/554.png,https://media.api-sports.io/football/teams/259.png,Regular Season - 25
+1558803,2027-03-14,NS,144,Jupiler Pro League,2026,Gent,Zulte Waregem,,,18:15,https://media.api-sports.io/football/teams/631.png,https://media.api-sports.io/football/teams/600.png,Regular Season - 25
+1558814,2027-03-19,NS,144,Jupiler Pro League,2026,KVC Westerlo,Cercle Brugge,,,19:45,https://media.api-sports.io/football/teams/261.png,https://media.api-sports.io/football/teams/741.png,Regular Season - 26
+1558808,2027-03-20,NS,144,Jupiler Pro League,2026,KV Mechelen,Charleroi,,,15:00,https://media.api-sports.io/football/teams/266.png,https://media.api-sports.io/football/teams/736.png,Regular Season - 26
+1558813,2027-03-20,NS,144,Jupiler Pro League,2026,Zulte Waregem,Kortrijk,,,17:15,https://media.api-sports.io/football/teams/600.png,https://media.api-sports.io/football/teams/734.png,Regular Season - 26
+1558810,2027-03-20,NS,144,Jupiler Pro League,2026,Lommel United,Antwerp,,,19:45,https://media.api-sports.io/football/teams/259.png,https://media.api-sports.io/football/teams/740.png,Regular Season - 26
+1558811,2027-03-20,NS,144,Jupiler Pro League,2026,RAAL La Louvière,Genk,,,19:45,https://media.api-sports.io/football/teams/5902.png,https://media.api-sports.io/football/teams/742.png,Regular Season - 26
+1558807,2027-03-21,NS,144,Jupiler Pro League,2026,Club Brugge KV,Gent,,,12:30,https://media.api-sports.io/football/teams/569.png,https://media.api-sports.io/football/teams/631.png,Regular Season - 26
+1558809,2027-03-21,NS,144,Jupiler Pro League,2026,OH Leuven,Union St. Gilloise,,,15:00,https://media.api-sports.io/football/teams/260.png,https://media.api-sports.io/football/teams/1393.png,Regular Season - 26
+1558806,2027-03-21,NS,144,Jupiler Pro League,2026,Anderlecht,Standard Liege,,,17:30,https://media.api-sports.io/football/teams/554.png,https://media.api-sports.io/football/teams/733.png,Regular Season - 26
+1558812,2027-03-21,NS,144,Jupiler Pro League,2026,St. Truiden,SK Beveren,,,18:15,https://media.api-sports.io/football/teams/735.png,https://media.api-sports.io/football/teams/738.png,Regular Season - 26
 1558821,2027-04-03,NS,144,Jupiler Pro League,2026,OH Leuven,Zulte Waregem,,,15:00,https://media.api-sports.io/football/teams/260.png,https://media.api-sports.io/football/teams/600.png,Regular Season - 27
 1558819,2027-04-03,NS,144,Jupiler Pro League,2026,Gent,KVC Westerlo,,,15:00,https://media.api-sports.io/football/teams/631.png,https://media.api-sports.io/football/teams/261.png,Regular Season - 27
 1558823,2027-04-03,NS,144,Jupiler Pro League,2026,Standard Liege,St. Truiden,,,15:00,https://media.api-sports.io/football/teams/733.png,https://media.api-sports.io/football/teams/735.png,Regular Season - 27
@@ -59606,12 +59606,12 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1556744,2026-12-26,FT,179,Premiership,2026,Falkirk,Dundee Utd,0.0,1.0,15:00,https://media.api-sports.io/football/teams/1389.png,https://media.api-sports.io/football/teams/1386.png,Regular Season - 20
 1556746,2026-12-26,FT,179,Premiership,2026,Kilmarnock,Rangers,1.0,4.0,17:45,https://media.api-sports.io/football/teams/250.png,https://media.api-sports.io/football/teams/257.png,Regular Season - 20
 1556745,2026-12-27,FT,179,Premiership,2026,Heart Of Midlothian,Hibernian,1.0,0.0,12:00,https://media.api-sports.io/football/teams/254.png,https://media.api-sports.io/football/teams/249.png,Regular Season - 20
-1556750,2026-12-30,NS,179,Premiership,2026,Hibernian,ST Mirren,,,19:45,https://media.api-sports.io/football/teams/249.png,https://media.api-sports.io/football/teams/251.png,Regular Season - 21
-1556751,2026-12-30,NS,179,Premiership,2026,Kilmarnock,Falkirk,,,19:45,https://media.api-sports.io/football/teams/250.png,https://media.api-sports.io/football/teams/1389.png,Regular Season - 21
-1556748,2026-12-30,NS,179,Premiership,2026,Aberdeen,Motherwell,,,19:45,https://media.api-sports.io/football/teams/252.png,https://media.api-sports.io/football/teams/256.png,Regular Season - 21
-1556752,2026-12-30,NS,179,Premiership,2026,Rangers,Dundee,,,19:45,https://media.api-sports.io/football/teams/257.png,https://media.api-sports.io/football/teams/253.png,Regular Season - 21
-1556753,2026-12-30,NS,179,Premiership,2026,ST Johnstone,Heart Of Midlothian,,,19:45,https://media.api-sports.io/football/teams/258.png,https://media.api-sports.io/football/teams/254.png,Regular Season - 21
-1556749,2026-12-30,NS,179,Premiership,2026,Dundee Utd,Celtic,,,19:45,https://media.api-sports.io/football/teams/1386.png,https://media.api-sports.io/football/teams/247.png,Regular Season - 21
+1556750,2026-12-30,FT,179,Premiership,2026,Hibernian,ST Mirren,1.0,0.0,19:45,https://media.api-sports.io/football/teams/249.png,https://media.api-sports.io/football/teams/251.png,Regular Season - 21
+1556751,2026-12-30,FT,179,Premiership,2026,Kilmarnock,Falkirk,2.0,1.0,19:45,https://media.api-sports.io/football/teams/250.png,https://media.api-sports.io/football/teams/1389.png,Regular Season - 21
+1556748,2026-12-30,FT,179,Premiership,2026,Aberdeen,Motherwell,1.0,1.0,19:45,https://media.api-sports.io/football/teams/252.png,https://media.api-sports.io/football/teams/256.png,Regular Season - 21
+1556752,2026-12-30,FT,179,Premiership,2026,Rangers,Dundee,3.0,0.0,19:45,https://media.api-sports.io/football/teams/257.png,https://media.api-sports.io/football/teams/253.png,Regular Season - 21
+1556753,2026-12-30,FT,179,Premiership,2026,ST Johnstone,Heart Of Midlothian,0.0,0.0,19:45,https://media.api-sports.io/football/teams/258.png,https://media.api-sports.io/football/teams/254.png,Regular Season - 21
+1556749,2026-12-30,FT,179,Premiership,2026,Dundee Utd,Celtic,1.0,2.0,19:45,https://media.api-sports.io/football/teams/1386.png,https://media.api-sports.io/football/teams/247.png,Regular Season - 21
 1556754,2027-01-02,NS,179,Premiership,2026,Dundee,Dundee Utd,,,12:30,https://media.api-sports.io/football/teams/253.png,https://media.api-sports.io/football/teams/1386.png,Regular Season - 22
 1556756,2027-01-02,NS,179,Premiership,2026,Heart Of Midlothian,Kilmarnock,,,15:00,https://media.api-sports.io/football/teams/254.png,https://media.api-sports.io/football/teams/250.png,Regular Season - 22
 1556757,2027-01-02,NS,179,Premiership,2026,Motherwell,ST Johnstone,,,15:00,https://media.api-sports.io/football/teams/256.png,https://media.api-sports.io/football/teams/258.png,Regular Season - 22
@@ -59783,42 +59783,42 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1561987,2026-12-13,FT,218,Bundesliga,2026,Red Bull Salzburg,Wolfsberger AC,2.0,2.0,13:30,https://media.api-sports.io/football/teams/571.png,https://media.api-sports.io/football/teams/1025.png,Regular Season - 16
 1561985,2026-12-13,FT,218,Bundesliga,2026,Grazer AK,Sturm Graz,1.0,3.0,13:30,https://media.api-sports.io/football/teams/4256.png,https://media.api-sports.io/football/teams/637.png,Regular Season - 16
 1561986,2026-12-13,FT,218,Bundesliga,2026,Lask Linz,Austria Vienna,4.0,1.0,16:00,https://media.api-sports.io/football/teams/1026.png,https://media.api-sports.io/football/teams/601.png,Regular Season - 16
-1561991,2027-01-23,NS,218,Bundesliga,2026,Austria Vienna,Grazer AK,,,16:00,https://media.api-sports.io/football/teams/601.png,https://media.api-sports.io/football/teams/4256.png,Regular Season - 17
-1561994,2027-01-23,NS,218,Bundesliga,2026,Sturm Graz,Wolfsberger AC,,,16:00,https://media.api-sports.io/football/teams/637.png,https://media.api-sports.io/football/teams/1025.png,Regular Season - 17
+1561991,2027-01-22,NS,218,Bundesliga,2026,Austria Vienna,Grazer AK,,,18:30,https://media.api-sports.io/football/teams/601.png,https://media.api-sports.io/football/teams/4256.png,Regular Season - 17
 1561993,2027-01-23,NS,218,Bundesliga,2026,Ried,SCR Altach,,,16:00,https://media.api-sports.io/football/teams/1028.png,https://media.api-sports.io/football/teams/618.png,Regular Season - 17
-1561992,2027-01-23,NS,218,Bundesliga,2026,TSV Hartberg,Rapid Vienna,,,16:00,https://media.api-sports.io/football/teams/1072.png,https://media.api-sports.io/football/teams/781.png,Regular Season - 17
-1561995,2027-01-23,NS,218,Bundesliga,2026,WSG Wattens,Lask Linz,,,16:00,https://media.api-sports.io/football/teams/1398.png,https://media.api-sports.io/football/teams/1026.png,Regular Season - 17
-1561990,2027-01-23,NS,218,Bundesliga,2026,Austria Lustenau,Red Bull Salzburg,,,16:00,https://media.api-sports.io/football/teams/1399.png,https://media.api-sports.io/football/teams/571.png,Regular Season - 17
-1561999,2027-01-30,NS,218,Bundesliga,2026,Red Bull Salzburg,Ried,,,16:00,https://media.api-sports.io/football/teams/571.png,https://media.api-sports.io/football/teams/1028.png,Regular Season - 18
+1561995,2027-01-23,NS,218,Bundesliga,2026,WSG Wattens,Lask Linz,,,18:30,https://media.api-sports.io/football/teams/1398.png,https://media.api-sports.io/football/teams/1026.png,Regular Season - 17
+1561994,2027-01-24,NS,218,Bundesliga,2026,Sturm Graz,Wolfsberger AC,,,13:30,https://media.api-sports.io/football/teams/637.png,https://media.api-sports.io/football/teams/1025.png,Regular Season - 17
+1561990,2027-01-24,NS,218,Bundesliga,2026,Austria Lustenau,Red Bull Salzburg,,,13:30,https://media.api-sports.io/football/teams/1399.png,https://media.api-sports.io/football/teams/571.png,Regular Season - 17
+1561992,2027-01-24,NS,218,Bundesliga,2026,TSV Hartberg,Rapid Vienna,,,16:00,https://media.api-sports.io/football/teams/1072.png,https://media.api-sports.io/football/teams/781.png,Regular Season - 17
+1562001,2027-01-29,NS,218,Bundesliga,2026,Wolfsberger AC,TSV Hartberg,,,18:30,https://media.api-sports.io/football/teams/1025.png,https://media.api-sports.io/football/teams/1072.png,Regular Season - 18
 1561996,2027-01-30,NS,218,Bundesliga,2026,SCR Altach,Austria Lustenau,,,16:00,https://media.api-sports.io/football/teams/618.png,https://media.api-sports.io/football/teams/1399.png,Regular Season - 18
-1562000,2027-01-30,NS,218,Bundesliga,2026,Rapid Vienna,Austria Vienna,,,16:00,https://media.api-sports.io/football/teams/781.png,https://media.api-sports.io/football/teams/601.png,Regular Season - 18
-1562001,2027-01-30,NS,218,Bundesliga,2026,Wolfsberger AC,TSV Hartberg,,,16:00,https://media.api-sports.io/football/teams/1025.png,https://media.api-sports.io/football/teams/1072.png,Regular Season - 18
-1561998,2027-01-30,NS,218,Bundesliga,2026,Lask Linz,Sturm Graz,,,16:00,https://media.api-sports.io/football/teams/1026.png,https://media.api-sports.io/football/teams/637.png,Regular Season - 18
-1561997,2027-01-30,NS,218,Bundesliga,2026,Grazer AK,WSG Wattens,,,16:00,https://media.api-sports.io/football/teams/4256.png,https://media.api-sports.io/football/teams/1398.png,Regular Season - 18
-1562003,2027-02-06,NS,218,Bundesliga,2026,Austria Vienna,SCR Altach,,,16:00,https://media.api-sports.io/football/teams/601.png,https://media.api-sports.io/football/teams/618.png,Regular Season - 19
-1562006,2027-02-06,NS,218,Bundesliga,2026,Lask Linz,Wolfsberger AC,,,16:00,https://media.api-sports.io/football/teams/1026.png,https://media.api-sports.io/football/teams/1025.png,Regular Season - 19
-1562005,2027-02-06,NS,218,Bundesliga,2026,TSV Hartberg,Red Bull Salzburg,,,16:00,https://media.api-sports.io/football/teams/1072.png,https://media.api-sports.io/football/teams/571.png,Regular Season - 19
+1561997,2027-01-30,NS,218,Bundesliga,2026,Grazer AK,WSG Wattens,,,18:30,https://media.api-sports.io/football/teams/4256.png,https://media.api-sports.io/football/teams/1398.png,Regular Season - 18
+1561999,2027-01-31,NS,218,Bundesliga,2026,Red Bull Salzburg,Ried,,,13:30,https://media.api-sports.io/football/teams/571.png,https://media.api-sports.io/football/teams/1028.png,Regular Season - 18
+1561998,2027-01-31,NS,218,Bundesliga,2026,Lask Linz,Sturm Graz,,,13:30,https://media.api-sports.io/football/teams/1026.png,https://media.api-sports.io/football/teams/637.png,Regular Season - 18
+1562000,2027-01-31,NS,218,Bundesliga,2026,Rapid Vienna,Austria Vienna,,,16:00,https://media.api-sports.io/football/teams/781.png,https://media.api-sports.io/football/teams/601.png,Regular Season - 18
+1562003,2027-02-05,NS,218,Bundesliga,2026,Austria Vienna,SCR Altach,,,18:30,https://media.api-sports.io/football/teams/601.png,https://media.api-sports.io/football/teams/618.png,Regular Season - 19
 1562007,2027-02-06,NS,218,Bundesliga,2026,WSG Wattens,Rapid Vienna,,,16:00,https://media.api-sports.io/football/teams/1398.png,https://media.api-sports.io/football/teams/781.png,Regular Season - 19
-1562002,2027-02-06,NS,218,Bundesliga,2026,Austria Lustenau,Sturm Graz,,,16:00,https://media.api-sports.io/football/teams/1399.png,https://media.api-sports.io/football/teams/637.png,Regular Season - 19
-1562004,2027-02-06,NS,218,Bundesliga,2026,Grazer AK,Ried,,,16:00,https://media.api-sports.io/football/teams/4256.png,https://media.api-sports.io/football/teams/1028.png,Regular Season - 19
-1562011,2027-02-13,NS,218,Bundesliga,2026,Red Bull Salzburg,WSG Wattens,,,16:00,https://media.api-sports.io/football/teams/571.png,https://media.api-sports.io/football/teams/1398.png,Regular Season - 20
+1562002,2027-02-06,NS,218,Bundesliga,2026,Austria Lustenau,Sturm Graz,,,18:30,https://media.api-sports.io/football/teams/1399.png,https://media.api-sports.io/football/teams/637.png,Regular Season - 19
+1562005,2027-02-07,NS,218,Bundesliga,2026,TSV Hartberg,Red Bull Salzburg,,,13:30,https://media.api-sports.io/football/teams/1072.png,https://media.api-sports.io/football/teams/571.png,Regular Season - 19
+1562004,2027-02-07,NS,218,Bundesliga,2026,Grazer AK,Ried,,,13:30,https://media.api-sports.io/football/teams/4256.png,https://media.api-sports.io/football/teams/1028.png,Regular Season - 19
+1562006,2027-02-07,NS,218,Bundesliga,2026,Lask Linz,Wolfsberger AC,,,16:00,https://media.api-sports.io/football/teams/1026.png,https://media.api-sports.io/football/teams/1025.png,Regular Season - 19
+1562013,2027-02-12,NS,218,Bundesliga,2026,Wolfsberger AC,Grazer AK,,,18:30,https://media.api-sports.io/football/teams/1025.png,https://media.api-sports.io/football/teams/4256.png,Regular Season - 20
 1562009,2027-02-13,NS,218,Bundesliga,2026,Austria Vienna,TSV Hartberg,,,16:00,https://media.api-sports.io/football/teams/601.png,https://media.api-sports.io/football/teams/1072.png,Regular Season - 20
 1562008,2027-02-13,NS,218,Bundesliga,2026,SCR Altach,Lask Linz,,,16:00,https://media.api-sports.io/football/teams/618.png,https://media.api-sports.io/football/teams/1026.png,Regular Season - 20
-1562012,2027-02-13,NS,218,Bundesliga,2026,Sturm Graz,Rapid Vienna,,,16:00,https://media.api-sports.io/football/teams/637.png,https://media.api-sports.io/football/teams/781.png,Regular Season - 20
-1562013,2027-02-13,NS,218,Bundesliga,2026,Wolfsberger AC,Grazer AK,,,16:00,https://media.api-sports.io/football/teams/1025.png,https://media.api-sports.io/football/teams/4256.png,Regular Season - 20
-1562010,2027-02-13,NS,218,Bundesliga,2026,Ried,Austria Lustenau,,,16:00,https://media.api-sports.io/football/teams/1028.png,https://media.api-sports.io/football/teams/1399.png,Regular Season - 20
-1562018,2027-02-20,NS,218,Bundesliga,2026,Rapid Vienna,Red Bull Salzburg,,,16:00,https://media.api-sports.io/football/teams/781.png,https://media.api-sports.io/football/teams/571.png,Regular Season - 21
-1562019,2027-02-20,NS,218,Bundesliga,2026,Wolfsberger AC,SCR Altach,,,16:00,https://media.api-sports.io/football/teams/1025.png,https://media.api-sports.io/football/teams/618.png,Regular Season - 21
-1562017,2027-02-20,NS,218,Bundesliga,2026,Ried,Sturm Graz,,,16:00,https://media.api-sports.io/football/teams/1028.png,https://media.api-sports.io/football/teams/637.png,Regular Season - 21
-1562016,2027-02-20,NS,218,Bundesliga,2026,TSV Hartberg,WSG Wattens,,,16:00,https://media.api-sports.io/football/teams/1072.png,https://media.api-sports.io/football/teams/1398.png,Regular Season - 21
-1562014,2027-02-20,NS,218,Bundesliga,2026,Austria Lustenau,Austria Vienna,,,16:00,https://media.api-sports.io/football/teams/1399.png,https://media.api-sports.io/football/teams/601.png,Regular Season - 21
-1562015,2027-02-20,NS,218,Bundesliga,2026,Grazer AK,Lask Linz,,,16:00,https://media.api-sports.io/football/teams/4256.png,https://media.api-sports.io/football/teams/1026.png,Regular Season - 21
-1562023,2027-02-27,NS,218,Bundesliga,2026,Red Bull Salzburg,Grazer AK,,,16:00,https://media.api-sports.io/football/teams/571.png,https://media.api-sports.io/football/teams/4256.png,Regular Season - 22
-1562021,2027-02-27,NS,218,Bundesliga,2026,Austria Vienna,Ried,,,16:00,https://media.api-sports.io/football/teams/601.png,https://media.api-sports.io/football/teams/1028.png,Regular Season - 22
-1562020,2027-02-27,NS,218,Bundesliga,2026,SCR Altach,Rapid Vienna,,,16:00,https://media.api-sports.io/football/teams/618.png,https://media.api-sports.io/football/teams/781.png,Regular Season - 22
-1562024,2027-02-27,NS,218,Bundesliga,2026,Sturm Graz,TSV Hartberg,,,16:00,https://media.api-sports.io/football/teams/637.png,https://media.api-sports.io/football/teams/1072.png,Regular Season - 22
-1562022,2027-02-27,NS,218,Bundesliga,2026,Lask Linz,Austria Lustenau,,,16:00,https://media.api-sports.io/football/teams/1026.png,https://media.api-sports.io/football/teams/1399.png,Regular Season - 22
-1562025,2027-02-27,NS,218,Bundesliga,2026,WSG Wattens,Wolfsberger AC,,,16:00,https://media.api-sports.io/football/teams/1398.png,https://media.api-sports.io/football/teams/1025.png,Regular Season - 22
+1562011,2027-02-13,NS,218,Bundesliga,2026,Red Bull Salzburg,WSG Wattens,,,18:30,https://media.api-sports.io/football/teams/571.png,https://media.api-sports.io/football/teams/1398.png,Regular Season - 20
+1562010,2027-02-14,NS,218,Bundesliga,2026,Ried,Austria Lustenau,,,13:30,https://media.api-sports.io/football/teams/1028.png,https://media.api-sports.io/football/teams/1399.png,Regular Season - 20
+1562012,2027-02-14,NS,218,Bundesliga,2026,Sturm Graz,Rapid Vienna,,,16:00,https://media.api-sports.io/football/teams/637.png,https://media.api-sports.io/football/teams/781.png,Regular Season - 20
+1562018,2027-02-21,NS,218,Bundesliga,2026,Rapid Vienna,Red Bull Salzburg,,,16:00,https://media.api-sports.io/football/teams/781.png,https://media.api-sports.io/football/teams/571.png,Regular Season - 21
+1562019,2027-02-21,NS,218,Bundesliga,2026,Wolfsberger AC,SCR Altach,,,16:00,https://media.api-sports.io/football/teams/1025.png,https://media.api-sports.io/football/teams/618.png,Regular Season - 21
+1562017,2027-02-21,NS,218,Bundesliga,2026,Ried,Sturm Graz,,,16:00,https://media.api-sports.io/football/teams/1028.png,https://media.api-sports.io/football/teams/637.png,Regular Season - 21
+1562016,2027-02-21,NS,218,Bundesliga,2026,TSV Hartberg,WSG Wattens,,,16:00,https://media.api-sports.io/football/teams/1072.png,https://media.api-sports.io/football/teams/1398.png,Regular Season - 21
+1562014,2027-02-21,NS,218,Bundesliga,2026,Austria Lustenau,Austria Vienna,,,16:00,https://media.api-sports.io/football/teams/1399.png,https://media.api-sports.io/football/teams/601.png,Regular Season - 21
+1562015,2027-02-21,NS,218,Bundesliga,2026,Grazer AK,Lask Linz,,,16:00,https://media.api-sports.io/football/teams/4256.png,https://media.api-sports.io/football/teams/1026.png,Regular Season - 21
+1562023,2027-02-28,NS,218,Bundesliga,2026,Red Bull Salzburg,Grazer AK,,,16:00,https://media.api-sports.io/football/teams/571.png,https://media.api-sports.io/football/teams/4256.png,Regular Season - 22
+1562021,2027-02-28,NS,218,Bundesliga,2026,Austria Vienna,Ried,,,16:00,https://media.api-sports.io/football/teams/601.png,https://media.api-sports.io/football/teams/1028.png,Regular Season - 22
+1562020,2027-02-28,NS,218,Bundesliga,2026,SCR Altach,Rapid Vienna,,,16:00,https://media.api-sports.io/football/teams/618.png,https://media.api-sports.io/football/teams/781.png,Regular Season - 22
+1562024,2027-02-28,NS,218,Bundesliga,2026,Sturm Graz,TSV Hartberg,,,16:00,https://media.api-sports.io/football/teams/637.png,https://media.api-sports.io/football/teams/1072.png,Regular Season - 22
+1562022,2027-02-28,NS,218,Bundesliga,2026,Lask Linz,Austria Lustenau,,,16:00,https://media.api-sports.io/football/teams/1026.png,https://media.api-sports.io/football/teams/1399.png,Regular Season - 22
+1562025,2027-02-28,NS,218,Bundesliga,2026,WSG Wattens,Wolfsberger AC,,,16:00,https://media.api-sports.io/football/teams/1398.png,https://media.api-sports.io/football/teams/1025.png,Regular Season - 22
 1555449,2026-12-19,ABD,207,Super League,2026,FC Basel 1893,FC Zurich,1.0,0.0,19:30,https://media.api-sports.io/football/teams/551.png,https://media.api-sports.io/football/teams/783.png,Regular Season - 18
 1555347,2026-07-25,FT,207,Super League,2026,Lausanne,Grasshoppers,1.0,1.0,16:00,https://media.api-sports.io/football/teams/1014.png,https://media.api-sports.io/football/teams/1013.png,Regular Season - 1
 1555348,2026-07-25,FT,207,Super League,2026,Servette FC,FC Basel 1893,0.0,1.0,16:00,https://media.api-sports.io/football/teams/2184.png,https://media.api-sports.io/football/teams/551.png,Regular Season - 1
@@ -60119,36 +60119,36 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1549071,2026-12-06,FT,119,Superliga,2026,Brondby,Odense,2.0,2.0,15:00,https://media.api-sports.io/football/teams/407.png,https://media.api-sports.io/football/teams/405.png,Regular Season - 17
 1549072,2026-12-06,FT,119,Superliga,2026,AC Horsens,FC Copenhagen,2.0,2.0,17:00,https://media.api-sports.io/football/teams/404.png,https://media.api-sports.io/football/teams/400.png,Regular Season - 17
 1549075,2026-12-07,FT,119,Superliga,2026,Viborg,Sonderjyske,2.0,0.0,18:00,https://media.api-sports.io/football/teams/2070.png,https://media.api-sports.io/football/teams/396.png,Regular Season - 17
-1549081,2027-02-21,NS,119,Superliga,2026,Sonderjyske,Aarhus,,,17:00,https://media.api-sports.io/football/teams/396.png,https://media.api-sports.io/football/teams/406.png,Regular Season - 18
-1549078,2027-02-21,NS,119,Superliga,2026,FC Midtjylland,Odense,,,17:00,https://media.api-sports.io/football/teams/397.png,https://media.api-sports.io/football/teams/405.png,Regular Season - 18
-1549079,2027-02-21,NS,119,Superliga,2026,FC Nordsjaelland,AC Horsens,,,17:00,https://media.api-sports.io/football/teams/398.png,https://media.api-sports.io/football/teams/404.png,Regular Season - 18
+1549080,2027-02-19,NS,119,Superliga,2026,Silkeborg,Randers FC,,,18:00,https://media.api-sports.io/football/teams/2073.png,https://media.api-sports.io/football/teams/401.png,Regular Season - 18
+1549081,2027-02-21,NS,119,Superliga,2026,Sonderjyske,Aarhus,,,13:00,https://media.api-sports.io/football/teams/396.png,https://media.api-sports.io/football/teams/406.png,Regular Season - 18
+1549079,2027-02-21,NS,119,Superliga,2026,FC Nordsjaelland,AC Horsens,,,13:00,https://media.api-sports.io/football/teams/398.png,https://media.api-sports.io/football/teams/404.png,Regular Season - 18
+1549078,2027-02-21,NS,119,Superliga,2026,FC Midtjylland,Odense,,,15:00,https://media.api-sports.io/football/teams/397.png,https://media.api-sports.io/football/teams/405.png,Regular Season - 18
 1549076,2027-02-21,NS,119,Superliga,2026,FC Copenhagen,Viborg,,,17:00,https://media.api-sports.io/football/teams/400.png,https://media.api-sports.io/football/teams/2070.png,Regular Season - 18
-1549077,2027-02-21,NS,119,Superliga,2026,Lyngby,Brondby,,,17:00,https://media.api-sports.io/football/teams/625.png,https://media.api-sports.io/football/teams/407.png,Regular Season - 18
-1549080,2027-02-21,NS,119,Superliga,2026,Silkeborg,Randers FC,,,17:00,https://media.api-sports.io/football/teams/2073.png,https://media.api-sports.io/football/teams/401.png,Regular Season - 18
-1549086,2027-02-28,NS,119,Superliga,2026,Randers FC,Sonderjyske,,,17:00,https://media.api-sports.io/football/teams/401.png,https://media.api-sports.io/football/teams/396.png,Regular Season - 19
-1549084,2027-02-28,NS,119,Superliga,2026,AC Horsens,FC Midtjylland,,,17:00,https://media.api-sports.io/football/teams/404.png,https://media.api-sports.io/football/teams/397.png,Regular Season - 19
-1549085,2027-02-28,NS,119,Superliga,2026,Odense,Lyngby,,,17:00,https://media.api-sports.io/football/teams/405.png,https://media.api-sports.io/football/teams/625.png,Regular Season - 19
+1549077,2027-02-22,NS,119,Superliga,2026,Lyngby,Brondby,,,18:00,https://media.api-sports.io/football/teams/625.png,https://media.api-sports.io/football/teams/407.png,Regular Season - 18
+1549085,2027-02-26,NS,119,Superliga,2026,Odense,Lyngby,,,18:00,https://media.api-sports.io/football/teams/405.png,https://media.api-sports.io/football/teams/625.png,Regular Season - 19
+1549086,2027-02-28,NS,119,Superliga,2026,Randers FC,Sonderjyske,,,13:00,https://media.api-sports.io/football/teams/401.png,https://media.api-sports.io/football/teams/396.png,Regular Season - 19
+1549084,2027-02-28,NS,119,Superliga,2026,AC Horsens,FC Midtjylland,,,13:00,https://media.api-sports.io/football/teams/404.png,https://media.api-sports.io/football/teams/397.png,Regular Season - 19
+1549083,2027-02-28,NS,119,Superliga,2026,Brondby,FC Nordsjaelland,,,15:00,https://media.api-sports.io/football/teams/407.png,https://media.api-sports.io/football/teams/398.png,Regular Season - 19
 1549082,2027-02-28,NS,119,Superliga,2026,Aarhus,FC Copenhagen,,,17:00,https://media.api-sports.io/football/teams/406.png,https://media.api-sports.io/football/teams/400.png,Regular Season - 19
-1549083,2027-02-28,NS,119,Superliga,2026,Brondby,FC Nordsjaelland,,,17:00,https://media.api-sports.io/football/teams/407.png,https://media.api-sports.io/football/teams/398.png,Regular Season - 19
-1549087,2027-02-28,NS,119,Superliga,2026,Viborg,Silkeborg,,,17:00,https://media.api-sports.io/football/teams/2070.png,https://media.api-sports.io/football/teams/2073.png,Regular Season - 19
-1549090,2027-03-07,NS,119,Superliga,2026,FC Midtjylland,Viborg,,,17:00,https://media.api-sports.io/football/teams/397.png,https://media.api-sports.io/football/teams/2070.png,Regular Season - 20
-1549091,2027-03-07,NS,119,Superliga,2026,FC Nordsjaelland,Sonderjyske,,,17:00,https://media.api-sports.io/football/teams/398.png,https://media.api-sports.io/football/teams/396.png,Regular Season - 20
-1549088,2027-03-07,NS,119,Superliga,2026,FC Copenhagen,Randers FC,,,17:00,https://media.api-sports.io/football/teams/400.png,https://media.api-sports.io/football/teams/401.png,Regular Season - 20
-1549092,2027-03-07,NS,119,Superliga,2026,Odense,Aarhus,,,17:00,https://media.api-sports.io/football/teams/405.png,https://media.api-sports.io/football/teams/406.png,Regular Season - 20
-1549089,2027-03-07,NS,119,Superliga,2026,Lyngby,AC Horsens,,,17:00,https://media.api-sports.io/football/teams/625.png,https://media.api-sports.io/football/teams/404.png,Regular Season - 20
+1549087,2027-03-01,NS,119,Superliga,2026,Viborg,Silkeborg,,,18:00,https://media.api-sports.io/football/teams/2070.png,https://media.api-sports.io/football/teams/2073.png,Regular Season - 19
+1549089,2027-03-07,NS,119,Superliga,2026,Lyngby,AC Horsens,,,11:00,https://media.api-sports.io/football/teams/625.png,https://media.api-sports.io/football/teams/404.png,Regular Season - 20
+1549090,2027-03-07,NS,119,Superliga,2026,FC Midtjylland,Viborg,,,13:00,https://media.api-sports.io/football/teams/397.png,https://media.api-sports.io/football/teams/2070.png,Regular Season - 20
+1549091,2027-03-07,NS,119,Superliga,2026,FC Nordsjaelland,Sonderjyske,,,13:00,https://media.api-sports.io/football/teams/398.png,https://media.api-sports.io/football/teams/396.png,Regular Season - 20
+1549088,2027-03-07,NS,119,Superliga,2026,FC Copenhagen,Randers FC,,,15:00,https://media.api-sports.io/football/teams/400.png,https://media.api-sports.io/football/teams/401.png,Regular Season - 20
 1549093,2027-03-07,NS,119,Superliga,2026,Silkeborg,Brondby,,,17:00,https://media.api-sports.io/football/teams/2073.png,https://media.api-sports.io/football/teams/407.png,Regular Season - 20
-1549098,2027-03-14,NS,119,Superliga,2026,Sonderjyske,Lyngby,,,17:00,https://media.api-sports.io/football/teams/396.png,https://media.api-sports.io/football/teams/625.png,Regular Season - 21
+1549092,2027-03-08,NS,119,Superliga,2026,Odense,Aarhus,,,18:00,https://media.api-sports.io/football/teams/405.png,https://media.api-sports.io/football/teams/406.png,Regular Season - 20
+1549096,2027-03-12,NS,119,Superliga,2026,AC Horsens,Odense,,,18:00,https://media.api-sports.io/football/teams/404.png,https://media.api-sports.io/football/teams/405.png,Regular Season - 21
+1549098,2027-03-14,NS,119,Superliga,2026,Sonderjyske,Lyngby,,,13:00,https://media.api-sports.io/football/teams/396.png,https://media.api-sports.io/football/teams/625.png,Regular Season - 21
+1549094,2027-03-14,NS,119,Superliga,2026,Aarhus,FC Nordsjaelland,,,13:00,https://media.api-sports.io/football/teams/406.png,https://media.api-sports.io/football/teams/398.png,Regular Season - 21
+1549099,2027-03-14,NS,119,Superliga,2026,Viborg,Brondby,,,15:00,https://media.api-sports.io/football/teams/2070.png,https://media.api-sports.io/football/teams/407.png,Regular Season - 21
 1549095,2027-03-14,NS,119,Superliga,2026,FC Copenhagen,Silkeborg,,,17:00,https://media.api-sports.io/football/teams/400.png,https://media.api-sports.io/football/teams/2073.png,Regular Season - 21
-1549097,2027-03-14,NS,119,Superliga,2026,Randers FC,FC Midtjylland,,,17:00,https://media.api-sports.io/football/teams/401.png,https://media.api-sports.io/football/teams/397.png,Regular Season - 21
-1549096,2027-03-14,NS,119,Superliga,2026,AC Horsens,Odense,,,17:00,https://media.api-sports.io/football/teams/404.png,https://media.api-sports.io/football/teams/405.png,Regular Season - 21
-1549094,2027-03-14,NS,119,Superliga,2026,Aarhus,FC Nordsjaelland,,,17:00,https://media.api-sports.io/football/teams/406.png,https://media.api-sports.io/football/teams/398.png,Regular Season - 21
-1549099,2027-03-14,NS,119,Superliga,2026,Viborg,Brondby,,,17:00,https://media.api-sports.io/football/teams/2070.png,https://media.api-sports.io/football/teams/407.png,Regular Season - 21
-1549102,2027-03-21,NS,119,Superliga,2026,FC Midtjylland,Aarhus,,,17:00,https://media.api-sports.io/football/teams/397.png,https://media.api-sports.io/football/teams/406.png,Regular Season - 22
-1549103,2027-03-21,NS,119,Superliga,2026,FC Nordsjaelland,Viborg,,,17:00,https://media.api-sports.io/football/teams/398.png,https://media.api-sports.io/football/teams/2070.png,Regular Season - 22
-1549104,2027-03-21,NS,119,Superliga,2026,Odense,Randers FC,,,17:00,https://media.api-sports.io/football/teams/405.png,https://media.api-sports.io/football/teams/401.png,Regular Season - 22
-1549100,2027-03-21,NS,119,Superliga,2026,Brondby,AC Horsens,,,17:00,https://media.api-sports.io/football/teams/407.png,https://media.api-sports.io/football/teams/404.png,Regular Season - 22
-1549101,2027-03-21,NS,119,Superliga,2026,Lyngby,FC Copenhagen,,,17:00,https://media.api-sports.io/football/teams/625.png,https://media.api-sports.io/football/teams/400.png,Regular Season - 22
-1549105,2027-03-21,NS,119,Superliga,2026,Silkeborg,Sonderjyske,,,17:00,https://media.api-sports.io/football/teams/2073.png,https://media.api-sports.io/football/teams/396.png,Regular Season - 22
+1549097,2027-03-15,NS,119,Superliga,2026,Randers FC,FC Midtjylland,,,18:00,https://media.api-sports.io/football/teams/401.png,https://media.api-sports.io/football/teams/397.png,Regular Season - 21
+1549102,2027-03-21,NS,119,Superliga,2026,FC Midtjylland,Aarhus,,,15:00,https://media.api-sports.io/football/teams/397.png,https://media.api-sports.io/football/teams/406.png,Regular Season - 22
+1549103,2027-03-21,NS,119,Superliga,2026,FC Nordsjaelland,Viborg,,,15:00,https://media.api-sports.io/football/teams/398.png,https://media.api-sports.io/football/teams/2070.png,Regular Season - 22
+1549104,2027-03-21,NS,119,Superliga,2026,Odense,Randers FC,,,15:00,https://media.api-sports.io/football/teams/405.png,https://media.api-sports.io/football/teams/401.png,Regular Season - 22
+1549100,2027-03-21,NS,119,Superliga,2026,Brondby,AC Horsens,,,15:00,https://media.api-sports.io/football/teams/407.png,https://media.api-sports.io/football/teams/404.png,Regular Season - 22
+1549101,2027-03-21,NS,119,Superliga,2026,Lyngby,FC Copenhagen,,,15:00,https://media.api-sports.io/football/teams/625.png,https://media.api-sports.io/football/teams/400.png,Regular Season - 22
+1549105,2027-03-21,NS,119,Superliga,2026,Silkeborg,Sonderjyske,,,15:00,https://media.api-sports.io/football/teams/2073.png,https://media.api-sports.io/football/teams/396.png,Regular Season - 22
 1593289,2026-08-22,FT,197,Super League 1,2026,AEK Athens FC,Iraklis 1908,4.0,0.0,17:00,https://media.api-sports.io/football/teams/575.png,https://media.api-sports.io/football/teams/17991.png,Regular Season - 1
 1593290,2026-08-22,FT,197,Super League 1,2026,Kalamata,Aris Thessalonikis,2.0,3.0,17:00,https://media.api-sports.io/football/teams/5046.png,https://media.api-sports.io/football/teams/1123.png,Regular Season - 1
 1593292,2026-08-22,FT,197,Super League 1,2026,Olympiakos Piraeus,Atromitos,1.0,0.0,18:30,https://media.api-sports.io/football/teams/553.png,https://media.api-sports.io/football/teams/12260.png,Regular Season - 1
@@ -62031,24 +62031,24 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1553259,2026-12-14,FT,106,Ekstraklasa,2026,Piast Gliwice,Zaglebie Lubin,3.0,1.0,18:00,https://media.api-sports.io/football/teams/349.png,https://media.api-sports.io/football/teams/345.png,Regular Season - 18
 1553130,2026-12-16,FT,106,Ekstraklasa,2026,Jagiellonia,Pogon Szczecin,1.0,0.0,19:00,https://media.api-sports.io/football/teams/336.png,https://media.api-sports.io/football/teams/348.png,Regular Season - 4
 1553135,2026-12-17,FT,106,Ekstraklasa,2026,Wisla Plock,Lech Poznan,1.0,1.0,19:00,https://media.api-sports.io/football/teams/341.png,https://media.api-sports.io/football/teams/347.png,Regular Season - 4
-1553264,2027-01-30,NS,106,Ekstraklasa,2026,Jagiellonia,Motor Lublin,,,17:00,https://media.api-sports.io/football/teams/336.png,https://media.api-sports.io/football/teams/14562.png,Regular Season - 19
-1553270,2027-01-30,NS,106,Ekstraklasa,2026,Wisla Krakow,Piast Gliwice,,,17:00,https://media.api-sports.io/football/teams/338.png,https://media.api-sports.io/football/teams/349.png,Regular Season - 19
-1553263,2027-01-30,NS,106,Ekstraklasa,2026,Gornik Zabrze,Korona Kielce,,,17:00,https://media.api-sports.io/football/teams/340.png,https://media.api-sports.io/football/teams/346.png,Regular Season - 19
-1553271,2027-01-30,NS,106,Ekstraklasa,2026,Zaglebie Lubin,Legia Warszawa,,,17:00,https://media.api-sports.io/football/teams/345.png,https://media.api-sports.io/football/teams/339.png,Regular Season - 19
-1553265,2027-01-30,NS,106,Ekstraklasa,2026,Lech Poznan,Wieczysta Kraków,,,17:00,https://media.api-sports.io/football/teams/347.png,https://media.api-sports.io/football/teams/17115.png,Regular Season - 19
-1553266,2027-01-30,NS,106,Ekstraklasa,2026,Pogon Szczecin,Cracovia Krakow,,,17:00,https://media.api-sports.io/football/teams/348.png,https://media.api-sports.io/football/teams/350.png,Regular Season - 19
-1553268,2027-01-30,NS,106,Ekstraklasa,2026,Raków Częstochowa,Slask Wroclaw,,,17:00,https://media.api-sports.io/football/teams/3491.png,https://media.api-sports.io/football/teams/337.png,Regular Season - 19
-1553267,2027-01-30,NS,106,Ekstraklasa,2026,Radomiak Radom,GKS Katowice,,,17:00,https://media.api-sports.io/football/teams/4248.png,https://media.api-sports.io/football/teams/3484.png,Regular Season - 19
-1553269,2027-01-30,NS,106,Ekstraklasa,2026,Widzew Łódź,Wisla Plock,,,17:00,https://media.api-sports.io/football/teams/6962.png,https://media.api-sports.io/football/teams/341.png,Regular Season - 19
-1553274,2027-02-06,NS,106,Ekstraklasa,2026,Legia Warszawa,Korona Kielce,,,17:00,https://media.api-sports.io/football/teams/339.png,https://media.api-sports.io/football/teams/346.png,Regular Season - 20
-1553273,2027-02-06,NS,106,Ekstraklasa,2026,Gornik Zabrze,Radomiak Radom,,,17:00,https://media.api-sports.io/football/teams/340.png,https://media.api-sports.io/football/teams/4248.png,Regular Season - 20
-1553279,2027-02-06,NS,106,Ekstraklasa,2026,Wisla Plock,Wisla Krakow,,,17:00,https://media.api-sports.io/football/teams/341.png,https://media.api-sports.io/football/teams/338.png,Regular Season - 20
-1553280,2027-02-06,NS,106,Ekstraklasa,2026,Zaglebie Lubin,Raków Częstochowa,,,17:00,https://media.api-sports.io/football/teams/345.png,https://media.api-sports.io/football/teams/3491.png,Regular Season - 20
-1553276,2027-02-06,NS,106,Ekstraklasa,2026,Piast Gliwice,Lech Poznan,,,17:00,https://media.api-sports.io/football/teams/349.png,https://media.api-sports.io/football/teams/347.png,Regular Season - 20
-1553272,2027-02-06,NS,106,Ekstraklasa,2026,Cracovia Krakow,Slask Wroclaw,,,17:00,https://media.api-sports.io/football/teams/350.png,https://media.api-sports.io/football/teams/337.png,Regular Season - 20
-1553277,2027-02-06,NS,106,Ekstraklasa,2026,Widzew Łódź,Jagiellonia,,,17:00,https://media.api-sports.io/football/teams/6962.png,https://media.api-sports.io/football/teams/336.png,Regular Season - 20
-1553275,2027-02-06,NS,106,Ekstraklasa,2026,Motor Lublin,Pogon Szczecin,,,17:00,https://media.api-sports.io/football/teams/14562.png,https://media.api-sports.io/football/teams/348.png,Regular Season - 20
-1553278,2027-02-06,NS,106,Ekstraklasa,2026,Wieczysta Kraków,GKS Katowice,,,17:00,https://media.api-sports.io/football/teams/17115.png,https://media.api-sports.io/football/teams/3484.png,Regular Season - 20
+1553267,2027-01-29,NS,106,Ekstraklasa,2026,Radomiak Radom,GKS Katowice,,,17:00,https://media.api-sports.io/football/teams/4248.png,https://media.api-sports.io/football/teams/3484.png,Regular Season - 19
+1553270,2027-01-29,NS,106,Ekstraklasa,2026,Wisla Krakow,Piast Gliwice,,,19:30,https://media.api-sports.io/football/teams/338.png,https://media.api-sports.io/football/teams/349.png,Regular Season - 19
+1553263,2027-01-30,NS,106,Ekstraklasa,2026,Gornik Zabrze,Korona Kielce,,,13:45,https://media.api-sports.io/football/teams/340.png,https://media.api-sports.io/football/teams/346.png,Regular Season - 19
+1553266,2027-01-30,NS,106,Ekstraklasa,2026,Pogon Szczecin,Cracovia Krakow,,,16:30,https://media.api-sports.io/football/teams/348.png,https://media.api-sports.io/football/teams/350.png,Regular Season - 19
+1553271,2027-01-30,NS,106,Ekstraklasa,2026,Zaglebie Lubin,Legia Warszawa,,,19:15,https://media.api-sports.io/football/teams/345.png,https://media.api-sports.io/football/teams/339.png,Regular Season - 19
+1553268,2027-01-31,NS,106,Ekstraklasa,2026,Raków Częstochowa,Slask Wroclaw,,,11:15,https://media.api-sports.io/football/teams/3491.png,https://media.api-sports.io/football/teams/337.png,Regular Season - 19
+1553269,2027-01-31,NS,106,Ekstraklasa,2026,Widzew Łódź,Wisla Plock,,,13:45,https://media.api-sports.io/football/teams/6962.png,https://media.api-sports.io/football/teams/341.png,Regular Season - 19
+1553265,2027-01-31,NS,106,Ekstraklasa,2026,Lech Poznan,Wieczysta Kraków,,,16:30,https://media.api-sports.io/football/teams/347.png,https://media.api-sports.io/football/teams/17115.png,Regular Season - 19
+1553264,2027-02-01,NS,106,Ekstraklasa,2026,Jagiellonia,Motor Lublin,,,18:00,https://media.api-sports.io/football/teams/336.png,https://media.api-sports.io/football/teams/14562.png,Regular Season - 19
+1553272,2027-02-05,NS,106,Ekstraklasa,2026,Cracovia Krakow,Slask Wroclaw,,,17:00,https://media.api-sports.io/football/teams/350.png,https://media.api-sports.io/football/teams/337.png,Regular Season - 20
+1553274,2027-02-05,NS,106,Ekstraklasa,2026,Legia Warszawa,Korona Kielce,,,19:30,https://media.api-sports.io/football/teams/339.png,https://media.api-sports.io/football/teams/346.png,Regular Season - 20
+1553275,2027-02-06,NS,106,Ekstraklasa,2026,Motor Lublin,Pogon Szczecin,,,13:45,https://media.api-sports.io/football/teams/14562.png,https://media.api-sports.io/football/teams/348.png,Regular Season - 20
+1553279,2027-02-06,NS,106,Ekstraklasa,2026,Wisla Plock,Wisla Krakow,,,16:30,https://media.api-sports.io/football/teams/341.png,https://media.api-sports.io/football/teams/338.png,Regular Season - 20
+1553276,2027-02-06,NS,106,Ekstraklasa,2026,Piast Gliwice,Lech Poznan,,,19:15,https://media.api-sports.io/football/teams/349.png,https://media.api-sports.io/football/teams/347.png,Regular Season - 20
+1553278,2027-02-07,NS,106,Ekstraklasa,2026,Wieczysta Kraków,GKS Katowice,,,11:15,https://media.api-sports.io/football/teams/17115.png,https://media.api-sports.io/football/teams/3484.png,Regular Season - 20
+1553273,2027-02-07,NS,106,Ekstraklasa,2026,Gornik Zabrze,Radomiak Radom,,,13:45,https://media.api-sports.io/football/teams/340.png,https://media.api-sports.io/football/teams/4248.png,Regular Season - 20
+1553277,2027-02-07,NS,106,Ekstraklasa,2026,Widzew Łódź,Jagiellonia,,,16:30,https://media.api-sports.io/football/teams/6962.png,https://media.api-sports.io/football/teams/336.png,Regular Season - 20
+1553280,2027-02-08,NS,106,Ekstraklasa,2026,Zaglebie Lubin,Raków Częstochowa,,,18:00,https://media.api-sports.io/football/teams/345.png,https://media.api-sports.io/football/teams/3491.png,Regular Season - 20
 1553287,2027-02-13,NS,106,Ekstraklasa,2026,Slask Wroclaw,Zaglebie Lubin,,,17:00,https://media.api-sports.io/football/teams/337.png,https://media.api-sports.io/football/teams/345.png,Regular Season - 21
 1553289,2027-02-13,NS,106,Ekstraklasa,2026,Wisla Krakow,Gornik Zabrze,,,17:00,https://media.api-sports.io/football/teams/338.png,https://media.api-sports.io/football/teams/340.png,Regular Season - 21
 1553282,2027-02-13,NS,106,Ekstraklasa,2026,Korona Kielce,Widzew Łódź,,,17:00,https://media.api-sports.io/football/teams/346.png,https://media.api-sports.io/football/teams/6962.png,Regular Season - 21
@@ -62284,16 +62284,16 @@ fixture_id,date,statut,ligue_id,ligue_nom,saison,equipe_dom,equipe_ext,buts_dom,
 1555588,2026-12-29,FT,383,Ligat Ha'al,2026,Ironi Tiberias,Maccabi Petah Tikva,2.0,1.0,17:30,https://media.api-sports.io/football/teams/6181.png,https://media.api-sports.io/football/teams/4495.png,Regular Season - 16
 1555586,2026-12-29,FT,383,Ligat Ha'al,2026,Hapoel Petah Tikva,Maccabi Haifa,2.0,5.0,17:45,https://media.api-sports.io/football/teams/4488.png,https://media.api-sports.io/football/teams/4195.png,Regular Season - 16
 1555584,2026-12-29,FT,383,Ligat Ha'al,2026,Beitar Jerusalem,Bnei Sakhnin,2.0,0.0,18:00,https://media.api-sports.io/football/teams/657.png,https://media.api-sports.io/football/teams/4481.png,Regular Season - 16
-1555585,2026-12-30,NS,383,Ligat Ha'al,2026,Hapoel Haifa,Maccabi Netanya,,,17:45,https://media.api-sports.io/football/teams/2253.png,https://media.api-sports.io/football/teams/4505.png,Regular Season - 16
-1555587,2026-12-30,NS,383,Ligat Ha'al,2026,Hapoel Ramat Gan,Hapoel Tel Aviv,,,18:00,https://media.api-sports.io/football/teams/4489.png,https://media.api-sports.io/football/teams/4501.png,Regular Season - 16
-1555590,2026-12-30,NS,383,Ligat Ha'al,2026,Maccabi Tel Aviv,Hapoel Beer Sheva,,,18:30,https://media.api-sports.io/football/teams/604.png,https://media.api-sports.io/football/teams/563.png,Regular Season - 16
-1555593,2027-01-02,NS,383,Ligat Ha'al,2026,Hapoel Beer Sheva,Hapoel Petah Tikva,,,18:00,https://media.api-sports.io/football/teams/563.png,https://media.api-sports.io/football/teams/4488.png,Regular Season - 17
-1555594,2027-01-02,NS,383,Ligat Ha'al,2026,Maccabi Haifa,Ironi Kiryat Shmona,,,18:00,https://media.api-sports.io/football/teams/4195.png,https://media.api-sports.io/football/teams/4510.png,Regular Season - 17
-1555597,2027-01-02,NS,383,Ligat Ha'al,2026,Bnei Sakhnin,Hapoel Haifa,,,18:00,https://media.api-sports.io/football/teams/4481.png,https://media.api-sports.io/football/teams/2253.png,Regular Season - 17
-1555591,2027-01-02,NS,383,Ligat Ha'al,2026,Hapoel Katamon,Ironi Tiberias,,,18:00,https://media.api-sports.io/football/teams/4486.png,https://media.api-sports.io/football/teams/6181.png,Regular Season - 17
-1555595,2027-01-02,NS,383,Ligat Ha'al,2026,Maccabi Petah Tikva,Beitar Jerusalem,,,18:00,https://media.api-sports.io/football/teams/4495.png,https://media.api-sports.io/football/teams/657.png,Regular Season - 17
-1555592,2027-01-02,NS,383,Ligat Ha'al,2026,Hapoel Tel Aviv,Maccabi Tel Aviv,,,18:00,https://media.api-sports.io/football/teams/4501.png,https://media.api-sports.io/football/teams/604.png,Regular Season - 17
-1555596,2027-01-02,NS,383,Ligat Ha'al,2026,Maccabi Netanya,Hapoel Ramat Gan,,,18:00,https://media.api-sports.io/football/teams/4505.png,https://media.api-sports.io/football/teams/4489.png,Regular Season - 17
+1555585,2026-12-30,FT,383,Ligat Ha'al,2026,Hapoel Haifa,Maccabi Netanya,0.0,1.0,17:45,https://media.api-sports.io/football/teams/2253.png,https://media.api-sports.io/football/teams/4505.png,Regular Season - 16
+1555587,2026-12-30,FT,383,Ligat Ha'al,2026,Hapoel Ramat Gan,Hapoel Tel Aviv,0.0,0.0,18:00,https://media.api-sports.io/football/teams/4489.png,https://media.api-sports.io/football/teams/4501.png,Regular Season - 16
+1555590,2026-12-30,FT,383,Ligat Ha'al,2026,Maccabi Tel Aviv,Hapoel Beer Sheva,3.0,1.0,18:30,https://media.api-sports.io/football/teams/604.png,https://media.api-sports.io/football/teams/563.png,Regular Season - 16
+1555594,2027-01-02,NS,383,Ligat Ha'al,2026,Maccabi Haifa,Ironi Kiryat Shmona,,,13:00,https://media.api-sports.io/football/teams/4195.png,https://media.api-sports.io/football/teams/4510.png,Regular Season - 17
+1555596,2027-01-02,NS,383,Ligat Ha'al,2026,Maccabi Netanya,Hapoel Ramat Gan,,,15:30,https://media.api-sports.io/football/teams/4505.png,https://media.api-sports.io/football/teams/4489.png,Regular Season - 17
+1555597,2027-01-02,NS,383,Ligat Ha'al,2026,Bnei Sakhnin,Hapoel Haifa,,,16:00,https://media.api-sports.io/football/teams/4481.png,https://media.api-sports.io/football/teams/2253.png,Regular Season - 17
+1555591,2027-01-02,NS,383,Ligat Ha'al,2026,Hapoel Katamon,Ironi Tiberias,,,16:00,https://media.api-sports.io/football/teams/4486.png,https://media.api-sports.io/football/teams/6181.png,Regular Season - 17
+1555595,2027-01-02,NS,383,Ligat Ha'al,2026,Maccabi Petah Tikva,Beitar Jerusalem,,,17:30,https://media.api-sports.io/football/teams/4495.png,https://media.api-sports.io/football/teams/657.png,Regular Season - 17
+1555593,2027-01-03,NS,383,Ligat Ha'al,2026,Hapoel Beer Sheva,Hapoel Petah Tikva,,,18:15,https://media.api-sports.io/football/teams/563.png,https://media.api-sports.io/football/teams/4488.png,Regular Season - 17
+1555592,2027-01-04,NS,383,Ligat Ha'al,2026,Hapoel Tel Aviv,Maccabi Tel Aviv,,,18:30,https://media.api-sports.io/football/teams/4501.png,https://media.api-sports.io/football/teams/604.png,Regular Season - 17
 1555604,2027-01-09,NS,383,Ligat Ha'al,2026,Maccabi Tel Aviv,Maccabi Netanya,,,18:00,https://media.api-sports.io/football/teams/604.png,https://media.api-sports.io/football/teams/4505.png,Regular Season - 18
 1555598,2027-01-09,NS,383,Ligat Ha'al,2026,Hapoel Haifa,Beitar Jerusalem,,,18:00,https://media.api-sports.io/football/teams/2253.png,https://media.api-sports.io/football/teams/657.png,Regular Season - 18
 1555599,2027-01-09,NS,383,Ligat Ha'al,2026,Hapoel Katamon,Maccabi Petah Tikva,,,18:00,https://media.api-sports.io/football/teams/4486.png,https://media.api-sports.io/football/teams/4495.png,Regular Season - 18
